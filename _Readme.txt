@@ -20,19 +20,7 @@
 
 Thank you for downloading the Unofficial Forces of Corruption Patch!
 
-Unfortunately no ceremonious readme for this update.  v2.4.0.1895 is a big
-milestone, however - multiple bugs introduced via UFCP (through unforseen
-implementation problems and forgotten required changes) in the last two updates
-have been fixed, including a complete text rework/overhaul.  So far, UFCP
-should be in its best state in forever, and shiny to boot.
 
-This update also includes the Empire AI finalling using the Death Star II's
-Enhanced Targeting ability in combat.  Good luck!  See the full changelog
-for details.
-
-Known issues are recorded on the GitHub, hopefully to be solved for the
-upcoming patches.  If you find any bugs or have anything to report or ask for,
-make sure to visit the GitHub!
 
 I hope you enjoy UFCP!  Send patches.
 ~AlyMar1994
@@ -42,19 +30,19 @@ I hope you enjoy UFCP!  Send patches.
 CREDITS:
 Modeling:
 - .lany
--- P_Corrupt_Planet2 - More performant corruption particle
+-- P_Corrupt_Planet2 - Optimized corruption particle GFX
 
 - galyana
--- I_Main_Hero_Frame_Empire - Fixed enemy hero icon bar
--- NV_PSkiff_Underworld - Fixed Consortium Pirate Skiff not using Consortium infantry
+-- I_Main_Hero_Frame_Empire - Fixed enemy hero interface bar mesh
+-- NV_PSkiff_Underworld - Fixed Consortium Pirate Skiff mesh
 -- NV_SwampSpeeder_U - Fixed shadow mesh (v2.1)
--- RB_Station_03_HP03_IC - Fixed lv.3 station ion cannon tower
+-- RB_Station_03_HP03_IC - Fixed Rebel lv.3 station ion cannon tower mesh
 -- RB_OfficerAcademy + EB_OfficerAcademy - Fixed Officer Academy spawn bones and meshes
 -- RV_BWing + PTE_BWing - Fixed B-wing engine particle meshes
 -- RV_XWing + PTE_XWing, RV_Rogue_Squad - Fixed X-wing engine particle meshes
 -- UB_Barracks - Fixed Consortium Barracks spawn bone
 -- UB_Droidworks - Fixed Consortium Droidworks spawn bones
--- UV_CanderousAssaultTank - Fixed/improved Canderous Assault Tanks animations, collision and model data (v2.1)
+-- UV_CanderousAssaultTank - Fixed/added Canderous Assault Tanks animations, collision and mesh (v2.1)
 -- UV_CrusaderClassCorvette + PE_CrusaderEngines - Fixed Crusader-class engine particles
 -- UV_KedalbeBattleship + UV_KedalbeBattleship_HP_E_00/01 - Fixed Keldabe-class engine particles
 -- UV_Vengeance.alo - Fixed Vengeance collision mesh
@@ -63,27 +51,27 @@ Modeling:
 -- W_Bush_Swmp00 - New swamp bush model
 
 - irampagingrhin0
--- NV_JediCruiser - Fixed Venator shield/bumpmap mesh
+-- NV_JediCruiser - Fixed Venator mesh (shields and bump maps)
 
 - theshyshallot
--- UB_XX_Station - Fixed Consortium space station models having irregular collision
+-- UB_XX_Station - Fixed Consortium space station meshes having irregular collision
 -- RB/UB_TLTower - Fixed red muzzle flashes for Consortium & Rebel turbolaser tower models
--- NV_SwampSpeeder_U - Fixed Consortium swamp speeder models not using Consortium infantry (v2.0)
--- UV_CanderousAssaultTank - Fixed Canderous Assault Tank shadow mesh/collision boxes (v2.0)
+-- NV_SwampSpeeder_U - Fixed Consortium swamp speeder meshes (v2.0)
+-- UV_CanderousAssaultTank - Fixed Canderous Assault Tank shadow mesh/collision box (v2.0)
 
 
 Scripting:
 - __pox__
--- Extra info regarding Flush_G() and clearing loaded global tables.
+-- Support regarding Lua scripting (Flush_G(), etc., etc.).
 
 - cha20202
 -- Script reworks to re-enable the EaW GCs and story campaigns.
 
 - galyana
--- ObjectScript_Interdictor - Improved AI script enabling the and improve Missile Shield usage.
--- ObjectScript_MissileShield - Improved AI script improving Missile Shield usage.
+-- ObjectScript_Interdictor - Improved AI script enabling and optimizing ability usage.
+-- ObjectScript_MissileShield - Improved AI script optimizing Missile Shield usage.
 -- ObjectScript_SensorJamming - New AI script enabling the Sensor Jamming ability for AI and autofire.
--- ObjectScript_Superlaser - New AI script enabling the DS2 to use its Enhanced Superlaser ability.
+-- ObjectScript_Superlaser - New AI script enabling the DS2 to use its Enhanced Targeting ability.
 
 
 Text:
@@ -94,7 +82,7 @@ Text:
 -- DAT String Editor (https://modtools.petrolution.net/tools/StringEditor)
 
 - Unknown Users/Contributors (SabanYanko.com)
--- Japanese localization for Forces of Corruption (pre v2.4.0.1895). (https://sabanyanko.web.fc2.com/starwarsempireatwarfoc/)
+-- Original Japanese localization for Forces of Corruption (pre v2.4.0.1895). (https://sabanyanko.web.fc2.com/starwarsempireatwarfoc/)
 
 
 Texturing:
@@ -112,7 +100,7 @@ Texturing:
 
 - evilbobthebob
 -- 16x Anisotropic Filtering shaders (https://discord.com/channels/401148449241956353/413428854510845953/483771208178073601)
--- Method to generate map previews
+-- Assistnace in generating map previews
 
 
 Misc:
@@ -120,14 +108,14 @@ Misc:
 -- General support, community feedback, bug reporting, etc., etc.
 
 - Empire at War Modder's Hub
--- General/technical support, etc., etc.
+-- General and technical support, etc., etc.
 
-- Secrets of a Fallen Empire
--- General support, extra bugfixes, etc., etc.
+- Secrets of a Fallen Empire (Galyana)
+-- General and technical support, extra bugfixes, etc., etc.
 
 - Kad (_lgr_)
--- .MEG Cooker from Yuuzhan Vong at War
--- General support on UFoCP's GitHub.
+-- MEG Cooker from Yuuzhan Vong at War
+-- General support on UFCP's GitHub.
 
 - Iosevka Contributors et al.
 -- Iosevka font by Contribs. et al (79 people as of 06/2026!), at https://github.com/be5invis/Iosevka

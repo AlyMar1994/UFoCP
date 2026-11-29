@@ -43,8 +43,15 @@ https://github.com/AlyMar1994/UFoCP/issues/
 
 
 
-v2.4.0.1895 (11-03-2026) [FoC v1.121.859328]
+v2.4.2.1901 (11-29-2026) [FoC v1.121.859328]
 ============================================
+
+UFCP:
+======
+UFCP FIXES:
+• Fixed possible instability with the Missile Shield ability (constant generation of timers because the ability is always considered "ready" if it's toggleable). (BUG #1006)
+======
+
 
 Interface Fixes:
 • Fixed stray pixels and unfinished GFX in the Mangepulse Cannon/Hypervelocity Gun mouse pointer icons. (BUG #1004)

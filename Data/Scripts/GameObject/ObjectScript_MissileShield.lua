@@ -29,13 +29,13 @@
 --
 --    Original Author: James Yarrow
 --
---            $Author: James_Yarrow $
+--            $Author: Galyana $
 --
---            $Change: 51104 $
+--            $Change:  $
 --
---          $DateTime: 2006/08/10 18:18:02 $
+--          $DateTime: 2026/11/29 14:48:00 $
 --
---          $Revision: #2 $
+--          $Revision: #4 $
 --
 --/////////////////////////////////////////////////////////////////////////////////////////////////
 
@@ -50,14 +50,18 @@ function Definitions()
 	Define_State("State_Human_Autofire", State_Human_Autofire)
 
 	ability_name = "MISSILE_SHIELD"
+	using_missile_shield = nil
 end
 
 function State_Init(message)
 	if message == OnEnter then
+
 		-- prevent this from doing anything in galactic mode
 		if Get_Game_Mode() == "Galactic" then
 			ScriptExit()
 		end
+
+		using_missile_shield = false
 
 		if Object.Get_Owner().Is_Human() then
 			Set_Next_State("State_Human_No_Autofire")
@@ -67,19 +71,27 @@ function State_Init(message)
 	end
 end
 
+-- projectile.Is_Affected_By_Missile_Shield() Applies to ROCKET and MPTL_ROCKET
+-- projectile.Is_Affected_By_Laser_Defense() Applies to ROCKET, MPTL_ROCKET, and MISSILE
 function State_AI_Autofire(message)
 	if message == OnUpdate then
-		if Object.Is_Ability_Ready(ability_name) then
-			enemy = FindDeadlyEnemy(Object)
+		if Object.Is_Ability_Ready(ability_name) and not using_missile_shield then
+			local enemy = FindDeadlyEnemy(Object)
 			if TestValid(enemy) then
-				projectile_types = enemy.Get_All_Projectile_Types()
+				local projectile_types = enemy.Get_All_Projectile_Types()
 				for _, projectile in pairs(projectile_types) do
-					if projectile.Is_Affected_By_Missile_Shield() or projectile.Is_Affected_By_Laser_Defense() then
-						Object.Activate_Ability(ability_name, true)
-						if Get_Game_Mode() == "Space" then
-							Register_Timer(Cancel_Missile_Shield, 60)
+					if TestValid(projectile) then
+						if projectile.Is_Affected_By_Laser_Defense() then
+							Object.Activate_Ability(ability_name, true)
+							if Get_Game_Mode() == "Space" then
+								using_missile_shield = true
+								Register_Timer(Cancel_Missile_Shield, 60)
+								DebugMessage("%s -- Registered Timer at %s", tostring(Script), tostring(GetCurrentTime.Frame()))
+								break
+							else
+								break
+							end
 						end
-						return
 					end
 				end
 			end
@@ -93,7 +105,10 @@ function State_AI_Autofire(message)
 end
 
 function Cancel_Missile_Shield()
-	Object.Activate_Ability(ability_name, false)
+	if Object.Is_Ability_Active(ability_name) then
+		Object.Activate_Ability(ability_name, false)
+		using_missile_shield = false
+	end
 end
 
 function State_Human_No_Autofire(message)
@@ -108,12 +123,12 @@ function State_Human_Autofire(message)
 	if message == OnUpdate then
 		if Object.Is_Ability_Autofire(ability_name) then
 			if Object.Is_Ability_Ready(ability_name) then
-				enemy = FindDeadlyEnemy(Object)
+				local enemy = FindDeadlyEnemy(Object)
 				if TestValid(enemy) then
-					projectile_types = enemy.Get_All_Projectile_Types()
-					if projectile_types then
-						for _, projectile in pairs(projectile_types) do
-							if projectile.Is_Affected_By_Missile_Shield() or projectile.Is_Affected_By_Laser_Defense() then
+					local projectile_types = enemy.Get_All_Projectile_Types()
+					for _, projectile in pairs(projectile_types) do
+						if TestValid(projectile) then
+							if projectile.Is_Affected_By_Laser_Defense() then
 								Object.Activate_Ability(ability_name, true)
 								return
 							end
