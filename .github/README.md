@@ -3,7 +3,7 @@
     <img src="https://raw.githubusercontent.com/AlyMar1994/AlyMar1994/refs/heads/master/img/ufcp_logo.png" />
 </p>
 
-* Version: v2.4.2.1901
+* Version: v2.5.0.XXXX
 * License: The Unlicense[^1]
 
 ---
