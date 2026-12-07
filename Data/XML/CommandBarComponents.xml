@@ -7112,8 +7112,7 @@
 		<Scale>1.0</Scale>
 		<Text_Color>192 192 192 200</Text_Color>
 		<No_Shell>True</No_Shell>
-		<Base_Layer />
-		<!-- Base layer derived from encyclopedia_back layer -->
+		<Base_Layer>5</Base_Layer> <!-- AM1994 (12-06-26): Base layer IS NOT derived from encyclopedia_back, dynamically added text (corruption title) doesn't render properly without it. -->
 		<Left_Justified>True</Left_Justified>
 		<Size>41 14</Size> <!-- 42 14 -->
 	</CommandBarComponent>
@@ -7246,8 +7245,7 @@
 		<Scale>1.0</Scale>
 		<Text_Color>192 192 192 255</Text_Color>
 		<No_Shell>True</No_Shell>
-		<Base_Layer />
-		<!-- Base layer derived from encyclopedia_back layer -->
+		<Base_Layer /> <!-- Base layer derived from encyclopedia_back layer -->
 		<Right_Justified>True</Right_Justified>
 		<Size>42 14</Size>
 	</CommandBarComponent>
