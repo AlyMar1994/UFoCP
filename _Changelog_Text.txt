@@ -49,6 +49,16 @@ https://github.com/AlyMar1994/UFoCP/issues/
 v2.5.0.XXXX (XX-XX-2026) [FoC v1.121.859328]
 ============================================
 
+• TEXT_TACTICAL_INDIGENOUS_OBJECTIVE_R_EWOK: (BUG #1018)
+	-- ENG: ...Help the Ewoks to fend off the Empire. --> ...Help the Ewoks fend off the enemy.
+	-- FRA: ...Il faut les aider à lutter contre l'Empire. --> ...Il faut les aider à lutter contre l'ennemi.
+	-- GER: ...Helft den Ewoks, das Imperium abzuwehren. --> ...Helft den Ewoks, den Feind abzuwehren.
+	-- ITA: ...Li aiuti a sconfiggere l'Impero. --> ...Aiutali a respingere il nemico.
+	-- JAP: ...イーウォックを助けて帝国を追い払ってください。 --> ...イウォークたちが敵を撃退できるよう手助けしましょう。
+	-- POL: ...Pomóż im w walce przeciwko Imperium. --> ...Pomóż Ewokom odeprzeć wroga.
+	-- RUS: ...Помогите эвокам отбросить имперцев. --> ...Помогите эвокам отразить врага.
+	-- SPA: ...Ayúdalos a rechazar al Imperio. --> ...Ayuda a los Ewoks a defenderse del enemigo.
+
 • TEXT_TACTICAL_INDIGENOUS_OBJECTIVE_R_WOOKIEE: (BUG #1019)
 	-- ENG: The Local Wookiees are being persued by Imperial slavers.  We must assist them in their fight against the Empire. --> The local Wookiees are frequently persued by slavers.  We must assist them in their fight against our common enemy.
 	-- FRA: Les Wookiees sont harcelés par les esclavagistes Impériaux. Nous devons les aider à lutter contre l'Empire. --> Les Wookiees sont souvent pourchassés par des esclavagistes. Nous devons les aider à lutter contre notre ennemi commun.
