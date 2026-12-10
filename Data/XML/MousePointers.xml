@@ -151,12 +151,14 @@
 		<Anim_Frame_Delay>5</Anim_Frame_Delay>
 	</MousePointer>
 
+<!--
 	<MousePointer Name="POINTER_ATTACK_WITH_SPECIAL_WEAPON_3">
 		<Base_Texture>STATION_TURRET_POINTER_00.TGA</Base_Texture>
 		<Hot_X>0</Hot_X>
 		<Hot_Y>0</Hot_Y>
 		<Anim_Frame_Delay>5</Anim_Frame_Delay>
 	</MousePointer>
+-->
 
 	<MousePointer Name="POINTER_ATTACK_WITH_SPECIAL_WEAPON_INVALID">
 		<Base_Texture>NOMOVEPOINTER_00.TGA</Base_Texture>
