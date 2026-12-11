@@ -47,9 +47,20 @@ v2.5.0.XXXX (XX-XX-2026) [FoC v1.121.859328]
 ============================================
 There are changes to the game's master text directory this update!  Check "_Changelog_Text.txt" for more details.
 
+UFCP:
+======
+HOUSEKEEPING:
+• By default, the Pyn'gani were set to Hostile instead of being allied to the Rebels as intended in FoC's master text definition, and their spawn house didn't add the proper objective if the Rebels were on their side.  This is purely a modder's resource change - there's no forward facing changes unless modded into normal Polus. (BUG #1000)
+======
+
+
 Interface Fixes:
 • Fix the header text that noted what type of corruption a planet was corrupted with rendering behind the planet's encyclopedia box. (BUG #1025)
 • Fix the header text that noted the base credit value of a planet rendering behind the planet's encyclopedia box. (BUG #1026)
+
+
+Unit Fixes:
+• Fixed multiple issues with the Pyn'gani: Consortium Pyn'gani slaves wouldn't homogenize into groups, would randomly walk off outside of player control, accidentally used the Gungan slave unit template, and were considered indigenous units (they are normal slave units instead).  Indigenous Pyn'gani wouldn't properly spawn as homogenized groups, nor had a proper unit structure setup. (BUG #1000)
 
 
 

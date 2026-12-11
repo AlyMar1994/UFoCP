@@ -2656,7 +2656,17 @@
 		<Land_Model_Name>NI_gmale_snow.ALO</Land_Model_Name>
 		<Icon_Name>i_button_gmale_snow.tga</Icon_Name>
 		<Behavior>SELECTABLE</Behavior>
-		<LandBehavior>SURFACE_FX,WALK_LOCOMOTOR,IDLE,TARGETING,WEAPON, STUNNABLE,REVEAL,HIDE_WHEN_FOGGED, INDIGENOUS_UNIT, HARASS</LandBehavior>
+		<LandBehavior>
+			HIDE_WHEN_FOGGED,
+			IDLE,
+			INDIGENOUS_UNIT,
+			LAND_TEAM_INFANTRY_LOCOMOTOR,
+			REVEAL,
+			STUNNABLE,
+			SURFACE_FX,
+			TARGETING,
+			WEAPON
+		</LandBehavior>
 		<SurfaceFX_Name>Generic_Footprint, Infantry_Terrain_Modifier</SurfaceFX_Name>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Loop_Idle_Anim_00>No</Loop_Idle_Anim_00>
@@ -2694,9 +2704,7 @@
 		<FormationGrouping>Standard</FormationGrouping>
 
 		<Scale_Factor>1.5</Scale_Factor>
-		<Affiliation>Hostile</Affiliation>
-
-
+		<Affiliation>Rebel</Affiliation>
 
 		<Armor_Type>Armor_Infantry</Armor_Type>
 		<Damage>3</Damage>
@@ -2756,8 +2764,10 @@
 		<Death_Fade_Time>0.25</Death_Fade_Time>
 		<Death_Persistence_Duration>0.0</Death_Persistence_Duration>
 
-		<Movie_Object>False</Movie_Object>
+		<Create_Team>True</Create_Team>
+		<Create_Team_Type>Pyngani_War_Party</Create_Team_Type>
 
+		<Movie_Object>False</Movie_Object>
 	</Indigenous_Unit>
 
 	<Indigenous_Unit Name="Pyngani_Warrior_Force_Whirlwind_Death_Clone">
@@ -2780,6 +2790,7 @@
 		<Specific_Death_Anim_Index />
 		<CategoryMask>None</CategoryMask>
 	</Indigenous_Unit>
+
 
 	<Indigenous_Unit Name="Dathomir_Night_Sister">
 		<GUI_Bounds_Scale>0.3</GUI_Bounds_Scale>

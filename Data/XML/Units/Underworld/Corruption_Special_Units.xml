@@ -751,7 +751,7 @@
 		<Land_Model_Name>NI_gmale_snow.ALO</Land_Model_Name>
 		<Icon_Name>i_button_gmale_snow.tga</Icon_Name>
 		<Behavior>SELECTABLE</Behavior>
-		<LandBehavior>SURFACE_FX,WALK_LOCOMOTOR,IDLE,TARGETING,WEAPON,REVEAL,HIDE_WHEN_FOGGED, INDIGENOUS_UNIT, HARASS</LandBehavior>
+		<LandBehavior>SURFACE_FX,LAND_TEAM_INFANTRY_LOCOMOTOR,IDLE,TARGETING,WEAPON,REVEAL,HIDE_WHEN_FOGGED</LandBehavior>
 		<SurfaceFX_Name>Generic_Footprint, Infantry_Terrain_Modifier</SurfaceFX_Name>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Loop_Idle_Anim_00>No</Loop_Idle_Anim_00>
@@ -848,7 +848,7 @@
 		<Is_Squashable>Yes</Is_Squashable>
 
 		<Create_Team>Yes</Create_Team>
-		<Create_Team_Type>Gungan_Slave_Company</Create_Team_Type>
+		<Create_Team_Type>Pyngani_Slave_Company</Create_Team_Type>
 
 		<Death_Fade_Time>0.25</Death_Fade_Time>
 		<Death_Persistence_Duration>0.0</Death_Persistence_Duration>
@@ -882,7 +882,7 @@
 		<Is_Escort>Yes</Is_Escort>
 		<Ship_Class>infantry</Ship_Class>
 		<Company_Transport_Unit>Underworld_Infantry_Droid_Shuttle</Company_Transport_Unit>
-		<Company_Units>Pyngani_Slave, Pyngani_Slave, Pyngani_Slave, Pyngani_Slave, Pyngani_Slave, Pyngani_Slave, Pyngani_Slave, Pyngani_Slave,Pyngani_Slave</Company_Units>
+		<Company_Units>Pyngani_Slave, Pyngani_Slave, Pyngani_Slave, Pyngani_Slave, Pyngani_Slave, Pyngani_Slave, Pyngani_Slave, Pyngani_Slave, Pyngani_Slave</Company_Units>
 		<Max_Squad_Size>3</Max_Squad_Size>
 		<Create_Team_Type>Pyngani_Slave_Container</Create_Team_Type>
 		<Score_Cost_Credits>30</Score_Cost_Credits>
@@ -895,8 +895,17 @@
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_SLAVE</Encyclopedia_Unit_Class>
 		<Icon_Name>i_button_gmale_snow.tga</Icon_Name>
 		<Show_Name>No</Show_Name>
-		<Behavior>TEAM,SELECTABLE,UNIT_AI</Behavior>
-		<LandBehavior>REVEAL, LAND_TEAM_CONTAINER_LOCOMOTOR, TEAM_TARGETING, GARRISON_UNIT</LandBehavior>
+		<Behavior>
+			SELECTABLE,
+			TEAM,
+			UNIT_AI
+		</Behavior>
+		<LandBehavior>
+			GARRISON_UNIT,
+			LAND_TEAM_CONTAINER_LOCOMOTOR,
+			REVEAL,
+			TEAM_TARGETING
+		</LandBehavior>
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>90.0</Land_FOW_Reveal_Range>

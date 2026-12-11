@@ -1888,6 +1888,7 @@
 
 	<GroundStructure Name="Pyngani_Spawn_House">
 		<Text_ID>TEXT_STRUCTURE_PYNGANI</Text_ID>
+		<Friendly_Spawn_Text>TEXT_TACTICAL_INDIGENOUS_OBJECTIVE_R_PYNGANI</Friendly_Spawn_Text>
 		<Enemy_Spawn_Text>TEXT_DUMMY TEXT_TACTICAL_INDIGENOUS_OBJECTIVE_E_PYNGANI TEXT_TACTICAL_INDIGENOUS_OBJECTIVE_U_PYNGANI</Enemy_Spawn_Text>
 		<Land_Model_Name>NB_ICH.alo</Land_Model_Name>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
@@ -1904,6 +1905,7 @@
 		<Spawn_Indigenous_Units_Radius>50.0f</Spawn_Indigenous_Units_Radius>
 		<Spawn_Indigenous_Units_Chance>1.0f</Spawn_Indigenous_Units_Chance>
 		<Max_Distance_From_Spawner>150</Max_Distance_From_Spawner>
+		<Spawned_Indigenous_Pack_Type>Pyngani_War_Party</Spawned_Indigenous_Pack_Type>
 
 		<Land_FOW_Reveal_Range>300.0</Land_FOW_Reveal_Range>
 		<Is_Visible_On_Radar>No</Is_Visible_On_Radar>

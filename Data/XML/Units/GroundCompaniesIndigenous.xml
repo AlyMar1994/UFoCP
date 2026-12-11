@@ -227,6 +227,28 @@
 		<Score_Cost_Credits>20</Score_Cost_Credits>
 	</GroundCompany>
 
+	<GroundCompany Name="Pyngani_War_Party">
+		<Text_ID>TEXT_INDIG_PYNGANI</Text_ID>
+		<Encyclopedia_Text>TEXT_TOOLTIP_INDIG_PYNGANI TEXT_TOOLTIP_UNIT_CAPTURE_ABILITY</Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_INDIGENOUS</Encyclopedia_Unit_Class>
+		<Icon_Name>i_button_gmale_snow.tga</Icon_Name>
+		<Is_Dummy>Yes</Is_Dummy>
+		<Damage>60</Damage>
+		<Affiliation>Rebel</Affiliation>
+		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
+		<Build_Cost_Credits>0</Build_Cost_Credits>
+		<Build_Time_Seconds>0</Build_Time_Seconds>
+		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
+		<Formation_Priority>1</Formation_Priority>
+		<Is_Escort>Yes</Is_Escort>
+		<Ship_Class>infantry</Ship_Class>
+		<Company_Transport_Unit>Gallofree_Transport</Company_Transport_Unit>
+		<Company_Units>Pyngani_Warrior, Pyngani_Warrior, Pyngani_Warrior, Pyngani_Warrior, Pyngani_Warrior</Company_Units>
+		<Max_Squad_Size>5</Max_Squad_Size>
+		<Create_Team_Type>Pyngani_Team</Create_Team_Type>
+		<Score_Cost_Credits>20</Score_Cost_Credits>
+	</GroundCompany>
+
 	<GroundCompany Name="Sandpeople_War_Party">
 		<Text_ID>TEXT_INDIG_TUSCAN_RAIDER</Text_ID>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_INDIGENOUS</Encyclopedia_Unit_Class>
