@@ -55,8 +55,9 @@ HOUSEKEEPING:
 
 
 Interface Fixes:
-• Fix the header text that noted what type of corruption a planet was corrupted with rendering behind the planet's encyclopedia box. (BUG #1025)
-• Fix the header text that noted the base credit value of a planet rendering behind the planet's encyclopedia box. (BUG #1026)
+• Fixed the header text that noted what type of corruption a planet was corrupted with rendering behind the planet's encyclopedia box. (BUG #1025)
+• Fixed the header text that noted the base credit value of a planet rendering behind the planet's encyclopedia box. (BUG #1026)
+• Fixed an issue where the MC30c Frigate would not have custom ship monikers when brought into battle.  Someone at Petroglyph tried to assign it on the unit entry itself instead of the main game definitions. (BUG #1028)
 
 
 Unit Fixes:
