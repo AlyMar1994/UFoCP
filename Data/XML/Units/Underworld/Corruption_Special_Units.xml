@@ -24,8 +24,8 @@
 		<Select_Box_Scale>10</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
 		<Mass>1.0</Mass>
-		
-		
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Mouse_Collide_Override_Sphere_Radius>10.0</Mouse_Collide_Override_Sphere_Radius>
 		<Is_Combustible>Yes</Is_Combustible>
@@ -52,10 +52,8 @@
 		<FormationOrder>2</FormationOrder>
 		<FormationGrouping>Standard</FormationGrouping>
 
-		<Is_Squashable>True</Is_Squashable>
 		<Scale_Factor>1.5</Scale_Factor>
 		<Affiliation>Underworld</Affiliation>
-
 
 		<Armor_Type>Armor_Infantry</Armor_Type>
 		<Damage>3</Damage>
@@ -163,7 +161,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>90.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>50</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -207,8 +204,8 @@
 		<Select_Box_Scale>0</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
 		<Mass>1.0</Mass>
-		
-		
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Movement_Animation_Speed>0.8</Movement_Animation_Speed>
 		<Rotation_Animation_Speed>20.0</Rotation_Animation_Speed>
@@ -350,7 +347,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>90.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>65</Select_Box_Scale>
 		<Max_Speed>2</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -394,8 +390,8 @@
 		<Select_Box_Scale>0</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
 		<Mass>1.0</Mass>
-		
-		
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Icon_Name>i_button_generic_wookie.tga</Icon_Name>
 
@@ -529,7 +525,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>90.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>65</Select_Box_Scale>
 
 		<Max_Speed>1</Max_Speed>
@@ -574,8 +569,8 @@
 		<Select_Box_Scale>0</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
 		<Mass>1.0</Mass>
-		
-		
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Movement_Animation_Speed>0.8</Movement_Animation_Speed>
 		<Rotation_Animation_Speed>20.0</Rotation_Animation_Speed>
@@ -715,7 +710,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>90.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>65</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -760,8 +754,8 @@
 		<Select_Box_Scale>10</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
 		<Mass>1.0</Mass>
-		
-		
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Mouse_Collide_Override_Sphere_Radius>10.0</Mouse_Collide_Override_Sphere_Radius>
 		<Is_Combustible>Yes</Is_Combustible>
@@ -909,7 +903,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>90.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>50</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -953,8 +946,8 @@
 		<Select_Box_Scale>0</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
 		<Mass>1.0</Mass>
-		
-		
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Mouse_Collide_Override_Sphere_Radius>10.0</Mouse_Collide_Override_Sphere_Radius>
 		<Is_Combustible>Yes</Is_Combustible>
@@ -1095,7 +1088,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>90.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>50</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
 		<Max_Speed>1</Max_Speed>
@@ -1140,8 +1132,8 @@
 		<Select_Box_Scale>0</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
 		<Mass>1.0</Mass>
-		
-		
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Mouse_Collide_Override_Sphere_Radius>10.0</Mouse_Collide_Override_Sphere_Radius>
 		<Is_Combustible>Yes</Is_Combustible>
@@ -1280,7 +1272,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>90.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>50</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -1325,8 +1316,8 @@
 		<Select_Box_Scale>0</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
 		<Mass>1.0</Mass>
-		
-		
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Movement_Animation_Speed>0.8</Movement_Animation_Speed>
 		<Rotation_Animation_Speed>20.0</Rotation_Animation_Speed>
@@ -1463,7 +1454,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>90.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>50</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>

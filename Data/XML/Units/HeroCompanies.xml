@@ -396,7 +396,7 @@
 		<!-- <Build_Cost_Credits>-1</Build_Cost_Credits>-->
 		<Build_Time_Seconds>0</Build_Time_Seconds>
 		<Tech_Level>1</Tech_Level>
-		
+
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>0</Required_Star_Base_Level>
 		<Required_Special_Structures />
@@ -491,7 +491,7 @@
 		<Damage>100</Damage>
 		<Build_Time_Seconds>0</Build_Time_Seconds>
 		<Tech_Level>1</Tech_Level>
-		
+
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>0</Required_Star_Base_Level>
 		<Required_Special_Structures />
@@ -538,7 +538,7 @@
 		<!-- <Build_Cost_Credits>-1</Build_Cost_Credits>-->
 		<Build_Time_Seconds>0</Build_Time_Seconds>
 		<Tech_Level>1</Tech_Level>
-		
+
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>0</Required_Star_Base_Level>
 		<Required_Special_Structures />
@@ -591,7 +591,6 @@
 
 		<Encyclopedia_Text>TEXT_TOOLTIP_VEERS_01</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_FIELD_COMMANDER</Encyclopedia_Unit_Class>
-		<Population_Value>1</Population_Value>
 	</HeroCompany>
 
 	<HeroCompany Name="Grand_Moff_Tarkin_Team">
@@ -628,14 +627,13 @@
 	<HeroCompany Name="Mara_Jade_Team">
 		<Text_ID>TEXT_HERO_MARA_JADE_TEAM</Text_ID>
 		<Icon_Name>i_button_mara_jade.tga</Icon_Name>
-		<Icon_Name />
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>50</Damage>
 		<Affiliation>Empire</Affiliation>
 		<!-- <Build_Cost_Credits>-1</Build_Cost_Credits>-->
 		<Build_Time_Seconds>0</Build_Time_Seconds>
 		<Tech_Level>1</Tech_Level>
-		
+
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>0</Required_Star_Base_Level>
 		<Required_Special_Structures />
@@ -745,7 +743,7 @@
 		<Damage>100</Damage>
 		<Build_Time_Seconds>0</Build_Time_Seconds>
 		<Tech_Level>1</Tech_Level>
-		
+
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>0</Required_Star_Base_Level>
 		<Required_Special_Structures />
@@ -779,7 +777,6 @@
 			<!-- Secondary ability -->
 			<Unit_Ability>
 				<Type>DEFEND</Type>
-				<Expiration_Seconds>20</Expiration_Seconds>
 				<Mod_Multiplier>WEAPON_DELAY_MULTIPLIER, 3.0f</Mod_Multiplier>
 				<Mod_Multiplier>SHIELD_REGEN_MULTIPLIER, 1.0f</Mod_Multiplier>
 				<Mod_Multiplier>ENERGY_REGEN_MULTIPLIER, 5.0f</Mod_Multiplier>
@@ -892,7 +889,7 @@
 		<!-- <Build_Cost_Credits>-1</Build_Cost_Credits>-->
 		<Build_Time_Seconds>0</Build_Time_Seconds>
 		<Tech_Level>1</Tech_Level>
-		
+
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>0</Required_Star_Base_Level>
 		<Required_Special_Structures />
@@ -938,7 +935,7 @@
 		<!-- <Build_Cost_Credits>-1</Build_Cost_Credits>-->
 		<Build_Time_Seconds>0</Build_Time_Seconds>
 		<Tech_Level>1</Tech_Level>
-		
+
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>0</Required_Star_Base_Level>
 		<Required_Special_Structures />
@@ -1018,7 +1015,7 @@
 		<!-- <Build_Cost_Credits>-1</Build_Cost_Credits>-->
 		<Build_Time_Seconds>0</Build_Time_Seconds>
 		<Tech_Level>1</Tech_Level>
-		
+
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>0</Required_Star_Base_Level>
 		<Required_Special_Structures />

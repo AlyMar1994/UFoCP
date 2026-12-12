@@ -90,7 +90,6 @@
 		<SFXEvent_Attack>Unit_Attack_Calamari</SFXEvent_Attack>
 		<SFXEvent_Guard>Unit_Guard_Calamari</SFXEvent_Guard>
 		<SFXEvent_Stop>Unit_Stop_Calamari</SFXEvent_Stop>
-		<SFXEvent_Barrage>Unit_Barrage_Calamari</SFXEvent_Barrage>
 		<SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_Calamari</SFXEvent_Move_Into_Asteroid_Field>
 		<SFXEvent_Move_Into_Nebula>Unit_Nebula_Calamari</SFXEvent_Move_Into_Nebula>
 		<SFXEvent_Damaged_By_Asteroid>SFX_Asteroid_Detonation</SFXEvent_Damaged_By_Asteroid>
@@ -236,8 +235,8 @@
 		<Required_Special_Structures />
 		<Required_Planets>MonCalimari, Kuat, Fondor, Sullust, Hypori, Mandalore</Required_Planets>
 		<Damage>70</Damage>
-		<Autoresolve_Health>7500</Autoresolve_Health>
 		<Tactical_Health>7500</Tactical_Health> <!-- was 6000 -->
+		<Shield_Points>2000</Shield_Points>
 		<Shield_Refresh_Rate>50</Shield_Refresh_Rate>
 		<Energy_Capacity>8000</Energy_Capacity>
 		<Energy_Refresh_Rate>800</Energy_Refresh_Rate>
@@ -283,7 +282,6 @@
 		<SFXEvent_Attack>Unit_Attack_Star_Destroyer</SFXEvent_Attack>
 		<SFXEvent_Guard>Unit_Guard_Star_Destroyer</SFXEvent_Guard>
 		<SFXEvent_Move_Opposite>Unit_Move_Opposite_Star_Destroyer</SFXEvent_Move_Opposite>
-		<SFXEvent_Barrage>Unit_Barrage_Star_Destroyer</SFXEvent_Barrage>
 		<SFXEvent_Stop>Unit_Stop_Star_Destroyer</SFXEvent_Stop>
 		<SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_Star_Destroyer</SFXEvent_Move_Into_Asteroid_Field>
 		<SFXEvent_Move_Into_Nebula>Unit_Nebula_Star_Destroyer</SFXEvent_Move_Into_Nebula>

@@ -276,12 +276,6 @@
 		<Max_Speed>1.0</Max_Speed>
 		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
 		<Custom_Soft_Footprint_Radius>3.5</Custom_Soft_Footprint_Radius>
-		<Custom_Hard_XExtent>2.0</Custom_Hard_XExtent>
-		<Custom_Hard_YExtent>2.0</Custom_Hard_YExtent>
-		<Space_Layer>Land</Space_Layer>
-		<UnitCollisionClass>Infantry</UnitCollisionClass>
-		<FormationSpacing>.3</FormationSpacing>
-		<MinimumPushReturnDistance>10</MinimumPushReturnDistance>
 		<OverrideAcceleration>0.05</OverrideAcceleration>
 		<OverrideDeceleration>0.05</OverrideDeceleration>
 		<Loop_Idle_Anim_00>No</Loop_Idle_Anim_00>
@@ -359,7 +353,6 @@
 
 		<Ground_Vehicle_Turret_Target>Yes</Ground_Vehicle_Turret_Target>
 
-		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Overall_Length>0.0</Overall_Length>
 		<Overall_Width>0.0</Overall_Width>
@@ -544,12 +537,6 @@
 		<Max_Speed>0.7</Max_Speed>
 		<Max_Rate_Of_Turn>20.0</Max_Rate_Of_Turn>
 		<Custom_Soft_Footprint_Radius>3.5</Custom_Soft_Footprint_Radius>
-		<Custom_Hard_XExtent>2.0</Custom_Hard_XExtent>
-		<Custom_Hard_YExtent>2.0</Custom_Hard_YExtent>
-		<Space_Layer>Land</Space_Layer>
-		<UnitCollisionClass>Infantry</UnitCollisionClass>
-		<FormationSpacing>.3</FormationSpacing>
-		<MinimumPushReturnDistance>10</MinimumPushReturnDistance>
 		<OverrideAcceleration>0.05</OverrideAcceleration>
 		<OverrideDeceleration>0.05</OverrideDeceleration>
 
@@ -595,8 +582,6 @@
 		<Projectile_Fire_Pulse_Count>4</Projectile_Fire_Pulse_Count>
 		<Projectile_Fire_Pulse_Delay_Seconds>0.2</Projectile_Fire_Pulse_Delay_Seconds>
 
-		<Land_FOW_Reveal_Range>250.0</Land_FOW_Reveal_Range>
-		<Targeting_Max_Attack_Distance>240.0</Targeting_Max_Attack_Distance>
 		<Ranged_Target_Z_Adjust>20.0</Ranged_Target_Z_Adjust>
 
 		<Targeting_Fire_Inaccuracy>Infantry, 2.0</Targeting_Fire_Inaccuracy>
@@ -648,7 +633,6 @@
 		<Occlusion_Silhouette_Enabled>1</Occlusion_Silhouette_Enabled>
 
 		<Ground_Vehicle_Turret_Target>Yes</Ground_Vehicle_Turret_Target>
-		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Overall_Length>20.0</Overall_Length><!-- Hand tweaked for vehicle pitching up and down on terrain -->
 		<Overall_Width>0.0</Overall_Width><!-- 0.0 means don't roll left and right on terrain -->
@@ -926,7 +910,6 @@
 		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Arc_Hammer</SFXEvent_Fleet_Move>
 		<SFXEvent_Attack>Unit_Attack_Arc_Hammer</SFXEvent_Attack>
 		<SFXEvent_Guard>Unit_Guard_Arc_Hammer</SFXEvent_Guard>
-		<SFXEvent_Barrage>Unit_Barrage_Arc_Hammer</SFXEvent_Barrage>
 		<SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_Arc_Hammer</SFXEvent_Move_Into_Asteroid_Field>
 		<SFXEvent_Move_Into_Nebula>Unit_Nebula_Arc_Hammer</SFXEvent_Move_Into_Nebula>
 		<SFXEvent_Damaged_By_Asteroid>SFX_Asteroid_Detonation</SFXEvent_Damaged_By_Asteroid>

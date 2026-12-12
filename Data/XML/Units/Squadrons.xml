@@ -323,7 +323,7 @@
 		<GUI_Row>1</GUI_Row>
 		<Is_Dummy>Yes</Is_Dummy>
 		<Formation_Priority>2</Formation_Priority>
-		<Is_Escort>Nos</Is_Escort>
+		<Is_Escort>No</Is_Escort>
 		<Is_Bomber>Yes</Is_Bomber>
 		<Damage>15</Damage>
 		<Affiliation>Rebel</Affiliation>
@@ -605,7 +605,6 @@
 		<Build_Time_Seconds>0</Build_Time_Seconds>
 		<Required_Timeline />
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
-		<Required_Tech_Structure />
 		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
 		<Squadron_Units>Z-95_Headhunter, Z-95_Headhunter</Squadron_Units>
 		<Squadron_Units>Z-95_Headhunter, Z-95_Headhunter, Z-95_Headhunter</Squadron_Units>
@@ -859,7 +858,6 @@
 		<Build_Time_Seconds>0</Build_Time_Seconds>
 		<Required_Timeline />
 		<Required_Star_Base_Level>0</Required_Star_Base_Level>
-		<Required_Tech_Structure />
 		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
 		<Squadron_Units>V-wing_Fighter_E, V-wing_Fighter_E</Squadron_Units>
 		<Squadron_Units>V-wing_Fighter_E, V-wing_Fighter_E, V-wing_Fighter_E</Squadron_Units>
@@ -921,7 +919,6 @@
 		<Build_Time_Seconds>0</Build_Time_Seconds>
 		<Required_Timeline />
 		<Required_Star_Base_Level>0</Required_Star_Base_Level>
-		<Required_Tech_Structure />
 		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
 		<Squadron_Units>V-wing_Fighter_R, V-wing_Fighter_R</Squadron_Units>
 		<Squadron_Units>V-wing_Fighter_R, V-wing_Fighter_R, V-wing_Fighter_R</Squadron_Units>
@@ -984,7 +981,6 @@
 		<Build_Time_Seconds>0</Build_Time_Seconds>
 		<Required_Timeline />
 		<Required_Star_Base_Level>0</Required_Star_Base_Level>
-		<Required_Tech_Structure />
 		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
 		<Squadron_Units>V-wing_Fighter_P, V-wing_Fighter_P</Squadron_Units>
 		<Squadron_Units>V-wing_Fighter_P, V-wing_Fighter_P, V-wing_Fighter_P</Squadron_Units>
@@ -1036,7 +1032,6 @@
 		<Override_Bounty_MP>100</Override_Bounty_MP>
 		<Required_Timeline />
 		<Required_Star_Base_Level>0</Required_Star_Base_Level>
-		<Required_Tech_Structure />
 		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
 		<Squadron_Units>Pirate_Fighter, Pirate_Fighter</Squadron_Units>
 		<Squadron_Units>Pirate_Fighter, Pirate_Fighter, Pirate_Fighter</Squadron_Units>

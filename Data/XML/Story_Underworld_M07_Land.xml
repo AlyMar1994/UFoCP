@@ -996,7 +996,7 @@ IG-88: Cluster located.  Proximity required for access.  -->
 		<Event Name="UM07_REMOVE_OBJECTIVE_KeepHeroesAlive_Manipulation">
 			<Event_Type>STORY_TRIGGER</Event_Type>
 			<Reward_Type>REMOVE_OBJECTIVE</Reward_Type>
-			<Reward_Param1>TEXT_UW_ACT02_M07_GOAL_04</Reward_Param1>xxx
+			<Reward_Param1>TEXT_UW_ACT02_M07_GOAL_04</Reward_Param1>
 			<Prereq>Underworld_A02M07_Speech_Line_12_Remove_Movie</Prereq>
 		</Event>
 

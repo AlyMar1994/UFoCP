@@ -67,7 +67,7 @@
 		<Land_FOW_Reveal_Range>130.0</Land_FOW_Reveal_Range>
 		<Space_FOW_Reveal_Range>600.0</Space_FOW_Reveal_Range>
 		<Targeting_Max_Attack_Distance>600.0</Targeting_Max_Attack_Distance>
-		<Death_Explosions>Small_Explosion_Space</Death_Explosions>
+		<Death_Explosions>Small_Explosion_Space_Empire</Death_Explosions>
 		<Death_SFXEvent_Start_Die>Unit_Tie_Fighter_Death_SFX</Death_SFXEvent_Start_Die>
 
 		<Damage_Type>Damage_Fighter</Damage_Type>
@@ -97,8 +97,6 @@
 		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Tie_Defender</SFXEvent_Fleet_Move>
 		<SFXEvent_Attack>Unit_Attack_Tie_Defender</SFXEvent_Attack>
 		<SFXEvent_Guard>Unit_Guard_Tie_Defender</SFXEvent_Guard>
-		<SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_Tie_Defender</SFXEvent_Move_Into_Asteroid_Field>
-		<SFXEvent_Move_Into_Nebula>Unit_Nebula_Tie_Defender</SFXEvent_Move_Into_Nebula>
 
 		<SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_LASER, Unit_HP_LASER_Tie_Defender</SFXEvent_Attack_Hardpoint>
 		<SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_MISSILE, Unit_HP_MISSILE_Tie_Defender</SFXEvent_Attack_Hardpoint>
@@ -126,8 +124,6 @@
 		<FormationOrder>1</FormationOrder>
 		<Out_Of_Combat_Defense_Adjustment>-1.0</Out_Of_Combat_Defense_Adjustment>
 		<Minimum_Follow_Distance>25.0</Minimum_Follow_Distance>
-		<Create_Team>Yes</Create_Team>
-		<Create_Team>TIE_Defender_Squadron</Create_Team>
 		<AI_Combat_Power>80</AI_Combat_Power>
 		<Collision_Box_Modifier>2.0</Collision_Box_Modifier>
 		<Targeting_Priority_Set>Fighter</Targeting_Priority_Set>
@@ -135,13 +131,16 @@
 		<Spin_Away_On_Death>Yes</Spin_Away_On_Death>
 		<Spin_Away_On_Death_Chance>0.2</Spin_Away_On_Death_Chance>
 		<Spin_Away_On_Death_Time>2.0f</Spin_Away_On_Death_Time>
-		<Spin_Away_On_Death_Explosion>Small_Explosion_Space</Spin_Away_On_Death_Explosion>
+		<Spin_Away_On_Death_Explosion>Small_Explosion_Space_Empire</Spin_Away_On_Death_Explosion>
 		<Spin_Away_On_Death_SFXEvent_Start_Die>Unit_Tie_Fighter_Spinning_By</Spin_Away_On_Death_SFXEvent_Start_Die>
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Strafe_Distance>500.0</Strafe_Distance>
 		<Population_Value>0</Population_Value>
 		<No_Colorization_Color>75, 75, 75, 255</No_Colorization_Color>
+
+		<Create_Team>Yes</Create_Team>
+		<Create_Team_Type>TIE_Defender_Squadron</Create_Team_Type>
 
 		<!-- Unit abilities description -->
 		<Unit_Abilities_Data SubObjectList="Yes">

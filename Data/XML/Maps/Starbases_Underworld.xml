@@ -82,7 +82,6 @@
 		<SFXEvent_Fire>Unit_Turbo_Fire</SFXEvent_Fire>
 		<SFXEvent_Select>Unit_Select_Rebel_Space_Station</SFXEvent_Select>
 		<SFXEvent_Attack>Unit_Attack_Rebel_Space_Station</SFXEvent_Attack>
-		<SFXEvent_Barrage>Unit_Barrage_Rebel_Space_Station</SFXEvent_Barrage>
 		<Death_SFXEvent_Start_Die>Unit_Space_Station_Death_SFX</Death_SFXEvent_Start_Die>
 
 		<SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_LASER, Unit_HP_LASER_Rebel_Space_Station</SFXEvent_Attack_Hardpoint>
@@ -221,7 +220,6 @@
 		<SFXEvent_Fire>Unit_Turbo_Fire</SFXEvent_Fire>
 		<SFXEvent_Select>Unit_Select_Rebel_Space_Station</SFXEvent_Select>
 		<SFXEvent_Attack>Unit_Attack_Rebel_Space_Station</SFXEvent_Attack>
-		<SFXEvent_Barrage>Unit_Barrage_Rebel_Space_Station</SFXEvent_Barrage>
 		<Death_SFXEvent_Start_Die>Unit_Space_Station_Death_SFX</Death_SFXEvent_Start_Die>
 
 		<SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_LASER, Unit_HP_LASER_Rebel_Space_Station</SFXEvent_Attack_Hardpoint>
@@ -309,7 +307,6 @@
 		<Energy_Refresh_Rate>1000</Energy_Refresh_Rate>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Death_Explosions>Huge_Explosion_Space</Death_Explosions>
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
 		<Build_Can_Be_Unlocked_By_Slicer>Yes</Build_Can_Be_Unlocked_By_Slicer>
 		<Reinforcement_Prevention_Radius>2000</Reinforcement_Prevention_Radius>
 
@@ -369,7 +366,6 @@
 		<SFXEvent_Fire>Unit_Turbo_Fire</SFXEvent_Fire>
 		<SFXEvent_Select>Unit_Select_Rebel_Space_Station</SFXEvent_Select>
 		<SFXEvent_Attack>Unit_Attack_Rebel_Space_Station</SFXEvent_Attack>
-		<SFXEvent_Barrage>Unit_Barrage_Rebel_Space_Station</SFXEvent_Barrage>
 		<Death_SFXEvent_Start_Die>Unit_Space_Station_Death_SFX</Death_SFXEvent_Start_Die>
 
 		<SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_LASER, Unit_HP_LASER_Rebel_Space_Station</SFXEvent_Attack_Hardpoint>
@@ -458,7 +454,6 @@
 		<Energy_Refresh_Rate>1000</Energy_Refresh_Rate>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Death_Explosions>Huge_Explosion_Space</Death_Explosions>
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
 		<Build_Can_Be_Unlocked_By_Slicer>Yes</Build_Can_Be_Unlocked_By_Slicer>
 		<Reinforcement_Prevention_Radius>2000</Reinforcement_Prevention_Radius>
 
@@ -529,7 +524,6 @@
 		<SFXEvent_Fire>Unit_Turbo_Fire</SFXEvent_Fire>
 		<SFXEvent_Select>Unit_Select_Rebel_Space_Station</SFXEvent_Select>
 		<SFXEvent_Attack>Unit_Attack_Rebel_Space_Station</SFXEvent_Attack>
-		<SFXEvent_Barrage>Unit_Barrage_Rebel_Space_Station</SFXEvent_Barrage>
 		<Death_SFXEvent_Start_Die>Unit_Space_Station_Death_SFX</Death_SFXEvent_Start_Die>
 
 		<SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_LASER, Unit_HP_LASER_Rebel_Space_Station</SFXEvent_Attack_Hardpoint>
@@ -621,7 +615,6 @@
 		<Energy_Refresh_Rate>1000</Energy_Refresh_Rate>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Death_Explosions>Huge_Explosion_Space</Death_Explosions>
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
 		<Build_Can_Be_Unlocked_By_Slicer>Yes</Build_Can_Be_Unlocked_By_Slicer>
 		<Reinforcement_Prevention_Radius>2000</Reinforcement_Prevention_Radius>
 
@@ -698,7 +691,6 @@
 		<SFXEvent_Fire>Unit_Turbo_Fire</SFXEvent_Fire>
 		<SFXEvent_Select>Unit_Select_Rebel_Space_Station</SFXEvent_Select>
 		<SFXEvent_Attack>Unit_Attack_Rebel_Space_Station</SFXEvent_Attack>
-		<SFXEvent_Barrage>Unit_Barrage_Rebel_Space_Station</SFXEvent_Barrage>
 		<Death_SFXEvent_Start_Die>Unit_Space_Station_Death_SFX</Death_SFXEvent_Start_Die>
 
 		<SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_LASER, Unit_HP_LASER_Rebel_Space_Station</SFXEvent_Attack_Hardpoint>

@@ -60,7 +60,6 @@
 		<SFXEvent_Select>Unit_Select_C3PO</SFXEvent_Select>
 		<SFXEvent_Move>Unit_Move_C3PO</SFXEvent_Move>
 		<SFXEvent_Fleet_Move>Unit_Fleet_Move_C3PO</SFXEvent_Fleet_Move>
-		<SFXEvent_Attacked>Unit_Attacked_C3PO</SFXEvent_Attacked>
 		<SFXEvent_Guard>Unit_Guard_C3PO</SFXEvent_Guard>
 		<Death_SFXEvent_Start_Die>Unit_Defeat_C3PO</Death_SFXEvent_Start_Die>
 
@@ -336,9 +335,6 @@
 		<Death_Explosions>Medium_Explosion_Space</Death_Explosions>
 		<Asteroid_Damage_Hit_Particles>Small_Damage_Space</Asteroid_Damage_Hit_Particles>
 
-		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>		<!-- AM1994: TODO: NOT ON Gallofree_Transport.  May be unnecessary. -->
-		<Turret_Elevate_Extent_Degrees>90</Turret_Elevate_Extent_Degrees>		<!-- AM1994: TODO: NOT ON Gallofree_Transport.  May be unnecessary. -->
-
 		<Land_FOW_Reveal_Range>200.00</Land_FOW_Reveal_Range>
 		<Space_FOW_Reveal_Range>700.00</Space_FOW_Reveal_Range>
 		<Dense_FOW_Reveal_Range_Multiplier>0.20</Dense_FOW_Reveal_Range_Multiplier>
@@ -369,13 +365,11 @@
 
 		<Ranged_Target_Z_Adjust>0.00</Ranged_Target_Z_Adjust>
 
-		<MovementClass>Space</MovementClass>
 		<CategoryMask>Transport</CategoryMask>
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<Hover_Offset>30.00</Hover_Offset>
 		<Landing_Transport_Variant>Gallofree_Transport_Landing</Landing_Transport_Variant>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
-		<Targeting_Priority_Set>Fighter</Targeting_Priority_Set>		<!-- AM1994: TODO: NOT ON Gallofree_Transport.  May be unnecessary. -->
 
 		<Guard_Chase_Range>1000.0</Guard_Chase_Range>		<!-- AM1994: TODO: NOT ON Gallofree_Transport.  May be unnecessary. -->
 		<Idle_Chase_Range>400.0</Idle_Chase_Range>		<!-- AM1994: TODO: NOT ON Gallofree_Transport.  May be unnecessary. -->
@@ -482,7 +476,6 @@
 
 		<Garrison_Category>Infantry</Garrison_Category>
 		<Land_FOW_Reveal_Range>200.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 
 		<Max_Speed>.8</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -559,8 +552,8 @@
 					Rebel_Rapid_Fire_Laser_Turret
 				</Applicable_Unit_Types>
 
-				<!--	  		<Damage_Amount>0.0</Damage_Amount>-->
-				<!--	  		<Damage_Application_Time_In_Secs>2.3893</Damage_Application_Time_In_Secs>-->
+				<!--<Damage_Amount>0.0</Damage_Amount>-->
+				<!--<Damage_Application_Time_In_Secs>2.3893</Damage_Application_Time_In_Secs>-->
 				<Lightning_Effect_Name>Hack_Electicity_Zaps</Lightning_Effect_Name>
 				<Lightning_Source_Bone_Name />
 				<Lightning_Target_Bone_Name>B_Turret</Lightning_Target_Bone_Name>
@@ -623,8 +616,8 @@
 					Swamp_Speeder_Captured
 				</Applicable_Unit_Types>
 
-				<!--				<Damage_Amount>0.0</Damage_Amount>-->
-				<!--				<Damage_Application_Time_In_Secs>2.3893</Damage_Application_Time_In_Secs>-->
+				<!--<Damage_Amount>0.0</Damage_Amount>-->
+				<!--<Damage_Application_Time_In_Secs>2.3893</Damage_Application_Time_In_Secs>-->
 				<Lightning_Effect_Name>Repair_Electicity_Zaps</Lightning_Effect_Name>
 				<Lightning_Source_Bone_Name />
 				<Lightning_Target_Bone_Name>B_Turret</Lightning_Target_Bone_Name>

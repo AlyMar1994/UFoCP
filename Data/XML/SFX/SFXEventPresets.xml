@@ -59,6 +59,8 @@
 		<Max_Instances>1</Max_Instances>
 		<Min_Volume>60</Min_Volume>
 		<Max_Volume>60</Max_Volume>
+		<Min_Pitch>100</Min_Pitch>
+		<Max_Pitch>100</Max_Pitch>
 	</SFXEvent>
 
 	<SFXEvent Name="Preset_UR_MOVIE">

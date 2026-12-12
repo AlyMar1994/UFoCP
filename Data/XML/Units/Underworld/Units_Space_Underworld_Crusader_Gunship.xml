@@ -73,7 +73,6 @@
 		<Death_Clone>Damage_Normal, Crusader_Gunship_Death_Clone</Death_Clone>
 
 		<Space_FOW_Reveal_Range>1200.0</Space_FOW_Reveal_Range>
-		<Space_FOW_Reveal_Range>1200.0</Space_FOW_Reveal_Range>
 		<Targeting_Max_Attack_Distance>800.0</Targeting_Max_Attack_Distance>
 
 		<Hardpoints>
@@ -102,7 +101,6 @@
 		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Crusader</SFXEvent_Fleet_Move>
 		<SFXEvent_Attack>Unit_Attack_Crusader</SFXEvent_Attack>
 		<SFXEvent_Guard>Unit_Guard_Crusader</SFXEvent_Guard>
-		<SFXEvent_Barrage>Unit_Barrage_Crusader</SFXEvent_Barrage>
 
 		<SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_LASER, Unit_HP_LASER_Crusader</SFXEvent_Attack_Hardpoint>
 		<SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_MISSILE, Unit_HP_MISSILE_Crusader</SFXEvent_Attack_Hardpoint>
@@ -119,7 +117,6 @@
 		<Death_SFXEvent_Start_Die>Unit_Corvette_Death_SFX</Death_SFXEvent_Start_Die>
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
-		<MovementClass>Space</MovementClass>
 		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
 		<Idle_Chase_Range>400.0</Idle_Chase_Range>
 		<Attack_Move_Response_Range>400.0</Attack_Move_Response_Range>

@@ -792,7 +792,6 @@
 		<SFXEvent_Move>Unit_Move_TIE_Bomber</SFXEvent_Move>
 		<SFXEvent_Fleet_Move>Unit_Fleet_Move_TIE_Bomber</SFXEvent_Fleet_Move>
 		<SFXEvent_Attack>Unit_Attack_TIE_Bomber</SFXEvent_Attack>
-		<SFXEvent_Select>Unit_Select_TIE_Bomber</SFXEvent_Select>
 		<SFXEvent_Guard>Unit_Guard_TIE_Bomber</SFXEvent_Guard>
 		<SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_TIE_Bomber</SFXEvent_Move_Into_Asteroid_Field>
 		<SFXEvent_Move_Into_Nebula>Unit_Nebula_TIE_Bomber</SFXEvent_Move_Into_Nebula>
@@ -867,7 +866,6 @@
 		<Turret_Rotate_Extent_Degrees>20</Turret_Rotate_Extent_Degrees>
 		<Turret_Elevate_Extent_Degrees>40</Turret_Elevate_Extent_Degrees>
 		<Select_Box_Scale>70</Select_Box_Scale>
-		<Max_Lift>4</Max_Lift>
 		<Select_Box_Z_Adjust>-1</Select_Box_Z_Adjust>
 
 		<Mouse_Collide_Override_Sphere_Radius>50.0</Mouse_Collide_Override_Sphere_Radius>
@@ -945,7 +943,6 @@
 		<SFXEvent_Ambient_Moving>Unit_TIE_Fighter_Fly_By</SFXEvent_Ambient_Moving>
 		<SFXEvent_Ambient_Moving_Min_Delay_Seconds>5</SFXEvent_Ambient_Moving_Min_Delay_Seconds>
 		<SFXEvent_Ambient_Moving_Max_Delay_Seconds>10</SFXEvent_Ambient_Moving_Max_Delay_Seconds>
-		<SFXEvent_Engine_Cinematic_Focus_Loop />
 		<SFXEvent_Engine_Cinematic_Focus_Loop>Unit_TIE_Fighter_Cinematic_Engine_Loop</SFXEvent_Engine_Cinematic_Focus_Loop>
 
 		<CategoryMask>Fighter | AntiBomber</CategoryMask>
@@ -1079,7 +1076,6 @@
 		<SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_TIE_Fighter</SFXEvent_Move_Into_Asteroid_Field>
 		<SFXEvent_Move_Into_Nebula>Unit_Nebula_TIE_Fighter</SFXEvent_Move_Into_Nebula>
 
-		<SFXEvent_Hardpoint>Unit_Hardpoint_TIE_Fighter</SFXEvent_Hardpoint>
 		<SFXEvent_Ambient_Moving>Unit_X_Wing_Fly_By</SFXEvent_Ambient_Moving>
 		<SFXEvent_Ambient_Moving_Min_Delay_Seconds>5</SFXEvent_Ambient_Moving_Min_Delay_Seconds>
 		<SFXEvent_Ambient_Moving_Max_Delay_Seconds>10</SFXEvent_Ambient_Moving_Max_Delay_Seconds>

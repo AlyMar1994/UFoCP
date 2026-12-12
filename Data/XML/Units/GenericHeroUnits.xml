@@ -6,13 +6,13 @@
 		<Icon_Name>i_button_scout_droid.tga</Icon_Name>
 		<Mass>1.0</Mass>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Is_Sprite>No</Is_Sprite>
+		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Type>Walk</Type>
 		<Affiliation>Empire</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<!--  <Damage>2</Damage>-->
-		
+
 		<Is_Generic_Hero>Yes</Is_Generic_Hero>
 		<Attach_To_Flagship_During_Space_Battle>Yes</Attach_To_Flagship_During_Space_Battle>
 		<Stay_In_Transport_During_Ground_Battle>Yes</Stay_In_Transport_During_Ground_Battle>
@@ -66,13 +66,13 @@
 		<Icon_Name>i_button_smuggler.tga</Icon_Name>
 		<Mass>1.0</Mass>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Is_Sprite>No</Is_Sprite>
+		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Type>Walk</Type>
 		<Affiliation>Empire</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<!--  <Damage>2</Damage>-->
-		
+
 		<Is_Generic_Hero>Yes</Is_Generic_Hero>
 		<Attach_To_Flagship_During_Space_Battle>Yes</Attach_To_Flagship_During_Space_Battle>
 		<Stay_In_Transport_During_Ground_Battle>Yes</Stay_In_Transport_During_Ground_Battle>
@@ -126,13 +126,13 @@
 		<Icon_Name>i_button_smuggler.tga</Icon_Name>
 		<Mass>1.0</Mass>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Is_Sprite>No</Is_Sprite>
+		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Type>Walk</Type>
 		<Affiliation>Rebel</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<!--  <Damage>2</Damage>-->
-		
+
 		<Is_Generic_Hero>Yes</Is_Generic_Hero>
 		<Attach_To_Flagship_During_Space_Battle>Yes</Attach_To_Flagship_During_Space_Battle>
 		<Stay_In_Transport_During_Ground_Battle>Yes</Stay_In_Transport_During_Ground_Battle>
@@ -186,13 +186,13 @@
 		<Icon_Name>i_button_smuggler.tga</Icon_Name>
 		<Mass>1.0</Mass>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Is_Sprite>No</Is_Sprite>
+		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Type>Walk</Type>
 		<Affiliation>Rebel</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<!--  <Damage>2</Damage>-->
-		
+
 		<Is_Generic_Hero>Yes</Is_Generic_Hero>
 		<Attach_To_Flagship_During_Space_Battle>Yes</Attach_To_Flagship_During_Space_Battle>
 		<Stay_In_Transport_During_Ground_Battle>Yes</Stay_In_Transport_During_Ground_Battle>
@@ -243,12 +243,12 @@
 		<Icon_Name>i_button_bounty_hunter.tga</Icon_Name>
 		<Mass>1.0</Mass>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Is_Sprite>No</Is_Sprite>
+		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Type>Walk</Type>
 		<Affiliation>Empire</Affiliation>
 		<Political_Control>0</Political_Control>
 
-		
+
 		<Is_Generic_Hero>Yes</Is_Generic_Hero>
 		<Attach_To_Flagship_During_Space_Battle>Yes</Attach_To_Flagship_During_Space_Battle>
 		<Stay_In_Transport_During_Ground_Battle>Yes</Stay_In_Transport_During_Ground_Battle>
@@ -302,12 +302,12 @@
 		<Icon_Name>i_button_bounty_hunter.tga</Icon_Name>
 		<Mass>1.0</Mass>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Is_Sprite>No</Is_Sprite>
+		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Type>Walk</Type>
 		<Affiliation>Rebel</Affiliation>
 		<Political_Control>0</Political_Control>
 
-		
+
 		<Is_Generic_Hero>Yes</Is_Generic_Hero>
 		<Attach_To_Flagship_During_Space_Battle>Yes</Attach_To_Flagship_During_Space_Battle>
 		<Stay_In_Transport_During_Ground_Battle>Yes</Stay_In_Transport_During_Ground_Battle>
@@ -365,8 +365,8 @@
 
 		<Icon_Name>i_button_RI_field_commander_bust.tga</Icon_Name>
 		<Mass>1.0</Mass>
-		<Scale_Factor>1.0</Scale_Factor>
-		<Is_Sprite>No</Is_Sprite>
+		<Scale_Factor>1.5</Scale_Factor>
+		<!--<Is_Sprite>No</Is_Sprite>-->
 
 		<Affiliation>Rebel</Affiliation>
 		<Political_Control>0</Political_Control>
@@ -379,7 +379,6 @@
 		<Loop_Idle_Anim_00>No</Loop_Idle_Anim_00>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<CanCellStack>Yes</CanCellStack>
-		<Mass>1.0</Mass>
 		<Armor_Type>Armor_Hero</Armor_Type>
 
 		<Movement_Animation_Speed>0.65</Movement_Animation_Speed>
@@ -397,10 +396,9 @@
 		<OverrideDeceleration>.07</OverrideDeceleration>
 		<FormationOrder>2</FormationOrder>
 
-		<Scale_Factor>1.5</Scale_Factor>
-		<Is_Sprite>No</Is_Sprite>
+		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Shield_Points>0</Shield_Points>
-		
+
 		<Tactical_Health>30</Tactical_Health>
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>0</Energy_Capacity>
@@ -525,8 +523,8 @@
 		<Land_Model_Name>RI_Fieldcommander.ALO</Land_Model_Name>
 		<Icon_Name>i_button_field_commander.tga</Icon_Name>
 		<Mass>1.0</Mass>
-		<Scale_Factor>1.0</Scale_Factor>
-		<Is_Sprite>No</Is_Sprite>
+		<Scale_Factor>1.5</Scale_Factor>
+		<!--<Is_Sprite>No</Is_Sprite>-->
 
 		<Affiliation>Empire</Affiliation>
 		<Political_Control>0</Political_Control>
@@ -539,7 +537,6 @@
 		<Loop_Idle_Anim_00>No</Loop_Idle_Anim_00>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<CanCellStack>Yes</CanCellStack>
-		<Mass>1.0</Mass>
 		<Movement_Animation_Speed>0.8</Movement_Animation_Speed>
 		<Rotation_Animation_Speed>20.0</Rotation_Animation_Speed>
 
@@ -552,10 +549,9 @@
 		<UnitCollisionClass>Infantry</UnitCollisionClass>
 		<FormationSpacing>0.5</FormationSpacing>
 
-		<Scale_Factor>1.5</Scale_Factor>
-		<Is_Sprite>No</Is_Sprite>
+		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Shield_Points>0</Shield_Points>
-		
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
@@ -649,8 +645,8 @@
 		<Land_Model_Anim_Override_Name>EI_TROOPER.ALO</Land_Model_Anim_Override_Name>
 		<Icon_Name>i_button_ei_field_commander_bust.tga</Icon_Name>
 		<Mass>1.0</Mass>
-		<Scale_Factor>1.0</Scale_Factor>
-		<Is_Sprite>No</Is_Sprite>
+		<Scale_Factor>1.5</Scale_Factor>
+		<!--<Is_Sprite>No</Is_Sprite>-->
 
 		<Affiliation>Empire</Affiliation>
 		<Political_Control>0</Political_Control>
@@ -663,7 +659,6 @@
 		<Loop_Idle_Anim_00>No</Loop_Idle_Anim_00>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<CanCellStack>Yes</CanCellStack>
-		<Mass>1.0</Mass>
 		<Armor_Type>Armor_Hero</Armor_Type>
 
 		<Movement_Animation_Speed>0.8</Movement_Animation_Speed>
@@ -681,10 +676,9 @@
 		<OverrideDeceleration>.05</OverrideDeceleration>
 		<FormationOrder>2</FormationOrder>
 
-		<Scale_Factor>1.5</Scale_Factor>
-		<Is_Sprite>No</Is_Sprite>
+		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Shield_Points>0</Shield_Points>
-		
+
 		<Tactical_Health>30</Tactical_Health>
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>0</Energy_Capacity>
@@ -809,13 +803,13 @@
 		<Icon_Name>i_button_RI_fleet_commander_bust.tga</Icon_Name>
 		<Mass>1.0</Mass>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Is_Sprite>No</Is_Sprite>
+		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Type>Walk</Type>
 		<Affiliation>Rebel</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<!--		<Damage>2</Damage>-->
-		
+
 		<Is_Generic_Hero>Yes</Is_Generic_Hero>
 		<Execute_Script_On_Type>True</Execute_Script_On_Type>
 		<Lua_Script>FleetCommander</Lua_Script>
@@ -860,13 +854,13 @@
 		<Icon_Name>i_button_ei_fleet_commander_bust.tga</Icon_Name>
 		<Mass>1.0</Mass>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Is_Sprite>No</Is_Sprite>
+		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Type>Walk</Type>
 		<Affiliation>Empire</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<!--		<Damage>2</Damage>-->
-		
+
 		<Execute_Script_On_Type>True</Execute_Script_On_Type>
 		<Lua_Script>FleetCommander</Lua_Script>
 		<Is_Generic_Hero>Yes</Is_Generic_Hero>
@@ -909,13 +903,13 @@
 		<Icon_Name>i_button_field_commander.tga</Icon_Name>
 		<Mass>1.0</Mass>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Is_Sprite>No</Is_Sprite>
+		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Type>Walk</Type>
 		<Affiliation>Rebel</Affiliation>
 		<Political_Control>0</Political_Control>
 
 		<!--  <Damage>2</Damage>-->
-		
+
 		<Is_Generic_Hero>Yes</Is_Generic_Hero>
 		<Attach_To_Flagship_During_Space_Battle>No</Attach_To_Flagship_During_Space_Battle>
 		<Stay_In_Transport_During_Ground_Battle>Yes</Stay_In_Transport_During_Ground_Battle>
@@ -949,7 +943,7 @@
 		<Icon_Name>i_button_field_commander.tga</Icon_Name>
 		<Mass>1.0</Mass>
 		<Scale_Factor>1.5</Scale_Factor>
-		<Is_Sprite>No</Is_Sprite>
+		<!--<Is_Sprite>No</Is_Sprite>-->
 
 		<Affiliation>Rebel</Affiliation>
 		<Political_Control>0</Political_Control>
@@ -963,7 +957,6 @@
 		<Loop_Idle_Anim_00>No</Loop_Idle_Anim_00>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<CanCellStack>Yes</CanCellStack>
-		<Mass>1.0</Mass>
 		<Movement_Animation_Speed>0.8</Movement_Animation_Speed>
 		<Rotation_Animation_Speed>20.0</Rotation_Animation_Speed>
 
@@ -977,10 +970,9 @@
 		<UnitCollisionClass>Infantry</UnitCollisionClass>
 		<FormationSpacing>0.5</FormationSpacing>
 
-		<Scale_Factor>1.5</Scale_Factor>
-		<Is_Sprite>No</Is_Sprite>
+		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Shield_Points>0</Shield_Points>
-		
+
 		<Tactical_Health>100</Tactical_Health>
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>0</Energy_Capacity>

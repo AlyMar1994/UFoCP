@@ -227,7 +227,7 @@
 		<Death_Persistence_Duration>20</Death_Persistence_Duration>
 		<Death_Explosions_End>Huge_Explosion_Land</Death_Explosions_End>
 		<Death_SFXEvent_End_Die>Unit_Calamari_Death_SFX</Death_SFXEvent_End_Die>
-		<IsDeathClone>True</IsDeathClone>
+		<IsDeathCloneObstacle>True</IsDeathCloneObstacle>
 		<Specific_Death_Anim_Index>0</Specific_Death_Anim_Index>
 		<CategoryMask>None</CategoryMask>
 		<Remove_Upon_Death>True</Remove_Upon_Death>

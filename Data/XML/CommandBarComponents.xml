@@ -1088,7 +1088,6 @@
 		<Blank_Texture_Name>i_button_hologram_land.tga</Blank_Texture_Name>
 		<Mouse_Over_Texture_Name>i_button_hologram_land.tga</Mouse_Over_Texture_Name>
 		<Build_Texture_Name>i_button_build_land.tga</Build_Texture_Name>
-		<Group>Build_Queue</Group>
 		<Group>Build_Queue_Land</Group>
 		<Scale>1.0</Scale>
 		<No_Hidden_Collision>True</No_Hidden_Collision>
@@ -4238,11 +4237,13 @@
 
 	<CommandBarComponent Name="b_special_weapon">
 		<Type>Button</Type>
-		<Tooltip_Text />
 		<Blank_Texture_Name>i_button_back_new.tga</Blank_Texture_Name>
-		<Icon_Alternate_Texture_Name>i_button_command_bar_ion_cannon.tga
-			i_button_command_bar_hyper_gun.tga i_button_command_bar_station_turret.tga
-			i_button_command_bar_bombing_run.tga</Icon_Alternate_Texture_Name>
+		<Icon_Alternate_Texture_Name>
+			i_button_command_bar_ion_cannon.tga
+			i_button_command_bar_hyper_gun.tga
+			i_button_command_bar_station_turret.tga
+			i_button_command_bar_bombing_run.tga
+		</Icon_Alternate_Texture_Name>
 		<Mouse_Over_Texture_Name>i_button_heros_over.tga</Mouse_Over_Texture_Name>
 		<Selected_Texture_Name>i_button_heros_over.tga</Selected_Texture_Name>
 		<Disabled_Texture_Name>i_button_disabled.tga</Disabled_Texture_Name>
@@ -4252,14 +4253,18 @@
 		<Disabled>True</Disabled>
 		<Scale>1.0</Scale>
 		<Selected_Alpha>True</Selected_Alpha>
-		<Tooltip_Text>TEXT_TOOLTIP_IONC_BUTTON TEXT_TOOLTIP_HYPERV_BUTTON
-			TEXT_TOOLTIP_PLASMAC_BUTTON TEXT_TOOLTIP_BOMBRUN_BUTTON TEXT_TOOLTIP_REQUIRES_COMM_ARRAY</Tooltip_Text>
+		<Tooltip_Text>
+			TEXT_TOOLTIP_IONC_BUTTON
+			TEXT_TOOLTIP_HYPERV_BUTTON
+			TEXT_TOOLTIP_PLASMAC_BUTTON
+			TEXT_TOOLTIP_BOMBRUN_BUTTON
+			TEXT_TOOLTIP_REQUIRES_COMM_ARRAY
+		</Tooltip_Text>
 		<Click_Shift>True</Click_Shift>
 	</CommandBarComponent>
 
 	<CommandBarComponent Name="b_special_weapon2">
 		<Type>Button</Type>
-		<Tooltip_Text />
 		<Blank_Texture_Name>i_button_back_new.tga</Blank_Texture_Name>
 		<Icon_Texture_Name>i_button_command_bar_ping.tga</Icon_Texture_Name>
 		<Mouse_Over_Texture_Name>i_button_heros_over.tga</Mouse_Over_Texture_Name>
@@ -4276,7 +4281,6 @@
 
 	<CommandBarComponent Name="b_reinforcement">
 		<Type>Button</Type>
-		<Tooltip_Text />
 		<Blank_Texture_Name>i_button_back_new.tga</Blank_Texture_Name>
 		<Icon_Alternate_Texture_Name>i_button_command_bar_reinforcements.tga
 			i_button_command_bar_reinforcements.tga i_button_command_bar_hyper_gun.tga</Icon_Alternate_Texture_Name>
@@ -4412,7 +4416,6 @@
 
 	<CommandBarComponent Name="c_button05">
 		<Type>Button</Type>
-		<Tooltip_Text>TEXT_TOOLTIP_GUARD TEXT_TOOLTIP_GUARD_BUTTON_01</Tooltip_Text>
 		<Blank_Texture_Name>i_button_back_new.tga</Blank_Texture_Name>
 		<Icon_Texture_Name>i_button_command_bar_guard.tga</Icon_Texture_Name>
 		<Mouse_Over_Texture_Name>i_button_heros_over.tga</Mouse_Over_Texture_Name>
@@ -6970,7 +6973,6 @@
 		<Blank_Texture_Name>i_button_hologram_land.tga</Blank_Texture_Name>
 		<Mouse_Over_Texture_Name>i_button_hologram_land.tga</Mouse_Over_Texture_Name>
 		<Build_Texture_Name>i_button_build_land.tga</Build_Texture_Name>
-		<Group>Tactical_Build_Queue</Group>
 		<Group>Tactical_Build_Queue_Land</Group>
 		<Scale>1.0</Scale>
 		<No_Hidden_Collision>True</No_Hidden_Collision>
@@ -7356,7 +7358,6 @@
 		<Icon_Texture_Name>i_bar_icons_land.tga</Icon_Texture_Name>
 		<No_Shell>True</No_Shell>
 		<Scale>1.0</Scale>
-		<Default_Offset>32 0</Default_Offset>
 		<Base_Layer>0</Base_Layer>
 		<Tooltip_Text>TEXT_TOOLTIP_GROUND_LEVEL</Tooltip_Text>
 		<Default_Offset>34 -26</Default_Offset>
@@ -8327,7 +8328,6 @@
 		<Type>TextButton</Type>
 		<Icon_Texture_Name>i_button_skirmish_reinforcements.tga</Icon_Texture_Name>
 		<Build_Texture_Name>i_button_build.tga</Build_Texture_Name>
-		<Type>TextButton</Type>
 		<Blank_Texture_Name>i_button_unit_frame_dark.tga</Blank_Texture_Name>
 		<Mouse_Over_Texture_Name>i_button_unit_frame_space.tga</Mouse_Over_Texture_Name>
 		<Selected_Texture_Name>i_button_unit_frame_space.tga</Selected_Texture_Name>
@@ -8346,7 +8346,6 @@
 		<Type>TextButton</Type>
 		<Icon_Texture_Name>i_button_skirmish_reinforcements.tga</Icon_Texture_Name>
 		<Build_Texture_Name>i_button_build.tga</Build_Texture_Name>
-		<Type>TextButton</Type>
 		<Blank_Texture_Name>i_button_unit_frame_dark.tga</Blank_Texture_Name>
 		<Mouse_Over_Texture_Name>i_button_unit_frame_space.tga</Mouse_Over_Texture_Name>
 		<Selected_Texture_Name>i_button_unit_frame_space.tga</Selected_Texture_Name>
@@ -8555,7 +8554,6 @@
 		<Icon_Alternate_Texture_Name>failed_box.tga</Icon_Alternate_Texture_Name>
 		<Scale>1.0</Scale>
 		<No_Shell>True</No_Shell>
-		<Base_Layer>5</Base_Layer>
 		<Font_Name>EmpireAtWar-Medium</Font_Name>
 		<Font_Point_Size>6</Font_Point_Size>
 		<Text_Outline>True</Text_Outline>
@@ -9161,7 +9159,6 @@
 		<Scale>1.0</Scale>
 		<Tab>True</Tab>
 		<Toggle>True</Toggle>
-		<Click_Shift>True</Click_Shift>
 		<Disable_Darken>True</Disable_Darken>
 	</CommandBarComponent>
 
@@ -9178,7 +9175,6 @@
 		<Selected_Alpha>True</Selected_Alpha>
 		<Click_Shift>True</Click_Shift>
 		<Scale>1.0</Scale>
-		<Click_Shift>True</Click_Shift>
 		<Tab>True</Tab>
 		<Toggle>True</Toggle>
 		<Disable_Darken>True</Disable_Darken>
@@ -9200,7 +9196,6 @@
 		<Scale>1.0</Scale>
 		<Tab>True</Tab>
 		<Toggle>True</Toggle>
-		<Click_Shift>True</Click_Shift>
 		<Disable_Darken>True</Disable_Darken>
 	</CommandBarComponent>
 
@@ -9217,7 +9212,6 @@
 		<Selected_Alpha>True</Selected_Alpha>
 		<Click_Shift>True</Click_Shift>
 		<Scale>1.0</Scale>
-		<Click_Shift>True</Click_Shift>
 		<Tab>True</Tab>
 		<Toggle>True</Toggle>
 		<Disable_Darken>True</Disable_Darken>
@@ -11789,7 +11783,6 @@
 
 	<CommandBarComponent Name="unit_pad00">
 		<Type>TextButton</Type>
-		<Blank_Texture_Name>i_button_buildings.tga</Blank_Texture_Name>
 		<Icon_Alternate_Texture_Name>i_button_buildings00.tga i_button_buildings01.tga
 			i_button_buildings02.tga i_button_buildings03.tga i_button_buildings04.tga
 			i_button_buildings03.tga i_button_buildings02.tga i_button_buildings01.tga</Icon_Alternate_Texture_Name>
@@ -12346,7 +12339,7 @@
 		<Font_Point_Size>6</Font_Point_Size>
 		<Color>255 255 255 255</Color>
 		<Text_Offset>0 0</Text_Offset>
-		<Size>37` 10</Size>
+		<Size>37 10</Size>
 		<Offset_Render>True</Offset_Render>
 		<Left_Justified>True</Left_Justified>
 		<Base_Layer>7</Base_Layer>

@@ -66,7 +66,6 @@
 		<Damage_Hit_Particles>Rebel_Bombing_Run_Explosion_Land</Damage_Hit_Particles>
 		<Shield_Hit_Particles>Projectile_Shield_Absorb_Small</Shield_Hit_Particles>
 		<Damaged_Smoke_Asset_Name>P_Smoke_Small02.alo</Damaged_Smoke_Asset_Name>
-		<Death_Explosions>Medium_Explosion_Land</Death_Explosions>
 		<CategoryMask>Air</CategoryMask>
 		<AI_Combat_Power>150</AI_Combat_Power>
 		<MovementClass>BombingRun</MovementClass>
@@ -135,15 +134,15 @@
 		<Energy_Capacity>500</Energy_Capacity>
 		<Energy_Refresh_Rate>10</Energy_Refresh_Rate>
 
-		<SFXEvent_Fire>Unit_Y_Wing_Fire</SFXEvent_Fire>
-		<SFXEvent_Select>Unit_Select_Y_Wing</SFXEvent_Select>
-		<SFXEvent_Move>Unit_Move_Y_Wing</SFXEvent_Move>
-		<SFXEvent_Attack>Unit_Attack_Y_Wing</SFXEvent_Attack>
-		<SFXEvent_Guard>Unit_Guard_Y_Wing</SFXEvent_Guard>
+		<SFXEvent_Fire>Unit_Rebel_Ship_Laser_Fire</SFXEvent_Fire>
+		<SFXEvent_Select>Unit_Select_B_Wing</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_B_Wing</SFXEvent_Move>
+		<SFXEvent_Attack>Unit_Attack_B_Wing</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Guard_B_Wing</SFXEvent_Guard>
 		<SFXEvent_Ambient_Moving>Unit_Y_Wing_Fly_By_Land</SFXEvent_Ambient_Moving>
 		<SFXEvent_Ambient_Moving_Min_Delay_Seconds>1</SFXEvent_Ambient_Moving_Min_Delay_Seconds>
 		<SFXEvent_Ambient_Moving_Max_Delay_Seconds>2</SFXEvent_Ambient_Moving_Max_Delay_Seconds>
-		<SFXEvent_Bomb_Run_Select_Target>Unit_Select_Y_Wing</SFXEvent_Bomb_Run_Select_Target>
+		<SFXEvent_Bomb_Run_Select_Target>Unit_Select_B_Wing</SFXEvent_Bomb_Run_Select_Target>
 		<SFXEvent_Bomb_Run_Incoming>Unit_Bombing_Run_Y_Wing</SFXEvent_Bomb_Run_Incoming>
 
 		<Ranged_Target_Z_Adjust>0.0</Ranged_Target_Z_Adjust>
@@ -163,7 +162,6 @@
 		<Damage_Hit_Particles>Rebel_Bombing_Run_Explosion_Land</Damage_Hit_Particles>
 		<Shield_Hit_Particles>Projectile_Shield_Absorb_Small</Shield_Hit_Particles>
 		<Damaged_Smoke_Asset_Name>P_Smoke_Small02.alo</Damaged_Smoke_Asset_Name>
-		<Death_Explosions>Medium_Explosion_Land</Death_Explosions>
 		<CategoryMask>Air</CategoryMask>
 		<AI_Combat_Power>150</AI_Combat_Power>
 		<MovementClass>BombingRun</MovementClass>
@@ -236,10 +234,7 @@
 		<SFXEvent_Select>Unit_Select_TIE_Bomber</SFXEvent_Select>
 		<SFXEvent_Move>Unit_Move_TIE_Bomber</SFXEvent_Move>
 		<SFXEvent_Attack>Unit_Attack_TIE_Bomber</SFXEvent_Attack>
-		<SFXEvent_Select>Unit_Select_TIE_Bomber</SFXEvent_Select>
 		<SFXEvent_Guard>Unit_Guard_TIE_Bomber</SFXEvent_Guard>
-		<SFXEvent_Hardpoint>Unit_Hardpoint_TIE_Bomber</SFXEvent_Hardpoint>
-		<XSFXEvent_Ambient_Loop>Unit_TIE_Fighter_Engine_Loop</XSFXEvent_Ambient_Loop>
 		<SFXEvent_Ambient_Moving>Unit_TIE_Bomber_Fly_By_Land</SFXEvent_Ambient_Moving>
 		<SFXEvent_Ambient_Moving_Min_Delay_Seconds>1</SFXEvent_Ambient_Moving_Min_Delay_Seconds>
 		<SFXEvent_Ambient_Moving_Max_Delay_Seconds>2</SFXEvent_Ambient_Moving_Max_Delay_Seconds>
@@ -262,7 +257,6 @@
 		<Damage_Hit_Particles>Empire_Bombing_Run_Explosion_Land</Damage_Hit_Particles>
 		<Shield_Hit_Particles>Projectile_Shield_Absorb_Small</Shield_Hit_Particles>
 		<Damaged_Smoke_Asset_Name>P_Smoke_Small02.alo</Damaged_Smoke_Asset_Name>
-		<Death_Explosions>Medium_Explosion_Land</Death_Explosions>
 		<Icon_Name>i_button_tie_bomber.tga</Icon_Name>
 		<CategoryMask>Air</CategoryMask>
 		<AI_Combat_Power>150</AI_Combat_Power>
@@ -333,18 +327,15 @@
 		<Energy_Capacity>500</Energy_Capacity>
 		<Energy_Refresh_Rate>10</Energy_Refresh_Rate>
 
-		<SFXEvent_Fire>Unit_TIE_Bomber_Fire</SFXEvent_Fire>
-		<SFXEvent_Select>Unit_Select_TIE_Bomber</SFXEvent_Select>
-		<SFXEvent_Move>Unit_Move_TIE_Bomber</SFXEvent_Move>
-		<SFXEvent_Attack>Unit_Attack_TIE_Bomber</SFXEvent_Attack>
-		<SFXEvent_Select>Unit_Select_TIE_Bomber</SFXEvent_Select>
-		<SFXEvent_Guard>Unit_Guard_TIE_Bomber</SFXEvent_Guard>
-		<SFXEvent_Hardpoint>Unit_Hardpoint_TIE_Bomber</SFXEvent_Hardpoint>
-		<XSFXEvent_Ambient_Loop>Unit_TIE_Fighter_Engine_Loop</XSFXEvent_Ambient_Loop>
-		<SFXEvent_Ambient_Moving>Unit_TIE_Bomber_Fly_By_Land</SFXEvent_Ambient_Moving>
+		<SFXEvent_Fire>Unit_TIE_Fighter_Fire</SFXEvent_Fire>
+		<SFXEvent_Select>Unit_Select_Tie_Defender</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_Tie_Defender</SFXEvent_Move>
+		<SFXEvent_Attack>Unit_Attack_Tie_Defender</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Guard_Tie_Defender</SFXEvent_Guard>
+		<SFXEvent_Ambient_Moving>Unit_TIE_Fighter_Fly_By</SFXEvent_Ambient_Moving>
 		<SFXEvent_Ambient_Moving_Min_Delay_Seconds>1</SFXEvent_Ambient_Moving_Min_Delay_Seconds>
 		<SFXEvent_Ambient_Moving_Max_Delay_Seconds>2</SFXEvent_Ambient_Moving_Max_Delay_Seconds>
-		<SFXEvent_Bomb_Run_Select_Target>Unit_Select_Tie_Bomber</SFXEvent_Bomb_Run_Select_Target>
+		<SFXEvent_Bomb_Run_Select_Target>Unit_Select_Tie_Defender</SFXEvent_Bomb_Run_Select_Target>
 		<SFXEvent_Bomb_Run_Incoming>Unit_Bombing_Run_Tie_Bomber</SFXEvent_Bomb_Run_Incoming>
 
 		<Ranged_Target_Z_Adjust>0.0</Ranged_Target_Z_Adjust>
@@ -363,7 +354,6 @@
 		<Damage_Hit_Particles>Empire_Bombing_Run_Explosion_Land</Damage_Hit_Particles>
 		<Shield_Hit_Particles>Projectile_Shield_Absorb_Small</Shield_Hit_Particles>
 		<Damaged_Smoke_Asset_Name>P_Smoke_Small02.alo</Damaged_Smoke_Asset_Name>
-		<Death_Explosions>Medium_Explosion_Land</Death_Explosions>
 		<CategoryMask>Air</CategoryMask>
 		<AI_Combat_Power>150</AI_Combat_Power>
 		<MovementClass>BombingRun</MovementClass>
@@ -458,7 +448,6 @@
 		<Damage_Hit_Particles>Empire_Bombing_Run_Explosion_Land</Damage_Hit_Particles>
 		<Shield_Hit_Particles>Projectile_Shield_Absorb_Small</Shield_Hit_Particles>
 		<Damaged_Smoke_Asset_Name>P_Smoke_Small02.alo</Damaged_Smoke_Asset_Name>
-		<Death_Explosions>Medium_Explosion_Land</Death_Explosions>
 		<Icon_Name>i_button_skipray.tga</Icon_Name>
 		<CategoryMask>Air</CategoryMask>
 		<AI_Combat_Power>150</AI_Combat_Power>
@@ -485,16 +474,15 @@
 		<Guard_Chase_Range>400.0</Guard_Chase_Range>
 		<Score_Cost_Credits>370</Score_Cost_Credits>
 
-		<Death_Explosions>Small_Explosion_Space_Empire</Death_Explosions>
-		<Death_SFXEvent_Start_Die>Unit_TIE_Fighter_Death_SFX</Death_SFXEvent_Start_Die>
+		<Death_Explosions>Small_Explosion_Space</Death_Explosions>
+		<Death_SFXEvent_Start_Die>Unit_Y_Wing_Spinning_By</Death_SFXEvent_Start_Die>
 
 		<Spin_Away_On_Death>Yes</Spin_Away_On_Death>
 		<Spin_Away_On_Death_Chance>0.4</Spin_Away_On_Death_Chance>
 		<Spin_Away_On_Death_Time>1.0f</Spin_Away_On_Death_Time>
-		<Spin_Away_On_Death_Explosion>Small_Explosion_Space_Empire</Spin_Away_On_Death_Explosion>
-		<Spin_Away_On_Death_SFXEvent_Start_Die>Unit_TIE_Fighter_Spinning_By</Spin_Away_On_Death_SFXEvent_Start_Die>
+		<Spin_Away_On_Death_Explosion>Small_Explosion_Space</Spin_Away_On_Death_Explosion>
+		<Spin_Away_On_Death_SFXEvent_Start_Die>Unit_Y_Wing_Spinning_By</Spin_Away_On_Death_SFXEvent_Start_Die>
 		<Remove_Upon_Death>True</Remove_Upon_Death>
-
 	</LandBombingUnit>
 
 	<LandBombingUnit Name="Underworld_TIE_Defender_Bombing_Run">
@@ -518,7 +506,7 @@
 		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Type>Fly</Type>
 		<Deploys>No</Deploys>
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Underworld</Affiliation>
 
 		<No_Colorization_Color>75, 75, 75, 255</No_Colorization_Color>
 
@@ -530,18 +518,15 @@
 		<Energy_Capacity>500</Energy_Capacity>
 		<Energy_Refresh_Rate>10</Energy_Refresh_Rate>
 
-		<SFXEvent_Fire>Unit_TIE_Bomber_Fire</SFXEvent_Fire>
-		<SFXEvent_Select>Unit_Select_TIE_Bomber</SFXEvent_Select>
-		<SFXEvent_Move>Unit_Move_TIE_Bomber</SFXEvent_Move>
-		<SFXEvent_Attack>Unit_Attack_TIE_Bomber</SFXEvent_Attack>
-		<SFXEvent_Select>Unit_Select_TIE_Bomber</SFXEvent_Select>
-		<SFXEvent_Guard>Unit_Guard_TIE_Bomber</SFXEvent_Guard>
-		<SFXEvent_Hardpoint>Unit_Hardpoint_TIE_Bomber</SFXEvent_Hardpoint>
-		<XSFXEvent_Ambient_Loop>Unit_TIE_Fighter_Engine_Loop</XSFXEvent_Ambient_Loop>
-		<SFXEvent_Ambient_Moving>Unit_TIE_Bomber_Fly_By_Land</SFXEvent_Ambient_Moving>
+		<SFXEvent_Fire>Unit_TIE_Fighter_Fire</SFXEvent_Fire>
+		<SFXEvent_Select>Unit_Select_Tie_Defender</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_Tie_Defender</SFXEvent_Move>
+		<SFXEvent_Attack>Unit_Attack_Tie_Defender</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Guard_Tie_Defender</SFXEvent_Guard>
+		<SFXEvent_Ambient_Moving>Unit_TIE_Fighter_Fly_By</SFXEvent_Ambient_Moving>
 		<SFXEvent_Ambient_Moving_Min_Delay_Seconds>1</SFXEvent_Ambient_Moving_Min_Delay_Seconds>
 		<SFXEvent_Ambient_Moving_Max_Delay_Seconds>2</SFXEvent_Ambient_Moving_Max_Delay_Seconds>
-		<SFXEvent_Bomb_Run_Select_Target>Unit_Select_Tie_Bomber</SFXEvent_Bomb_Run_Select_Target>
+		<SFXEvent_Bomb_Run_Select_Target>Unit_Select_Tie_Defender</SFXEvent_Bomb_Run_Select_Target>
 		<SFXEvent_Bomb_Run_Incoming>Unit_Bombing_Run_Tie_Bomber</SFXEvent_Bomb_Run_Incoming>
 
 		<Ranged_Target_Z_Adjust>0.0</Ranged_Target_Z_Adjust>
@@ -560,7 +545,6 @@
 		<Damage_Hit_Particles>Empire_Bombing_Run_Explosion_Land</Damage_Hit_Particles>
 		<Shield_Hit_Particles>Projectile_Shield_Absorb_Small</Shield_Hit_Particles>
 		<Damaged_Smoke_Asset_Name>P_Smoke_Small02.alo</Damaged_Smoke_Asset_Name>
-		<Death_Explosions>Medium_Explosion_Land</Death_Explosions>
 		<CategoryMask>Air</CategoryMask>
 		<AI_Combat_Power>150</AI_Combat_Power>
 		<MovementClass>BombingRun</MovementClass>

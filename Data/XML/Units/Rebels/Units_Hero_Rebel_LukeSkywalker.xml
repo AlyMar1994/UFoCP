@@ -225,7 +225,6 @@
 			<Remove_Corruption_Ability Name="Luke_Remove_Corruption">
 				<Initially_Enabled>Yes</Initially_Enabled>
 				<Corruption_Removal_Cost_Multiplier>1</Corruption_Removal_Cost_Multiplier> <!--1.2 means 20% more expensive than base cost, 0.8 means 20% cheaper-->
-				<Activation_Style>Ground_Activated</Activation_Style>
 				<Corruption_Removal_Time_In_Secs>10</Corruption_Removal_Time_In_Secs> <!-- Time it takes to remove corruption-->
 				<Activation_Style>Ground_Activated</Activation_Style>
 				<Causes_Despawn>No</Causes_Despawn>
@@ -390,7 +389,6 @@
 
 		<Ranking_In_Category>2</Ranking_In_Category>
 
-		<MovementClass>Space</MovementClass>
 		<CategoryMask>Fighter | SpaceHero | AntiFighter | AntiBomber</CategoryMask>
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<Custom_Soft_Footprint_Radius>15.0</Custom_Soft_Footprint_Radius>

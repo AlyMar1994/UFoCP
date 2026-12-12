@@ -462,7 +462,6 @@
 
 		<Ground_Vehicle_Turret_Target>Yes</Ground_Vehicle_Turret_Target>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
-		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Overall_Length>20.0</Overall_Length> <!-- Hand tweaked for vehicle pitching up and down on terrain -->
 		<Overall_Width>0.0</Overall_Width> <!-- 0.0 means don't roll left and right on terrain -->
 		<Has_Land_Evaluator>Yes</Has_Land_Evaluator>
@@ -1127,7 +1126,6 @@
 		<Death_Explosions_End>Large_Explosion_Land</Death_Explosions_End>
 		<Death_SFXEvent_End_Die>Unit_Corvette_Death_SFX</Death_SFXEvent_End_Die>
 		<IsDeathCloneObstacle>True</IsDeathCloneObstacle>
-		<IsDeathClone>True</IsDeathClone>
 		<CategoryMask>None</CategoryMask>
 	</GroundVehicle>
 
@@ -1146,7 +1144,6 @@
 		<Death_Explosions_End>Large_Explosion_Land</Death_Explosions_End>
 		<Death_SFXEvent_End_Die>Unit_Corvette_Death_SFX</Death_SFXEvent_End_Die>
 		<IsDeathCloneObstacle>True</IsDeathCloneObstacle>
-		<IsDeathClone>True</IsDeathClone>
 		<CategoryMask>None</CategoryMask>
 	</GroundVehicle>
 
@@ -1192,7 +1189,7 @@
 		<Behavior>SELECTABLE, POWERED</Behavior>
 		<LandBehavior>ABILITY_COUNTDOWN, FLYING_LOCOMOTOR,REVEAL,HIDE_WHEN_FOGGED, AMBIENT_SFX,UNIT_AI,TARGETING,WEAPON,STUNNABLE, WIND_DISTURBANCE,DAMAGE_TRACKING</LandBehavior>
 		<Influences_Capture_Point>False</Influences_Capture_Point>
-		<Weather_Category>Speeder</Weather_Category>
+		<Weather_Category>Flying</Weather_Category>
 
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Is_Affected_By_Gravity_Control_Field>Yes</Is_Affected_By_Gravity_Control_Field>
@@ -1286,9 +1283,6 @@
 		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
 		<Targeting_Priority_Set>AntiVehicle</Targeting_Priority_Set>
 		<Autonomous_Move_Extension_Vs_Attacker>200.0</Autonomous_Move_Extension_Vs_Attacker>
-
-		<FormationGrouping>Solo</FormationGrouping>
-		<Weather_Category>Flying</Weather_Category>
 
 		<Score_Cost_Credits>50</Score_Cost_Credits>
 
@@ -1510,7 +1504,6 @@
 		<Death_Explosions_End>Large_Explosion_Land</Death_Explosions_End>
 		<Death_SFXEvent_End_Die>Unit_Tank_Death_SFX</Death_SFXEvent_End_Die>
 		<IsDeathCloneObstacle>True</IsDeathCloneObstacle>
-		<IsDeathClone>True</IsDeathClone>
 		<CategoryMask>None</CategoryMask>
 	</GroundVehicle>
 
@@ -1529,7 +1522,6 @@
 		<Death_Explosions_End>Large_Explosion_Land</Death_Explosions_End>
 		<Death_SFXEvent_End_Die>Unit_Calamari_Death_SFX</Death_SFXEvent_End_Die>
 		<IsDeathCloneObstacle>True</IsDeathCloneObstacle>
-		<IsDeathClone>True</IsDeathClone>
 		<CategoryMask>None</CategoryMask>
 	</GroundVehicle>
 
@@ -1592,7 +1584,7 @@
 		<Armor_Type>Armor_Infantry</Armor_Type>
 
 		<Scale_Factor>1.5</Scale_Factor>
-		<Is_Sprite>No</Is_Sprite>
+		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Type>Walk</Type>
 		<Deploys>No</Deploys>
 		<Affiliation>Rebel</Affiliation>
@@ -1951,8 +1943,6 @@
 		<Targeting_Fire_Inaccuracy>Structure, 1.0</Targeting_Fire_Inaccuracy>
 
 		<Death_Explosions>Large_Explosion_Land</Death_Explosions>
-		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
-		<Collidable_By_Projectile_Dead>Yes</Collidable_By_Projectile_Dead>
 
 		<SFXEvent_Fire>Unit_Tank_T4B_Fire</SFXEvent_Fire>
 		<SFXEvent_Select>Unit_Select_T4B_Tank</SFXEvent_Select>
@@ -2151,7 +2141,6 @@
 		<Targeting_Fire_Inaccuracy>Structure, 5.0</Targeting_Fire_Inaccuracy>
 
 		<CategoryMask>Vehicle | AntiInfantry</CategoryMask>
-		<Icon_Name />
 		<MovementClass>Tracked</MovementClass>
 		<OccupationStyle>1x1</OccupationStyle>
 		<Victory_Relevant>Yes</Victory_Relevant>
@@ -2786,7 +2775,7 @@
 		<Max_Rate_Of_Roll>3.0</Max_Rate_Of_Roll>
 		<Max_Lift>2.0</Max_Lift>
 		<Bank_Turn_Angle>40</Bank_Turn_Angle>
-		<MovementClass>Space</MovementClass>
+		<MovementClass>Flying</MovementClass>
 		<Space_Layer>Frigate</Space_Layer>
 		<Layer_Z_Adjust>40.0</Layer_Z_Adjust>
 		<Min_Speed>2.0</Min_Speed>
@@ -2837,7 +2826,6 @@
 		<Death_Explosions>Medium_Explosion_Land</Death_Explosions>
 		<Icon_Name>i_button_rebel_speeder.tga</Icon_Name>
 		<CategoryMask>Air</CategoryMask>
-		<MovementClass>Flying</MovementClass>
 		<OccupationStyle>1x1</OccupationStyle>
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>99</No_Reflection_Below_Detail_Level>
@@ -2890,7 +2878,6 @@
 		<Ranged_Target_Z_Adjust>0.0</Ranged_Target_Z_Adjust>
 		<Land_FOW_Reveal_Range>200.0</Land_FOW_Reveal_Range>
 		<Targeting_Max_Attack_Distance>150.0</Targeting_Max_Attack_Distance>
-		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Death_Explosions>Medium_Explosion_Land</Death_Explosions>
 		<Asteroid_Damage_Hit_Particles>Small_Explosion_Space</Asteroid_Damage_Hit_Particles>
 		<HardPoints>HP_Gallofree_01</HardPoints>
@@ -2898,7 +2885,7 @@
 		<Damaged_Smoke_Asset_Name>P_Smoke_Small02.alo</Damaged_Smoke_Asset_Name>
 		<Icon_Name>i_button_rebel_speeder.tga</Icon_Name>
 		<CategoryMask>Air</CategoryMask>
-		<MovementClass>Flying</MovementClass>
+		<MovementClass>Space</MovementClass>
 		<OccupationStyle>1x1</OccupationStyle>
 
 		<Air_Vehicle_Turret_Target>Yes</Air_Vehicle_Turret_Target>
@@ -2907,12 +2894,10 @@
 		<Exit_Door_Angle_Degrees>90.0</Exit_Door_Angle_Degrees>
 		<Exit_Door_Distance>50.0</Exit_Door_Distance>
 		<Victory_Relevant>Yes</Victory_Relevant>
-		<Hover_Offset>30.0</Hover_Offset>
 
 		<No_Reflection_Below_Detail_Level>99</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>3</No_Refraction_Below_Detail_Level>
 
-		<MovementClass>Space</MovementClass>
 		<Space_Layer>Capital</Space_Layer>
 		<Layer_Z_Adjust>40.0</Layer_Z_Adjust>
 		<Min_Speed>2.0</Min_Speed>
@@ -2960,7 +2945,7 @@
 		<Armor_Type>Armor_Infantry</Armor_Type>
 
 		<Scale_Factor>1.5</Scale_Factor>
-		<Is_Sprite>No</Is_Sprite>
+		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Type>Walk</Type>
 		<Deploys>No</Deploys>
 		<Affiliation>Underworld</Affiliation>

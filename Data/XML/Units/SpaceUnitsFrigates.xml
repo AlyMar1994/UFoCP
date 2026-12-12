@@ -93,7 +93,6 @@
 		<SFXEvent_Attack>Unit_Attack_Nebulon</SFXEvent_Attack>
 		<SFXEvent_Guard>Unit_Guard_Nebulon</SFXEvent_Guard>
 		<SFXEvent_Stop>Unit_Stop_Nebulon</SFXEvent_Stop>
-		<SFXEvent_Barrage>Unit_Barrage_Nebulon</SFXEvent_Barrage>
 		<SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_Nebulon</SFXEvent_Move_Into_Asteroid_Field>
 		<SFXEvent_Move_Into_Nebula>Unit_Nebula_Nebulon</SFXEvent_Move_Into_Nebula>
 		<SFXEvent_Damaged_By_Asteroid>SFX_Asteroid_Detonation</SFXEvent_Damaged_By_Asteroid>
@@ -287,7 +286,6 @@
 		<SFXEvent_Attack>Unit_Attack_Assault_Frigate</SFXEvent_Attack>
 		<SFXEvent_Guard>Unit_Guard_Assault_Frigate</SFXEvent_Guard>
 		<SFXEvent_Stop>Unit_Stop_Assault_Frigate</SFXEvent_Stop>
-		<SFXEvent_Barrage>Unit_Barrage_Assault_Frigate</SFXEvent_Barrage>
 		<SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_Assault_Frigate</SFXEvent_Move_Into_Asteroid_Field>
 		<SFXEvent_Move_Into_Nebula>Unit_Nebula_Assault_Frigate</SFXEvent_Move_Into_Nebula>
 		<SFXEvent_Damaged_By_Asteroid>SFX_Asteroid_Detonation</SFXEvent_Damaged_By_Asteroid>
@@ -477,7 +475,6 @@
 		<SFXEvent_Attack>Unit_Attack_Victory_Destroyer</SFXEvent_Attack>
 		<SFXEvent_Guard>Unit_Guard_Victory_Destroyer</SFXEvent_Guard>
 		<SFXEvent_Stop>Unit_Stop_Victory_Destroyer</SFXEvent_Stop>
-		<SFXEvent_Barrage>Unit_Barrage_Victory_Destroyer</SFXEvent_Barrage>
 		<SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_Victory_Destroyer</SFXEvent_Move_Into_Asteroid_Field>
 		<SFXEvent_Move_Into_Nebula>Unit_Nebula_Victory_Destroyer</SFXEvent_Move_Into_Nebula>
 		<SFXEvent_Damaged_By_Asteroid>SFX_Asteroid_Detonation</SFXEvent_Damaged_By_Asteroid>
@@ -685,7 +682,6 @@
 		<SFXEvent_Attack>Unit_Attack_Acclamator</SFXEvent_Attack>
 		<SFXEvent_Guard>Unit_Guard_Acclamator</SFXEvent_Guard>
 		<SFXEvent_Stop>Unit_Stop_Acclamator</SFXEvent_Stop>
-		<SFXEvent_Barrage>Unit_Barrage_Acclamator</SFXEvent_Barrage>
 		<SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_Acclamator</SFXEvent_Move_Into_Asteroid_Field>
 		<SFXEvent_Move_Into_Nebula>Unit_Nebula_Acclamator</SFXEvent_Move_Into_Nebula>
 		<SFXEvent_Damaged_By_Asteroid>SFX_Asteroid_Detonation</SFXEvent_Damaged_By_Asteroid>
@@ -799,7 +795,6 @@
 		<Ranking_In_Category>6</Ranking_In_Category>
 		<Max_Speed>2.2</Max_Speed>
 		<Max_Rate_Of_Turn>0.6</Max_Rate_Of_Turn>
-		<MovementClass>Space</MovementClass>
 		<Space_Layer>Frigate</Space_Layer>
 		<Layer_Z_Adjust>-130.0</Layer_Z_Adjust>
 		<Max_Rate_Of_Roll>0.2</Max_Rate_Of_Roll>
@@ -870,7 +865,6 @@
 		<SFXEvent_Attack>Unit_Attack_Interdictor</SFXEvent_Attack>
 		<SFXEvent_Guard>Unit_Guard_Interdictor</SFXEvent_Guard>
 		<SFXEvent_Stop>Unit_Stop_Interdictor</SFXEvent_Stop>
-		<SFXEvent_Barrage>Unit_Barrage_Interdictor</SFXEvent_Barrage>
 		<SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_Interdictor</SFXEvent_Move_Into_Asteroid_Field>
 		<SFXEvent_Move_Into_Nebula>Unit_Nebula_Interdictor</SFXEvent_Move_Into_Nebula>
 		<SFXEvent_Damaged_By_Asteroid>SFX_Asteroid_Detonation</SFXEvent_Damaged_By_Asteroid>
@@ -1055,7 +1049,6 @@
 		<SFXEvent_Attack>Unit_Attack_Pirate_Frigate</SFXEvent_Attack>
 		<SFXEvent_Guard>Unit_Guard_Pirate_Frigate</SFXEvent_Guard>
 		<SFXEvent_Stop>Unit_Stop_Pirate_Frigate</SFXEvent_Stop>
-		<SFXEvent_Barrage>Unit_Barrage_Pirate_Frigate</SFXEvent_Barrage>
 		<SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_Pirate_Frigate</SFXEvent_Move_Into_Asteroid_Field>
 		<SFXEvent_Move_Into_Nebula>Unit_Nebula_Pirate_Frigate</SFXEvent_Move_Into_Nebula>
 		<SFXEvent_Damaged_By_Asteroid>SFX_Asteroid_Detonation</SFXEvent_Damaged_By_Asteroid>
@@ -1261,7 +1254,6 @@
 		<SFXEvent_Attack>Unit_Attack_Pirate_Frigate</SFXEvent_Attack>
 		<SFXEvent_Guard>Unit_Guard_Pirate_Frigate</SFXEvent_Guard>
 		<SFXEvent_Stop>Unit_Stop_Pirate_Frigate</SFXEvent_Stop>
-		<SFXEvent_Barrage>Unit_Barrage_Pirate_Frigate</SFXEvent_Barrage>
 		<SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_Pirate_Frigate</SFXEvent_Move_Into_Asteroid_Field>
 		<SFXEvent_Move_Into_Nebula>Unit_Nebula_Pirate_Frigate</SFXEvent_Move_Into_Nebula>
 		<SFXEvent_Damaged_By_Asteroid>SFX_Asteroid_Detonation</SFXEvent_Damaged_By_Asteroid>

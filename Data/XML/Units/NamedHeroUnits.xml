@@ -54,7 +54,7 @@
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>400</Tactical_Health>
 		<Damage>60</Damage>
-		
+
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<Armor_Type>Armor_Hero</Armor_Type>
 
@@ -396,7 +396,7 @@
 		<SFXEvent_Health_Critical_Warning>Unit_Health_Critical_Emperor</SFXEvent_Health_Critical_Warning>
 		<Death_SFXEvent_Start_Die>Unit_Defeat_Emperor</Death_SFXEvent_Start_Die>
 
-		
+
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<CategoryMask>LandHero</CategoryMask>
 		<Ranking_In_Category>1</Ranking_In_Category>
@@ -609,7 +609,6 @@
 			<Remove_Corruption_Ability Name="Emperor_Remove_Corruption">
 				<Initially_Enabled>Yes</Initially_Enabled>
 				<Corruption_Removal_Cost_Multiplier>1</Corruption_Removal_Cost_Multiplier> <!--1.2 means 20% more expensive than base cost, 0.8 means 20% cheaper-->
-				<Activation_Style>Ground_Activated</Activation_Style>
 				<Corruption_Removal_Time_In_Secs>3</Corruption_Removal_Time_In_Secs> <!-- Time it takes to remove corruption-->
 				<Activation_Style>Ground_Activated</Activation_Style>
 				<Causes_Despawn>No</Causes_Despawn>
@@ -661,7 +660,6 @@
 		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Veers</SFXEvent_Fleet_Move>
 		<SFXEvent_Attack>Unit_Attack_Veers</SFXEvent_Attack>
 		<SFXEvent_Guard>Unit_Guard_Veers</SFXEvent_Guard>
-		<SFXEvent_Announce>Unit_Announce_Veers</SFXEvent_Announce>
 		<SFXEvent_Group_Move>Unit_Group_Move_Veers</SFXEvent_Group_Move>
 		<SFXEvent_Group_Attack>Unit_Group_Attack_Veers</SFXEvent_Group_Attack>
 		<Death_SFXEvent_Start_Die>Unit_Defeat_Veers</Death_SFXEvent_Start_Die>
@@ -714,7 +712,6 @@
 		<Lua_Script>Tarkin</Lua_Script>
 		<Attach_To_Flagship_During_Space_Battle>Yes</Attach_To_Flagship_During_Space_Battle>
 		<Stay_In_Transport_During_Ground_Battle>Yes</Stay_In_Transport_During_Ground_Battle>
-		<Icon_Name>i_button_grand_moff_tarkin.tga</Icon_Name>
 		<CategoryMask>NonCombatHero</CategoryMask>
 		<Ranking_In_Category>3</Ranking_In_Category>
 
@@ -828,13 +825,11 @@
 		<Mouse_Collide_Override_Sphere_Radius>10.0</Mouse_Collide_Override_Sphere_Radius>
 		<Damage>50</Damage>
 		<Tactical_Health>400</Tactical_Health>
-		<Attach_To_Flagship_During_Space_Battle>Yes</Attach_To_Flagship_During_Space_Battle>
-		<Stay_In_Transport_During_Ground_Battle>Yes</Stay_In_Transport_During_Ground_Battle>
 		<CategoryMask>LandHero</CategoryMask>
 		<Ranking_In_Category>5</Ranking_In_Category>
 
 		<Projectile_Types>Proj_Infiltrator_Blaster</Projectile_Types>
-		<Projectile_Fire_Recharge_Seconds>1.5</Projectile_Fire_Recharge_Seconds>
+		<Projectile_Fire_Recharge_Seconds>1.0</Projectile_Fire_Recharge_Seconds>
 		<Projectile_Fire_Pulse_Count>2</Projectile_Fire_Pulse_Count>
 		<Projectile_Fire_Pulse_Delay_Seconds>0.2</Projectile_Fire_Pulse_Delay_Seconds>
 
@@ -842,7 +837,6 @@
 		<Dense_FOW_Reveal_Range_Multiplier>1.0</Dense_FOW_Reveal_Range_Multiplier>
 		<Targeting_Max_Attack_Distance>100.0</Targeting_Max_Attack_Distance>
 		<Ranged_Target_Z_Adjust>7.0</Ranged_Target_Z_Adjust>
-		<Projectile_Fire_Recharge_Seconds>1.0</Projectile_Fire_Recharge_Seconds>
 
 		<SFXEvent_Select>Unit_Select_Mara_Jade</SFXEvent_Select>
 		<SFXEvent_Move>Unit_Move_Mara_Jade</SFXEvent_Move>
@@ -854,7 +848,7 @@
 		<SFXEvent_Health_Critical_Warning>Unit_Health_Critical_Mara_Jade</SFXEvent_Health_Critical_Warning>
 		<Death_SFXEvent_Start_Die>Unit_Defeat_Mara_Jade</Death_SFXEvent_Start_Die>
 
-		
+
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<MovementClass>Infantry</MovementClass>
 		<OccupationStyle>1x1</OccupationStyle>
@@ -876,7 +870,6 @@
 
 		<!-- This Galactic_Influence_Range controls how far Mara Jade's System Spy ability extends -->
 		<Galactic_Influence_Range>100.0</Galactic_Influence_Range>
-		<Always_Spawn_In_Orbit>Yes</Always_Spawn_In_Orbit>
 
 		<Neutralization_Cost>1500.0</Neutralization_Cost>
 		<Can_Be_Neutralized_By_Major_Heroes>Yes</Can_Be_Neutralized_By_Major_Heroes>
@@ -1066,7 +1059,6 @@
 		<SFXEvent_Guard>Unit_Guard_Ackbar</SFXEvent_Guard>
 		<!-- <Death_SFXEvent_Start_Die>Unit_Defeat_Ackbar</Death_SFXEvent_Start_Die>-->
 
-		<Icon_Name>i_button_admiral_akbar.tga</Icon_Name>
 		<CategoryMask>SpaceHero</CategoryMask>
 		<Ranking_In_Category>3</Ranking_In_Category>
 
@@ -1118,18 +1110,14 @@
 		<Text_ID>TEXT_HERO_HAN_SOLO</Text_ID>
 		<Land_Model_Name>RI_HANSOLO.ALO</Land_Model_Name>
 		<Icon_Name>i_button_han_solo.tga</Icon_Name>
-		<Icon_Name />
 		<Mass>1.0</Mass>
 		<Scale_Factor>1.75</Scale_Factor>
 		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Type>Walk</Type>
 		<Affiliation>Rebel</Affiliation>
 
-
-		
 		<Loop_Idle_Anim_00>No</Loop_Idle_Anim_00>
 		<CanCellStack>Yes</CanCellStack>
-		<Mass>1.0</Mass>
 		<Mouse_Collide_Override_Sphere_Radius>10.0</Mouse_Collide_Override_Sphere_Radius>
 		<Garrison_Category>Infantry</Garrison_Category>
 		<Movement_Animation_Speed>0.8</Movement_Animation_Speed>
@@ -1147,7 +1135,6 @@
 		<OverrideDeceleration>.25</OverrideDeceleration>
 
 		<Deploys>No</Deploys>
-		<Affiliation>Rebel</Affiliation>
 
 		<Armor_Type>Armor_Hero</Armor_Type>
 		<Damage>50</Damage>
@@ -1185,7 +1172,6 @@
 
 		<OccupationStyle>1x1</OccupationStyle>
 		<FormationRaggedness>1.0</FormationRaggedness>
-		<WaitsForFormationFormup>False</WaitsForFormationFormup>
 		<Blob_Shadow_Below_Detail_Level>3</Blob_Shadow_Below_Detail_Level>
 		<Blob_Shadow_Scale>5.0, 5.0</Blob_Shadow_Scale>
 		<Blob_Shadow_Material_Name>Generic_Shadow</Blob_Shadow_Material_Name>
@@ -1350,9 +1336,10 @@
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
-		
+
 		<Blob_Shadow_Below_Detail_Level>3</Blob_Shadow_Below_Detail_Level>
-		<Blob_Shadow_Scale>10.0, 10.0</Blob_Shadow_Scale>
+		<Blob_Shadow_Scale>5.0, 5.0</Blob_Shadow_Scale>
+		<Blob_Shadow_Material_Name>Generic_Shadow</Blob_Shadow_Material_Name>
 		<Blob_Shadow_Bone_Name>B_Chest</Blob_Shadow_Bone_Name>
 		<Victory_Relevant>Yes</Victory_Relevant>
 
@@ -1381,9 +1368,6 @@
 		<Ranking_In_Category>4</Ranking_In_Category>
 		<MovementClass>Infantry</MovementClass>
 		<OccupationStyle>1x1</OccupationStyle>
-		<Blob_Shadow_Below_Detail_Level>3</Blob_Shadow_Below_Detail_Level>
-		<Blob_Shadow_Scale>5.0, 5.0</Blob_Shadow_Scale>
-		<Blob_Shadow_Material_Name>Generic_Shadow</Blob_Shadow_Material_Name>
 		<Ground_Infantry_Turret_Target>Yes</Ground_Infantry_Turret_Target>
 		<Is_Squashable>No</Is_Squashable>
 		<Attach_To_Flagship_During_Space_Battle>No</Attach_To_Flagship_During_Space_Battle>
@@ -1610,7 +1594,7 @@
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
 		<Damage>100</Damage>
-		
+
 		<Victory_Relevant>Yes</Victory_Relevant>
 
 		<Armor_Type>Armor_Hero</Armor_Type>
@@ -1880,7 +1864,6 @@
 		<SFXEvent_Health_Critical_Warning>Unit_Health_Critical_Katarn</SFXEvent_Health_Critical_Warning>
 		<Death_SFXEvent_Start_Die>Unit_Defeat_Katarn</Death_SFXEvent_Start_Die>
 
-		
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<CategoryMask>LandHero</CategoryMask>
 		<Ranking_In_Category>3</Ranking_In_Category>
@@ -2017,7 +2000,6 @@
 		<SFXEvent_Enemy_Damaged_Health_Critical_Warning>Unit_Enemy_Health_Critical_Luke</SFXEvent_Enemy_Damaged_Health_Critical_Warning>
 		<Death_SFXEvent_Start_Die>Unit_Defeat_Luke</Death_SFXEvent_Start_Die>
 
-		<Icon_Name>i_button_luke_skywalker.tga</Icon_Name>
 		<Attach_To_Flagship_During_Space_Battle>No</Attach_To_Flagship_During_Space_Battle>
 		<Stay_In_Transport_During_Ground_Battle>Yes</Stay_In_Transport_During_Ground_Battle>
 		<Lua_Script>LukePlan</Lua_Script>
@@ -2025,7 +2007,6 @@
 		<Ranking_In_Category>2</Ranking_In_Category>
 
 		<Encyclopedia_Text>TEXT_TOOLTIP_LUKE TEXT_TOOLTIP_UNIT_CAPTURE_ABILITY</Encyclopedia_Text>
-		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_HERO_MAJOR</Encyclopedia_Unit_Class>
 		<Score_Cost_Credits>10000</Score_Cost_Credits>
 		<Neutralization_Cost>1000.0</Neutralization_Cost>
 		<Can_Be_Neutralized_By_Major_Heroes>Yes</Can_Be_Neutralized_By_Major_Heroes>
@@ -2050,7 +2031,6 @@
 		<Damage>60</Damage>
 		<Attach_To_Flagship_During_Space_Battle>Yes</Attach_To_Flagship_During_Space_Battle>
 		<Stay_In_Transport_During_Ground_Battle>Yes</Stay_In_Transport_During_Ground_Battle>
-		<Icon_Name>i_button_general_dodonna.tga</Icon_Name>
 		<CategoryMask>LandHero</CategoryMask>
 		<Ranking_In_Category>3</Ranking_In_Category>
 

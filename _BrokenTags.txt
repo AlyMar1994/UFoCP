@@ -12,10 +12,13 @@
 <GUI_Offset>
 <GUI_Velocity>
 <IsBuildable>
+<IsDeathClone>
 <Is_Interdictor>
+<Is_Sprite>
 <Japanese_Line_Percent>
 <Lighting_Effect_Name>
 <Number_per_Squadron>
+<Place_At_Every_Specific_Marker_Position>
 <Radar_Icon_Scale_Land>
 <Radar_Icon_Scale_Space>
 <Required_Timeline>
@@ -33,8 +36,10 @@
 <Text_ID>TEXT_NONE</Text_ID>
 <Size_Value>
 <Base_Level_Available>
+<WaitsForFormationFormup>
 <Weapon_Type>
 <Weapon_Quantity>
+
 
 <Moniker> --> Needs to go in GameConstants' <ShipNameTextFiles>
 <CategoryMask> --> Death clones that inherit a unit need this set to None.  For consistency, I put it on all clones, but usually just land infantry need it.
@@ -50,3 +55,4 @@
 <FormationPriority> --> <Formation_Priority>
 <Custom_Footprint_Radius> --> <Custom_Soft_Footprint_Radius>
 <GUI_Bracket_Width>/<GUI_Bracket_Height> --> <GUI_Bracket_Size>
+<IsDeathClone> --> <IsDeathCloneObstacle>

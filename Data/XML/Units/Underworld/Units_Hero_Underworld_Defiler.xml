@@ -15,7 +15,6 @@
 		<GUI_Row>1</GUI_Row>
 		<Mass>1.0</Mass>
 
-
 		<Movement_Animation_Speed>0.8</Movement_Animation_Speed>
 		<Rotation_Animation_Speed>20.0</Rotation_Animation_Speed>
 		<Crouch_Animation_Speed>.537</Crouch_Animation_Speed>
@@ -35,12 +34,10 @@
 		<LandBehavior>SURFACE_FX,WALK_LOCOMOTOR,IDLE,WEAPON, STUNNABLE, REVEAL,HIDE_WHEN_FOGGED,DAMAGE_TRACKING, ABILITY_COUNTDOWN, TARGETING, GARRISON_UNIT</LandBehavior>
 
 		<SurfaceFX_Name>Generic_Footprint, Infantry_Terrain_Modifier</SurfaceFX_Name>
-		<Garrison_Category>Infantry</Garrison_Category>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Loop_Idle_Anim_00>No</Loop_Idle_Anim_00>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<CanCellStack>Yes</CanCellStack>
-		<Mass>1.0</Mass>
 
 		<Affiliation>Underworld</Affiliation>
 		<Armor_Type>Armor_Hero</Armor_Type>
@@ -280,7 +277,6 @@
 		<GUI_Row>1</GUI_Row>
 		<Mass>1.0</Mass>
 
-
 		<Movement_Animation_Speed>0.8</Movement_Animation_Speed>
 		<Rotation_Animation_Speed>20.0</Rotation_Animation_Speed>
 		<Crouch_Animation_Speed>.537</Crouch_Animation_Speed>
@@ -300,12 +296,10 @@
 		<LandBehavior>SURFACE_FX,WALK_LOCOMOTOR,IDLE,WEAPON, STUNNABLE, REVEAL,HIDE_WHEN_FOGGED,DAMAGE_TRACKING, ABILITY_COUNTDOWN, TARGETING, GARRISON_UNIT</LandBehavior>
 
 		<SurfaceFX_Name>Generic_Footprint, Infantry_Terrain_Modifier</SurfaceFX_Name>
-		<Garrison_Category>Infantry</Garrison_Category>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Loop_Idle_Anim_00>No</Loop_Idle_Anim_00>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<CanCellStack>Yes</CanCellStack>
-		<Mass>1.0</Mass>
 
 		<Affiliation>Underworld</Affiliation>
 		<Armor_Type>Armor_Hero</Armor_Type>
@@ -509,11 +503,9 @@
 			<Unit_Ability>
 				<Type>DETONATE_REMOTE_BOMB</Type>
 			</Unit_Ability>
-
 		</Unit_Abilities_Data>
 
 		<Abilities SubObjectList="Yes">
-
 			<Remote_Bomb_Ability Name="Saboteur_Remote_Bomb_Attack">
 				<Activation_Style>User_Input</Activation_Style>
 				<Activation_Min_Range>5.0</Activation_Min_Range>
@@ -523,8 +515,6 @@
 				<Spawn_Frame>12.0</Spawn_Frame>
 				<Spawn_Bone>MuzzleB_00</Spawn_Bone>
 			</Remote_Bomb_Ability>
-
 		</Abilities>
-
 	</HeroCompany>
 </Defiler_Data>

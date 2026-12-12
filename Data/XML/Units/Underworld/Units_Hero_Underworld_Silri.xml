@@ -62,7 +62,6 @@
 		<Affiliation>Underworld</Affiliation>
 
 		<Shield_Points>0</Shield_Points>
-		<Always_Spawn_In_Orbit>No</Always_Spawn_In_Orbit>
 		<Tactical_Health>700</Tactical_Health>
 		<Damage>60</Damage>
 		<Victory_Relevant>Yes</Victory_Relevant>
@@ -312,7 +311,6 @@
 		<Blob_Shadow_Bone_Name>B_Chest</Blob_Shadow_Bone_Name>
 		<Ground_Infantry_Turret_Target>Yes</Ground_Infantry_Turret_Target>
 		<Lua_Script>ObjectScript_Silri</Lua_Script>
-		<Always_Spawn_In_Orbit>Yes</Always_Spawn_In_Orbit> <!-- CHange back to No after focus -->
 
 		<Attach_To_Flagship_During_Space_Battle>No</Attach_To_Flagship_During_Space_Battle>
 		<Stay_In_Transport_During_Ground_Battle>No</Stay_In_Transport_During_Ground_Battle>
@@ -504,7 +502,6 @@
 				<Attack_Animation>POUND_ATTACK</Attack_Animation>
 				<Attack_Animation_Speedup>0.75</Attack_Animation_Speedup>
 				<Damage_Frame_Number>20</Damage_Frame_Number>
-				<SFXEvent_Apply_Damage />
 				<Applicable_Unit_Categories>Vehicle</Applicable_Unit_Categories>
 				<Applicable_Unit_Types />
 			</Generic_Attack_Ability>

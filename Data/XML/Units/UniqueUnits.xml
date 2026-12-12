@@ -375,8 +375,7 @@
 			SELECTABLE, ABILITY_COUNTDOWN, DEPLOY_TROOPERS, WALK_LOCOMOTOR, IDLE, TARGETING, WEAPON, TURRET, POWERED, REVEAL, HIDE_WHEN_FOGGED, SQUASH, AFFECTED_BY_SHIELD,STUNNABLE, DAMAGE_TRACKING
 		</LandBehavior>
 		<Is_Supercrusher>Yes</Is_Supercrusher>
-		<Property_Flags>IsSupercrusher</Property_Flags>
-		<Property_Flags>GoodInfantryCrusher</Property_Flags>
+		<Property_Flags>IsSupercrusher | GoodInfantryCrusher</Property_Flags>
 		<Has_Land_Evaluator>True</Has_Land_Evaluator>
 
 		<Ranking_In_Category>3</Ranking_In_Category>
@@ -581,7 +580,7 @@
 		<Death_Persistence_Duration>20</Death_Persistence_Duration>
 		<Death_Explosions_End>Large_Explosion_Land</Death_Explosions_End>
 		<Death_SFXEvent_End_Die>Unit_Calamari_Death_SFX</Death_SFXEvent_End_Die>
-		<IsDeathClone>True</IsDeathClone>
+		<IsDeathCloneObstacle>True</IsDeathCloneObstacle>
 		<Presence_Range>200.0</Presence_Range>
 		<CategoryMask>None</CategoryMask>
 	</UniqueUnit>
@@ -599,7 +598,7 @@
 		<Death_Persistence_Duration>20</Death_Persistence_Duration>
 		<Death_Explosions_End>Large_Explosion_Land</Death_Explosions_End>
 		<Death_SFXEvent_End_Die>Unit_Calamari_Death_SFX</Death_SFXEvent_End_Die>
-		<IsDeathClone>True</IsDeathClone>
+		<IsDeathCloneObstacle>True</IsDeathCloneObstacle>
 		<Specific_Death_Anim_Index>0</Specific_Death_Anim_Index>
 		<Presence_Range>200.0</Presence_Range>
 		<CategoryMask>None</CategoryMask>
@@ -646,7 +645,6 @@
 		<Death_Clone>Damage_Normal, Home_One_Death_Clone</Death_Clone>
 
 		<Damage>80</Damage>
-		<Tactical_Health>8000</Tactical_Health>
 		<Shield_Points>5000</Shield_Points>
 		<Tactical_Health>10000</Tactical_Health>
 
@@ -767,7 +765,6 @@
 			<!-- Secondary ability -->
 			<Unit_Ability>
 				<Type>DEFEND</Type>
-				<Expiration_Seconds>20</Expiration_Seconds>
 				<Mod_Multiplier>WEAPON_DELAY_MULTIPLIER, 3.0f</Mod_Multiplier>
 				<Mod_Multiplier>SHIELD_REGEN_MULTIPLIER, 1.0f</Mod_Multiplier>
 				<Mod_Multiplier>SHIELD_REGEN_INTERVAL_MULTIPLIER, 0.10f</Mod_Multiplier> <!-- make it faster to recharge -->
@@ -827,7 +824,6 @@
 			</Remove_Corruption_Ability>
 		</Abilities>
 
-		<Is_Named_Hero>Yes</Is_Named_Hero>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Name>i_radar_capital_ship.tga</Radar_Icon_Name>
 		<Visible_On_Radar_When_Fogged>True</Visible_On_Radar_When_Fogged>
@@ -1174,11 +1170,9 @@
 		<Scale_Factor>0.5</Scale_Factor>
 		<Select_Box_Scale>150</Select_Box_Scale>
 		<Select_Box_Z_Adjust>1.0f</Select_Box_Z_Adjust>
-		<Mass>0.98</Mass>
 		<No_Colorization_Color>255, 255, 255, 255</No_Colorization_Color>
 
 		<Ranking_In_Category>2</Ranking_In_Category>
-		<MovementClass>Space</MovementClass>
 		<Ship_Class>fighter</Ship_Class>
 		<Mass>0.98</Mass>
 		<Max_Speed>6.0</Max_Speed>
@@ -1189,8 +1183,6 @@
 		<Bank_Turn_Angle>50</Bank_Turn_Angle>
 		<Begin_Turn_Towards_Distance>300.0</Begin_Turn_Towards_Distance>
 		<Fires_Forward>No</Fires_Forward>
-		<Turret_Rotate_Extent_Degrees>20</Turret_Rotate_Extent_Degrees>
-		<Turret_Elevate_Extent_Degrees>40</Turret_Elevate_Extent_Degrees>
 		<Max_Lift>1.5</Max_Lift>
 
 		<Build_Cost_Credits>3000</Build_Cost_Credits>
@@ -1308,7 +1300,6 @@
 		<Hover_Offset>5</Hover_Offset>
 		<Landing_Transport_Variant>Millennium_Falcon_Landing</Landing_Transport_Variant>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
-		<Targeting_Priority_Set>Fighter</Targeting_Priority_Set>
 
 		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
 		<Idle_Chase_Range>400.0</Idle_Chase_Range>
@@ -1484,7 +1475,6 @@
 		<Mass>0.98</Mass>
 		<Scale_Factor>0.7</Scale_Factor>
 
-		<MovementClass>Space</MovementClass>
 		<Space_Layer>Corvette</Space_Layer>
 		<Max_Speed>5.3</Max_Speed>
 		<Max_Rate_Of_Turn>1.0</Max_Rate_Of_Turn>
@@ -1607,7 +1597,6 @@
 		<Ranking_In_Category>3</Ranking_In_Category>
 		<Max_Speed>4.90</Max_Speed>
 		<Max_Rate_Of_Turn>2.4</Max_Rate_Of_Turn> <!-- increased to compensate for faster speed -->
-		<MovementClass>Space</MovementClass>
 		<Space_Layer>Corvette</Space_Layer>
 		<Layer_Z_Adjust>-20.0</Layer_Z_Adjust>
 		<Max_Rate_Of_Roll>0.8</Max_Rate_Of_Roll>
@@ -1795,7 +1784,6 @@
 		<Max_Rate_Of_Roll>0.2</Max_Rate_Of_Roll>
 		<Bank_Turn_Angle>5</Bank_Turn_Angle>
 		<Hyperspace>Yes</Hyperspace>
-		<Hyperspace_Speed>2.0</Hyperspace_Speed>
 		<OverrideAcceleration>.1</OverrideAcceleration>
 		<OverrideDeceleration>.1</OverrideDeceleration>
 		<Layer_Z_Adjust>-90</Layer_Z_Adjust>
@@ -1873,7 +1861,6 @@
 		<SFXEvent_Attack>Unit_Attack_Jedi_Cruiser</SFXEvent_Attack>
 		<SFXEvent_Guard>Unit_Guard_Jedi_Cruiser</SFXEvent_Guard>
 		<SFXEvent_Stop>Unit_Stop_Jedi_Cruiser</SFXEvent_Stop>
-		<SFXEvent_Barrage>Unit_Barrage_Jedi_Cruiser</SFXEvent_Barrage>
 		<SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_Jedi_Cruiser</SFXEvent_Move_Into_Asteroid_Field>
 		<SFXEvent_Move_Into_Nebula>Unit_Nebula_Jedi_Cruiser</SFXEvent_Move_Into_Nebula>
 
@@ -1903,9 +1890,11 @@
 		<Death_Clone>Damage_Normal, Jedi_Cruiser_Death_Clone</Death_Clone>
 
 		<Defend_Mode_Weapon_Delay_Multiplier>3.0</Defend_Mode_Weapon_Delay_Multiplier>
+		<!--
 		<Defend_Mode_Shield_Regen_Multiplier>5.0</Defend_Mode_Shield_Regen_Multiplier>
 		<Defend_Mode_Energy_Regen_Multiplier>5.0</Defend_Mode_Energy_Regen_Multiplier>
 		<Defend_Mode_Speed_Multiplier>0.5</Defend_Mode_Speed_Multiplier>
+		-->
 
 		<Encyclopedia_Text>TEXT_TOOLTIP_VENETOR</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_FRIGATE</Encyclopedia_Unit_Class>
@@ -2393,7 +2382,6 @@
 		<Mass>1.0</Mass>
 		<Scale_Factor>1.0</Scale_Factor>
 
-		<Walk_Transition>Yes</Walk_Transition>
 		<Movement_Animation_Speed>0.8117</Movement_Animation_Speed>
 		<Rotation_Animation_Speed>1.5</Rotation_Animation_Speed>
 		<Max_Speed>1.1</Max_Speed>
@@ -2441,7 +2429,6 @@
 		<Projectile_Fire_Pulse_Count>1</Projectile_Fire_Pulse_Count>
 		<Projectile_Fire_Pulse_Delay_Seconds>0.8</Projectile_Fire_Pulse_Delay_Seconds>
 		<Projectile_Fire_Recharge_Seconds>0.8</Projectile_Fire_Recharge_Seconds>
-		<Land_FOW_Reveal_Range>200.0</Land_FOW_Reveal_Range>
 
 		<Land_FOW_Reveal_Range>250.0</Land_FOW_Reveal_Range>
 		<Targeting_Max_Attack_Distance>240.0</Targeting_Max_Attack_Distance>
@@ -2481,7 +2468,6 @@
 		<Occlusion_Silhouette_Enabled>1</Occlusion_Silhouette_Enabled>
 
 		<Ground_Vehicle_Turret_Target>Yes</Ground_Vehicle_Turret_Target>
-		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Overall_Length>20.0</Overall_Length> <!-- Hand tweaked for vehicle pitching up and down on terrain -->
 		<Overall_Width>0.0</Overall_Width> <!-- 0.0 means don't roll left and right on terrain -->
@@ -2561,7 +2547,7 @@
 		<Death_Explosions_End>Large_Explosion_Land</Death_Explosions_End>
 		<Death_SFXEvent_End_Die>Unit_Calamari_Death_SFX</Death_SFXEvent_End_Die>
 		<Specific_Death_Anim_Index>0</Specific_Death_Anim_Index>
-		<IsDeathClone>True</IsDeathClone>
+		<IsDeathCloneObstacle>True</IsDeathCloneObstacle>
 		<CategoryMask>None</CategoryMask>
 	</UniqueUnit>
 

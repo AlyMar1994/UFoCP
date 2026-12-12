@@ -561,7 +561,6 @@
 
 		<Land_FOW_Reveal_Range>200.0</Land_FOW_Reveal_Range>
 		<Space_FOW_Reveal_Range>800.0</Space_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Garrison_Category>Infantry</Garrison_Category>
 		<CategoryMask>Infantry</CategoryMask>
 
@@ -629,7 +628,6 @@
 
 		<Land_FOW_Reveal_Range>200.0</Land_FOW_Reveal_Range>
 		<Space_FOW_Reveal_Range>800.0</Space_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Garrison_Category>Infantry</Garrison_Category>
 		<CategoryMask>Infantry</CategoryMask>
 
@@ -687,7 +685,6 @@
 
 		<Land_FOW_Reveal_Range>200.0</Land_FOW_Reveal_Range>
 		<Space_FOW_Reveal_Range>800.0</Space_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Garrison_Category>Infantry</Garrison_Category>
 
 		<Max_Speed>1.1</Max_Speed>
@@ -750,7 +747,6 @@
 
 		<Land_FOW_Reveal_Range>200.0</Land_FOW_Reveal_Range>
 		<Space_FOW_Reveal_Range>800.0</Space_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Garrison_Category>Infantry</Garrison_Category>
 		<CategoryMask>Infantry</CategoryMask>
 
@@ -811,7 +807,6 @@
 
 		<Land_FOW_Reveal_Range>200.0</Land_FOW_Reveal_Range>
 		<Space_FOW_Reveal_Range>800.0</Space_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Garrison_Category>Infantry</Garrison_Category>
 		<Select_Box_Scale>65</Select_Box_Scale>
 		<CategoryMask>Infantry | AntiVehicle</CategoryMask>
@@ -866,7 +861,6 @@
 
 		<Land_FOW_Reveal_Range>200.0</Land_FOW_Reveal_Range>
 		<Space_FOW_Reveal_Range>800.0</Space_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Garrison_Category>Infantry</Garrison_Category>
 		<Select_Box_Scale>65</Select_Box_Scale>
 
@@ -933,7 +927,6 @@
 
 		<Land_FOW_Reveal_Range>200.0</Land_FOW_Reveal_Range>
 		<Space_FOW_Reveal_Range>800.0</Space_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Garrison_Category>Infantry</Garrison_Category>
 		<Show_Name>No</Show_Name>
 
@@ -990,7 +983,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>120.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>50</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -1028,7 +1020,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>130.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>65</Select_Box_Scale>
 
 		<Max_Speed>1</Max_Speed>
@@ -1067,7 +1058,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>150.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>65</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -1105,7 +1095,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>150.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>50</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -1143,7 +1132,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>150.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>50</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -1181,7 +1169,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>150.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>50</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -1220,7 +1207,6 @@
 
 		<Garrison_Category>Infantry</Garrison_Category>
 		<Land_FOW_Reveal_Range>90.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>65</Select_Box_Scale>
 		<Max_Speed>.8</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -1257,7 +1243,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>130.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>65</Select_Box_Scale>
 		<Max_Speed>2</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -1295,7 +1280,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>150.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>50</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -1342,7 +1326,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>150.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>50</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -1380,7 +1363,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>100.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>40</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -1418,7 +1400,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>150.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>50</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
 		<Max_Speed>1</Max_Speed>
@@ -1457,7 +1438,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>150.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>50</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -1495,7 +1475,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>150.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>50</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -1533,7 +1512,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>150.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>50</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -1571,7 +1549,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>150.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>50</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -1610,7 +1587,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>150.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>40</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -1648,7 +1624,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>120.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>40</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -1687,7 +1662,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>120.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>40</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -1726,7 +1700,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>120.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Select_Box_Scale>40</Select_Box_Scale>
 		<Max_Speed>1</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
@@ -1764,7 +1737,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>150.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Max_Speed>.8</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
 		<Space_Layer>Land</Space_Layer>
@@ -1799,7 +1771,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<Land_FOW_Reveal_Range>150.0</Land_FOW_Reveal_Range>
-		<MovementClass>Infantry</MovementClass>
 		<Max_Speed>.8</Max_Speed>
 		<Max_Rate_Of_Turn>12.0</Max_Rate_Of_Turn>
 		<Space_Layer>Land</Space_Layer>

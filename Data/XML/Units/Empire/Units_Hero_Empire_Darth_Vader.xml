@@ -281,7 +281,6 @@
 			<Remove_Corruption_Ability Name="Vader_Remove_Corruption">
 				<Initially_Enabled>Yes</Initially_Enabled>
 				<Corruption_Removal_Cost_Multiplier>1</Corruption_Removal_Cost_Multiplier> <!--1.2 means 20% more expensive than base cost, 0.8 means 20% cheaper-->
-				<Activation_Style>Ground_Activated</Activation_Style>
 				<Corruption_Removal_Time_In_Secs>8</Corruption_Removal_Time_In_Secs> <!-- Time it takes to remove corruption-->
 				<Activation_Style>Ground_Activated</Activation_Style>
 				<Causes_Despawn>No</Causes_Despawn>
@@ -840,7 +839,6 @@
 		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Vader_Executor</SFXEvent_Fleet_Move>
 		<SFXEvent_Attack>Unit_Attack_Vader_Executor</SFXEvent_Attack>
 		<SFXEvent_Guard>Unit_Guard_Vader_Executor</SFXEvent_Guard>
-		<SFXEvent_Barrage>Unit_Barrage_Vader_Executor</SFXEvent_Barrage>
 		<SFXEvent_Health_Low_Warning>Unit_Health_Low_Vader_Executor</SFXEvent_Health_Low_Warning>
 		<SFXEvent_Health_Critical_Warning>Unit_Health_Critical_Vader_Executor</SFXEvent_Health_Critical_Warning>
 		<SFXEvent_Build_Complete>Unit_Respawn_Vader_Executor</SFXEvent_Build_Complete>

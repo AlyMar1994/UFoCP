@@ -1975,7 +1975,6 @@
 		<Projectile_Bomb_Fall_Accel_Rate>0.20</Projectile_Bomb_Fall_Accel_Rate>
 		<Projectile_Blast_Area_Damage>125.0</Projectile_Blast_Area_Damage>
 		<Projectile_Blast_Area_Range>100.0</Projectile_Blast_Area_Range>
-		<Max_Secs_For_AE_Delayed_Damage>0</Max_Secs_For_AE_Delayed_Damage>
 		<Projectile_Max_Flight_Distance>10000.0</Projectile_Max_Flight_Distance>
 		<Max_Secs_For_AE_Delayed_Damage>0</Max_Secs_For_AE_Delayed_Damage>
 		<Projectile_Damage>125.0</Projectile_Damage>
@@ -2229,7 +2228,6 @@
 	<Projectile Name="Proj_Swamp_Bug_Bite">
 		<Text_ID />
 		<Land_Model_Name>W_LASER_INVISIBLE.ALO</Land_Model_Name>
-		<Land_Model_Name>W_LASER_INVISIBLE.ALO</Land_Model_Name>
 		<Loop_Idle_Anim_00>No</Loop_Idle_Anim_00>
 		<Max_Speed>15.0</Max_Speed>
 		<Damage_Type>Damage_BugBite</Damage_Type>
@@ -2253,7 +2251,6 @@
 		<Projectile_Lifetime_Detonation_Particle />
 		<Projectile_Absorbed_By_Shields_Particle>Tiny_Dud</Projectile_Absorbed_By_Shields_Particle>
 		<Projectile_Ground_Detonation_SurfaceFX />
-		<AI_Combat_Power>40</AI_Combat_Power>
 		<Death_Explosions />
 		<Death_SFXEvent_Start_Die />
 		<AI_Combat_Power>1</AI_Combat_Power>
@@ -2734,8 +2731,6 @@
 		<Projectile_Max_Flight_Distance>2500.0</Projectile_Max_Flight_Distance>
 		<Projectile_Max_Scan_Range>0.0</Projectile_Max_Scan_Range>
 		<Projectile_Damage>600.0</Projectile_Damage>
-		<Projectile_SFXEvent_Detonate>SFX_Concussion_Missile_Detonation</Projectile_SFXEvent_Detonate>
-		<Projectile_SFXEvent_Detonate_Reduced_By_Armor>SFX_Small_Damage_Detonation</Projectile_SFXEvent_Detonate_Reduced_By_Armor>
 		<Projectile_Does_Shield_Damage>Yes</Projectile_Does_Shield_Damage>
 		<Projectile_Does_Energy_Damage>Yes</Projectile_Does_Energy_Damage>
 		<Projectile_Does_Hitpoint_Damage>No</Projectile_Does_Hitpoint_Damage>
@@ -4152,7 +4147,6 @@
 		<Projectile_Blast_Area_Range>25.0</Projectile_Blast_Area_Range>
 		<Projectile_Blast_Area_Damage>300.0</Projectile_Blast_Area_Damage>
 		<Damage_Type>Damage_Fire</Damage_Type>
-		<Max_Secs_For_AE_Delayed_Damage>0</Max_Secs_For_AE_Delayed_Damage>
 
 		<Projectile_SFXEvent_Detonate>Unit_Ewok_Bomber_Death_Explosion</Projectile_SFXEvent_Detonate>
 

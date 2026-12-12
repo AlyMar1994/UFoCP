@@ -54,7 +54,7 @@
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>200</Energy_Capacity>
 		<Energy_Refresh_Rate>999</Energy_Refresh_Rate>
-		
+
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<SurfaceFX_Name>Hover</SurfaceFX_Name>
 
@@ -221,13 +221,9 @@
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
-		
 
 		<Armor_Type>Armor_Infantry</Armor_Type>
 
-		<Blob_Shadow_Below_Detail_Level>3</Blob_Shadow_Below_Detail_Level>
-		<Blob_Shadow_Scale>10.0, 10.0</Blob_Shadow_Scale>
-		<Blob_Shadow_Bone_Name>B_Chest</Blob_Shadow_Bone_Name>
 		<Occlusion_Silhouette_Enabled>1</Occlusion_Silhouette_Enabled>
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<Projectile_Types>Proj_Hand_Blaster_Red</Projectile_Types>
@@ -391,13 +387,9 @@
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
-		
 
 		<Armor_Type>Armor_Infantry</Armor_Type>
 
-		<Blob_Shadow_Below_Detail_Level>3</Blob_Shadow_Below_Detail_Level>
-		<Blob_Shadow_Scale>10.0, 10.0</Blob_Shadow_Scale>
-		<Blob_Shadow_Bone_Name>B_Chest</Blob_Shadow_Bone_Name>
 		<Occlusion_Silhouette_Enabled>1</Occlusion_Silhouette_Enabled>
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<Projectile_Types>Proj_Hand_Blaster_Red</Projectile_Types>
@@ -524,7 +516,7 @@
 		<Text_ID>TEXT_UNIT_PLEX_SOLDIER</Text_ID>
 		<Encyclopedia_Good_Against>M1_Repulsor_Tank Canderous_Assault_Tank AT_AT_Walker</Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To>TIE_Crawler Stormtrooper Underworld_Disruptor_Merc</Encyclopedia_Vulnerable_To>
-		
+
 		<Land_Model_Name>RI_PLEXSOLDIER.ALO</Land_Model_Name>
 
 		<Land_Terrain_Model_Mapping>
@@ -578,9 +570,6 @@
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
-		<Blob_Shadow_Below_Detail_Level>3</Blob_Shadow_Below_Detail_Level>
-		<Blob_Shadow_Scale>10.0, 10.0</Blob_Shadow_Scale>
-		<Blob_Shadow_Bone_Name>B_Chest</Blob_Shadow_Bone_Name>
 		<Victory_Relevant>Yes</Victory_Relevant>
 
 		<Armor_Type>Armor_Infantry</Armor_Type>
@@ -617,7 +606,6 @@
 
 		<OccupationStyle>1x1</OccupationStyle>
 		<FormationRaggedness>0.0</FormationRaggedness>
-		<WaitsForFormationFormup>False</WaitsForFormationFormup>
 		<Blob_Shadow_Below_Detail_Level>3</Blob_Shadow_Below_Detail_Level>
 		<Blob_Shadow_Scale>5.0, 5.0</Blob_Shadow_Scale>
 		<Blob_Shadow_Material_Name>Generic_Shadow</Blob_Shadow_Material_Name>
@@ -738,7 +726,7 @@
 		<Text_ID>TEXT_UNIT_REBEL_TROOPER</Text_ID>
 		<Encyclopedia_Good_Against>Stormtrooper Underworld_Merc</Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To>TIE_Crawler Destroyer_Droid UC_Empire_Buildable_Anti_Infantry_Turret</Encyclopedia_Vulnerable_To>
-		
+
 		<Land_Model_Name>RI_INFANTRY.ALO</Land_Model_Name>
 		<Land_Terrain_Model_Mapping>
 			Temperate, RI_INFANTRY.ALO,
@@ -792,9 +780,6 @@
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
-		<Blob_Shadow_Below_Detail_Level>3</Blob_Shadow_Below_Detail_Level>
-		<Blob_Shadow_Scale>10.0, 10.0</Blob_Shadow_Scale>
-		<Blob_Shadow_Bone_Name>B_Chest</Blob_Shadow_Bone_Name>
 		<Occlusion_Silhouette_Enabled>1</Occlusion_Silhouette_Enabled>
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<Projectile_Types>Proj_Hand_Blaster_Red</Projectile_Types>
@@ -840,7 +825,6 @@
 		<Icon_Name>i_button_rebel_soldier.tga</Icon_Name>
 		<OccupationStyle>1x1</OccupationStyle>
 		<FormationRaggedness>0.0</FormationRaggedness>
-		<WaitsForFormationFormup>False</WaitsForFormationFormup>
 		<Blob_Shadow_Below_Detail_Level>3</Blob_Shadow_Below_Detail_Level>
 		<Blob_Shadow_Scale>5.0, 5.0</Blob_Shadow_Scale>
 		<Blob_Shadow_Material_Name>Generic_Shadow</Blob_Shadow_Material_Name>
@@ -1006,9 +990,6 @@
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
-		<Blob_Shadow_Below_Detail_Level>3</Blob_Shadow_Below_Detail_Level>
-		<Blob_Shadow_Scale>10.0, 10.0</Blob_Shadow_Scale>
-		<Blob_Shadow_Bone_Name>B_Chest</Blob_Shadow_Bone_Name>
 		<Occlusion_Silhouette_Enabled>1</Occlusion_Silhouette_Enabled>
 		<Victory_Relevant>Yes</Victory_Relevant>
 
@@ -1051,7 +1032,6 @@
 
 		<OccupationStyle>1x1</OccupationStyle>
 		<FormationRaggedness>0.0</FormationRaggedness>
-		<WaitsForFormationFormup>False</WaitsForFormationFormup>
 		<Blob_Shadow_Below_Detail_Level>3</Blob_Shadow_Below_Detail_Level>
 		<Blob_Shadow_Scale>5.0, 5.0</Blob_Shadow_Scale>
 		<Blob_Shadow_Material_Name>Generic_Shadow</Blob_Shadow_Material_Name>
@@ -1134,7 +1114,7 @@
 		<Encyclopedia_Text>TEXT_TOOLTIP_INFILTRATOR TEXT_TOOLTIP_UNIT_CAPTURE_ABILITY</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_COMMANDO</Encyclopedia_Unit_Class>
 
-		
+
 		<Land_Model_Name>RI_Infiltrator.alo</Land_Model_Name>
 		<Behavior>SELECTABLE</Behavior>
 
@@ -1318,7 +1298,7 @@
 		<Text_ID>TEXT_UNIT_PIRATE_SOLDIER</Text_ID>
 		<Encyclopedia_Good_Against>Rebel_Trooper Stormtrooper Underworld_Merc</Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To>TIE_Crawler Destroyer_Droid UC_Empire_Buildable_Anti_Infantry_Turret</Encyclopedia_Vulnerable_To>
-		
+
 		<Land_Model_Name>NI_PirateSoldier.ALO</Land_Model_Name>
 		<Land_Model_Anim_Override_Name>RI_INFANTRY.ALO</Land_Model_Anim_Override_Name>
 		<Icon_Name>i_button_pirate_soldier.tga</Icon_Name>
@@ -1484,7 +1464,7 @@
 		<Text_ID>TEXT_UNIT_PIRATE_PLEX</Text_ID>
 		<Encyclopedia_Good_Against>M1_Repulsor_Tank T2B_Tank MZ8_Pulse_Cannon_Tank</Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To>TIE_Crawler Destroyer_Droid Rebel_Trooper</Encyclopedia_Vulnerable_To>
-		
+
 		<Land_Model_Name>NI_PiratePlex.ALO</Land_Model_Name>
 		<Icon_Name>i_button_pirate_plex.tga</Icon_Name>
 		<Behavior>SELECTABLE</Behavior>
@@ -1523,9 +1503,6 @@
 
 		<Damage>1</Damage>
 		<Tactical_Health>30</Tactical_Health>
-		<Blob_Shadow_Below_Detail_Level>3</Blob_Shadow_Below_Detail_Level>
-		<Blob_Shadow_Scale>10.0, 10.0</Blob_Shadow_Scale>
-		<Blob_Shadow_Bone_Name>B_Chest</Blob_Shadow_Bone_Name>
 		<Victory_Relevant>Yes</Victory_Relevant>
 
 		<Armor_Type>Armor_Infantry</Armor_Type>
@@ -1559,7 +1536,6 @@
 
 		<OccupationStyle>1x1</OccupationStyle>
 		<FormationRaggedness>0.0</FormationRaggedness>
-		<WaitsForFormationFormup>False</WaitsForFormationFormup>
 		<Blob_Shadow_Below_Detail_Level>3</Blob_Shadow_Below_Detail_Level>
 		<Blob_Shadow_Scale>5.0, 5.0</Blob_Shadow_Scale>
 		<Blob_Shadow_Material_Name>Generic_Shadow</Blob_Shadow_Material_Name>
@@ -1810,13 +1786,10 @@
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
-		
+
 
 		<Armor_Type>Armor_Infantry</Armor_Type>
 
-		<Blob_Shadow_Below_Detail_Level>3</Blob_Shadow_Below_Detail_Level>
-		<Blob_Shadow_Scale>10.0, 10.0</Blob_Shadow_Scale>
-		<Blob_Shadow_Bone_Name>B_Chest</Blob_Shadow_Bone_Name>
 		<Occlusion_Silhouette_Enabled>1</Occlusion_Silhouette_Enabled>
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<Land_FOW_Reveal_Range>160.0</Land_FOW_Reveal_Range>
