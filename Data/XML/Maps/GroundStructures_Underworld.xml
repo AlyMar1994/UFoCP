@@ -37,7 +37,6 @@
 		<Scale_Factor>1.5</Scale_Factor>
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
@@ -96,7 +95,6 @@
 
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Mass>1.0</Mass>
-		<Scale_Factor>1.0</Scale_Factor>
 
 		<Affiliation>Hostile</Affiliation>
 

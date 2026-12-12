@@ -6,8 +6,7 @@
 		<Land_Model_Name>RI_R2.ALO</Land_Model_Name>
 		<Icon_Name>i_button_r2d2.tga</Icon_Name>
 
-		<GUI_Bracket_Width>5</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 
 		<!-- Individual unit case (non-team): Since R2 needs a TARGETING behavior for his hack ability, we are giving him a bogus WEAPON ability (required) as well -->
@@ -47,7 +46,6 @@
 		<Always_Spawn_In_Orbit>Yes</Always_Spawn_In_Orbit>
 		<Tactical_Health>300</Tactical_Health>
 		<Damage>3</Damage>
-		<Stealth_Capable>No</Stealth_Capable>
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<Armor_Type>Armor_Hero</Armor_Type>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
@@ -174,8 +172,7 @@
 		<!-- using the unique unit bug.  See Droids_Shuttle. -->
 		<Icon_Name>i_button_c3po.tga</Icon_Name>
 
-		<GUI_Bracket_Width>5</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 
 		<!-- LAND_TEAM_INFANTRY_LOCOMOTOR is required for droid team -->
@@ -215,7 +212,6 @@
 		<Always_Spawn_In_Orbit>Yes</Always_Spawn_In_Orbit>
 		<Tactical_Health>300</Tactical_Health>
 		<Damage>3</Damage>
-		<Stealth_Capable>No</Stealth_Capable>
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<Armor_Type>Armor_Hero</Armor_Type>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>

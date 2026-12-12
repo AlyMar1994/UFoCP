@@ -46,7 +46,7 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
@@ -115,7 +115,7 @@
 		<Scale_Factor>1.5</Scale_Factor>
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
@@ -227,12 +227,12 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
 		<Affiliation>Neutral</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -339,12 +339,12 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
 		<Affiliation>Neutral</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -449,12 +449,12 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
 		<Affiliation>Neutral</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -559,12 +559,12 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
 		<Affiliation>Neutral</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -666,12 +666,12 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
 		<Affiliation>Neutral</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -773,12 +773,12 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
 		<Affiliation>Neutral</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -853,7 +853,6 @@
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Death_Explosions>Large_Explosion_Land</Death_Explosions>
 		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
-		<Ranged_Target_Z_Adjust>5.0</Ranged_Target_Z_Adjust>
 		<LandBehavior>IDLE, SPACE_OBSTACLE, LAND_OBSTACLE, REVEAL, HIDE_WHEN_FOGGED, DAMAGE_TRACKING, EARTHQUAKE_TARGET, SPAWN_INDIGENOUS_UNITS, DUMMY_TOOLTIP</LandBehavior>
 
 		<Spawned_Indigenous_Units_Type>Jawa_Scout</Spawned_Indigenous_Units_Type>
@@ -883,12 +882,12 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
 		<Affiliation>Rebel</Affiliation>
-		<!--<Base_Level_Available>0</Base_Level_Available>-->
+
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -958,7 +957,7 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>600</Tactical_Health>
-		<Autoresolve_Health>600</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
@@ -1027,7 +1026,7 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>600</Tactical_Health>
-		<Autoresolve_Health>600</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
@@ -1094,7 +1093,7 @@
 		<Scale_Factor>1.0</Scale_Factor>
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>600</Tactical_Health>
-		<Autoresolve_Health>600</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
@@ -1162,7 +1161,7 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>800</Tactical_Health>
-		<Autoresolve_Health>800</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
@@ -1219,12 +1218,12 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>800</Tactical_Health>
-		<Autoresolve_Health>800</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
 		<Affiliation>Rebel, Empire</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -1287,7 +1286,7 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
@@ -1356,12 +1355,12 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
 		<Affiliation>Hostile</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -1425,7 +1424,7 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
@@ -1499,7 +1498,7 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>100</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 
 		<Affiliation>Rebel</Affiliation>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -1568,7 +1567,7 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
@@ -1648,7 +1647,7 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
@@ -1719,7 +1718,7 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
@@ -1789,7 +1788,7 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
@@ -1857,7 +1856,7 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
@@ -1921,7 +1920,7 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
@@ -1949,7 +1948,6 @@
 	</GroundStructure>
 
 	<GroundStructure Name="Pyngani_Prop_House">
-		<Text_ID>TEXT_NONE</Text_ID>
 		<Land_Model_Name>NB_ICH.alo</Land_Model_Name>
 		<Scale_Factor>1.0</Scale_Factor>
 		<Is_Decoration>Yes</Is_Decoration>
@@ -2002,7 +2000,7 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
@@ -2072,7 +2070,7 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
@@ -2141,7 +2139,7 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
@@ -2210,7 +2208,7 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
@@ -2245,7 +2243,7 @@
 		<Text_ID>TEXT_STRUCTURE_WALL</Text_ID>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
 		<Land_Model_Name>EB_BaseWall-mid.alo</Land_Model_Name>
-		<Facing_Adjust>0.0, 0.0, 0.0</Facing_Adjust>
+
 		<Behavior />
 		<LandBehavior>WALL</LandBehavior>
 		<Land_FOW_Reveal_Range>100.0</Land_FOW_Reveal_Range>
@@ -2261,7 +2259,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Empire</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Armor_Type>Armor_Wall</Armor_Type>
 		<Reveal_During_Setup_Phase>True</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -2303,7 +2301,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Empire</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Armor_Type>Armor_Wall</Armor_Type>
 		<Reveal_During_Setup_Phase>True</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -2345,7 +2343,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Empire</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Armor_Type>Armor_Wall</Armor_Type>
 		<Reveal_During_Setup_Phase>True</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -2388,7 +2386,6 @@
 		<Land_Damage_SFX>null,SFX_Grenade_Detonation</Land_Damage_SFX>
 		<Remove_Upon_Death>False</Remove_Upon_Death>
 
-		<Tactical_Sell_Credits>250</Tactical_Sell_Credits>
 		<SFXEvent_Sold_Tactical>EHD_Sensor_Node_Sold</SFXEvent_Sold_Tactical>
 
 		<Required_Special_Structures>Communications_Array_E</Required_Special_Structures>
@@ -2403,15 +2400,14 @@
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>100</Tactical_Health>
 		<Affiliation>Empire</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Armor_Type>Armor_Structure</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
 		<Has_Land_Evaluator>True</Has_Land_Evaluator>
 		<Influences_Capture_Point>False</Influences_Capture_Point>
@@ -2435,7 +2431,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Empire</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -2451,8 +2447,7 @@
 		<Obstacle_Y_Offset>-50.0</Obstacle_Y_Offset>
 
 		<Death_SFXEvent_Start_Die>Unit_Turret_Death_SFX</Death_SFXEvent_Start_Die>
-		<GUI_Bracket_Width>50</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
 		<GUI_Bracket_Size>2</GUI_Bracket_Size>
 		<Influences_Capture_Point>False</Influences_Capture_Point>
 	</GroundStructure>
@@ -2471,7 +2466,7 @@
 		<Text_ID>TEXT_STRUCTURE_WALL</Text_ID>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
 		<Land_Model_Name>RB_BASEWALL-MID.ALO</Land_Model_Name>
-		<Facing_Adjust>0.0, 0.0, 0.0</Facing_Adjust>
+
 		<Behavior />
 		<LandBehavior>WALL</LandBehavior>
 		<Land_FOW_Reveal_Range>100.0</Land_FOW_Reveal_Range>
@@ -2487,7 +2482,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Rebel</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Armor_Type>Armor_Wall</Armor_Type>
 		<Reveal_During_Setup_Phase>True</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -2529,7 +2524,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Rebel</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Armor_Type>Armor_Wall</Armor_Type>
 		<Reveal_During_Setup_Phase>True</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -2571,7 +2566,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Rebel</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Armor_Type>Armor_Wall</Armor_Type>
 		<Reveal_During_Setup_Phase>True</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -2622,15 +2617,14 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>100</Tactical_Health>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Armor_Type>Armor_Structure</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
 		<Has_Land_Evaluator>True</Has_Land_Evaluator>
 		<Influences_Capture_Point>False</Influences_Capture_Point>
@@ -2643,7 +2637,6 @@
 
 		<Text_ID>TEXT_STRUCTURE_SENSOR_REBEL</Text_ID>
 
-		<Tactical_Sell_Credits>500</Tactical_Sell_Credits>
 		<SFXEvent_Sold_Tactical>RHD_Sensor_Node_Sold</SFXEvent_Sold_Tactical>
 
 		<Required_Special_Structures>Communications_Array_R</Required_Special_Structures>
@@ -2660,7 +2653,6 @@
 
 		<Text_ID>TEXT_STRUCTURE_SENSOR_EMPIRE</Text_ID>
 
-		<Tactical_Sell_Credits>250</Tactical_Sell_Credits>
 		<SFXEvent_Sold_Tactical>EHD_Sensor_Node_Sold</SFXEvent_Sold_Tactical>
 
 		<Required_Special_Structures>Communications_Array_E</Required_Special_Structures>
@@ -2677,7 +2669,6 @@
 
 		<Text_ID>TEXT_STRUCTURE_SENSOR_UNDERWORLD</Text_ID>
 
-		<Tactical_Sell_Credits>250</Tactical_Sell_Credits>
 		<SFXEvent_Sold_Tactical>EHD_Sensor_Node_Sold</SFXEvent_Sold_Tactical>
 
 		<Required_Special_Structures>U_Ground_Palace</Required_Special_Structures>
@@ -2693,7 +2684,7 @@
 		<Text_ID>TEXT_UNIT_X_WING</Text_ID>
 		<Land_Model_Name>Cin_rv_XWingProp.alo</Land_Model_Name>
 		<Icon_Name>i_button_x_wing.tga</Icon_Name>
-		<Facing_Adjust>0.0, 0.0, 0.0</Facing_Adjust>
+
 		<Behavior>SELECTABLE</Behavior>
 		<LandBehavior>IDLE,LAND_OBSTACLE</LandBehavior>
 		<Land_FOW_Reveal_Range>100.0</Land_FOW_Reveal_Range>
@@ -2706,7 +2697,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Rebel</Affiliation>
-		<!--<Base_Level_Available>0</Base_Level_Available>-->
+
 		<Armor_Type>Armor_Vehicle_LT</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -2735,7 +2726,7 @@
 		<Text_ID>TEXT_STRUCTURE_WALL</Text_ID>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
 		<Land_Model_Name>RB_BASEWALL-MID.ALO</Land_Model_Name>
-		<Facing_Adjust>0.0, 0.0, 0.0</Facing_Adjust>
+
 		<Behavior />
 		<LandBehavior>WALL</LandBehavior>
 		<Land_FOW_Reveal_Range>100.0</Land_FOW_Reveal_Range>
@@ -2749,7 +2740,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Pirates</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Armor_Type>Armor_Wall</Armor_Type>
 		<Reveal_During_Setup_Phase>True</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -2790,7 +2781,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Pirates</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Armor_Type>Armor_Wall</Armor_Type>
 		<Reveal_During_Setup_Phase>True</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -2830,7 +2821,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Pirates</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Armor_Type>Armor_Wall</Armor_Type>
 		<Reveal_During_Setup_Phase>True</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -2859,7 +2850,6 @@
 	<GroundStructure Name="Test_Base_Hector">
 		<Text_ID>TEXT_STRUCTURE_PRODUCTION_01</Text_ID>
 		<Land_Model_Name>ALTTEST.ALO</Land_Model_Name>
-		<Select_Box_Scale>100</Select_Box_Scale>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Death_Explosions>Large_Explosion_Land</Death_Explosions>
 		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
@@ -2873,14 +2863,13 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>1000</Tactical_Health>
-		<Autoresolve_Health>1000</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Rebel</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Victory_Relevant>Yes</Victory_Relevant>
-		<Death_Explosions>Large_Explosion_Land</Death_Explosions>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
@@ -2895,8 +2884,7 @@
 		<Obstacle_X_Offset>-170.0</Obstacle_X_Offset>
 		<Obstacle_Y_Offset>-190.0</Obstacle_Y_Offset>
 -->
-		<GUI_Bracket_Width>60</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
 		<GUI_Bracket_Size>2</GUI_Bracket_Size>
 		<Has_Land_Evaluator>True</Has_Land_Evaluator>
 		<Land_Damage_Thresholds>1, 0.66, 0.33</Land_Damage_Thresholds>
@@ -2922,7 +2910,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Neutral</Affiliation>
-		<!--<Base_Level_Available>0</Base_Level_Available>-->
+
 		<Armor_Type>Armor_Structure</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -2953,7 +2941,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Neutral</Affiliation>
-		<!--<Base_Level_Available>0</Base_Level_Available>-->
+
 		<Armor_Type>Armor_Structure</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -2983,7 +2971,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Empire</Affiliation>
-		<!--<Base_Level_Available>0</Base_Level_Available>-->
+
 		<Armor_Type>Armor_Structure</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -3022,10 +3010,10 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 
 		<Affiliation>Empire</Affiliation>
-		<!--<Base_Level_Available>1</Base_Level_Available>-->
+
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -3063,7 +3051,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Empire</Affiliation>
-		<!--<Base_Level_Available>0</Base_Level_Available>-->
+
 		<Armor_Type>Armor_Structure</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -3104,13 +3092,12 @@
 		<Land_Damage_SFX>null,SFX_Grenade_Detonation, SFX_Grenade_Detonation,null</Land_Damage_SFX>
 
 		<Affiliation>Empire</Affiliation>
-		<!--<Base_Level_Available>0</Base_Level_Available>-->
+
 		<Armor_Type>Armor_Structure</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
-		<Is_Visible_On_Radar>No</Is_Visible_On_Radar>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<CategoryMask>Structure</CategoryMask>
 		<AI_Combat_Power>5</AI_Combat_Power>
@@ -3157,7 +3144,7 @@
 	</GroundStructure>
 
 	<GroundStructure Name="Empire_Gate_Large_Death_Clone">
-		<Land_Model_Name>EB_CIN_Basewall-mid_D.alo </Land_Model_Name>
+		<Land_Model_Name>EB_CIN_Basewall-mid_D.alo</Land_Model_Name>
 		<Scale_Factor>4.0</Scale_Factor>
 		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
 		<Death_Explosions>Large_Explosion_Land</Death_Explosions>
@@ -3235,7 +3222,7 @@
 
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
+
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>

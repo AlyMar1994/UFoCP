@@ -1565,7 +1565,6 @@
 		<Encyclopedia_Text>TEXT_TOOLTIP_SPOTTER</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_DROID</Encyclopedia_Unit_Class>
 
-		<Stealth_Capable>Yes</Stealth_Capable>
 		<Land_Model_Name>RV_MPTL-2ASpotter.ALO</Land_Model_Name>
 		<Behavior>SELECTABLE</Behavior>
 		<LandBehavior>ABILITY_COUNTDOWN, WALK_LOCOMOTOR, STUNNABLE, REVEAL,HIDE_WHEN_FOGGED,DAMAGE_TRACKING, IDLE,AFFECTED_BY_SHIELD,UNIT_AI, GARRISON_UNIT, SURFACE_FX</LandBehavior>

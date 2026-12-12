@@ -9,32 +9,32 @@
 
 		<Tactical_Buildable_Objects_Multiplayer>
 			Empire,
-			UC_Empire_Defense_Satellite_Laser,
-			UC_Empire_Defense_Satellite_Missile,
-			UC_Empire_Defense_Satellite_Repair,
+				UC_Empire_Defense_Satellite_Laser,
+				UC_Empire_Defense_Satellite_Missile,
+				UC_Empire_Defense_Satellite_Repair,
 			Rebel,
-			UC_Rebel_Defense_Satellite_Laser,
-			UC_Rebel_Defense_Satellite_Missile,
-			UC_Rebel_Defense_Satellite_Repair,
+				UC_Rebel_Defense_Satellite_Laser,
+				UC_Rebel_Defense_Satellite_Missile,
+				UC_Rebel_Defense_Satellite_Repair,
 			Underworld,
-			UC_Underworld_Defense_Satellite_Plasma,
-			UC_Underworld_Defense_Satellite_DBM,
-			UC_Underworld_Defense_Satellite_Sensor
+				UC_Underworld_Defense_Satellite_Plasma,
+				UC_Underworld_Defense_Satellite_DBM,
+				UC_Underworld_Defense_Satellite_Sensor
 		</Tactical_Buildable_Objects_Multiplayer>
 
 		<Tactical_Buildable_Objects_Campaign>
 			Empire,
-			UC_Empire_Defense_Satellite_Laser,
-			UC_Empire_Defense_Satellite_Missile,
-			UC_Empire_Defense_Satellite_Repair,
+				UC_Empire_Defense_Satellite_Laser,
+				UC_Empire_Defense_Satellite_Missile,
+				UC_Empire_Defense_Satellite_Repair,
 			Rebel,
-			UC_Rebel_Defense_Satellite_Laser,
-			UC_Rebel_Defense_Satellite_Missile,
-			UC_Rebel_Defense_Satellite_Repair,
+				UC_Rebel_Defense_Satellite_Laser,
+				UC_Rebel_Defense_Satellite_Missile,
+				UC_Rebel_Defense_Satellite_Repair,
 			Underworld,
-			UC_Underworld_Defense_Satellite_Plasma,
-			UC_Underworld_Defense_Satellite_DBM,
-			UC_Underworld_Defense_Satellite_Sensor
+				UC_Underworld_Defense_Satellite_Plasma,
+				UC_Underworld_Defense_Satellite_DBM,
+				UC_Underworld_Defense_Satellite_Sensor
 		</Tactical_Buildable_Objects_Campaign>
 
 		<Text_ID>TEXT_ORBITAL_DEFENSE_SATELLITE</Text_ID>
@@ -42,7 +42,7 @@
 		<Icon_Name>i_button_lds.tga</Icon_Name>
 		<GUI_Row>0</GUI_Row>
 		<Is_Dummy>Yes</Is_Dummy>
-		<Select_Box_Scale>330</Select_Box_Scale>
+		<Select_Box_Scale>50</Select_Box_Scale>
 		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
 		<Affiliation>Neutral, Rebel, Empire, Underworld</Affiliation>
 
@@ -68,7 +68,6 @@
 		<Collidable_By_Projectile_Living>No</Collidable_By_Projectile_Living>
 		<Is_Visible_On_Radar>True</Is_Visible_On_Radar>
 		<Radar_Icon_Size>0.075 0.075</Radar_Icon_Size>
-		<Select_Box_Scale>50</Select_Box_Scale>
 		<Scale_Factor>1.0</Scale_Factor>
 		<Victory_Relevant>No</Victory_Relevant>
 		<Custom_Soft_Footprint_Radius>100</Custom_Soft_Footprint_Radius>
@@ -84,7 +83,6 @@
 
 		<Last_State_Visible_Under_FOW>True</Last_State_Visible_Under_FOW>
 		<Initial_State_Visible_Under_FOW>False</Initial_State_Visible_Under_FOW>
-		<Victory_Relevant>No</Victory_Relevant>
 	</SpaceBuildable>
 
 
@@ -133,7 +131,6 @@
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Death_Explosions>Large_Explosion_Space</Death_Explosions>
 		<SFXEvent_Fire>Unit_A_Wing_Fire</SFXEvent_Fire>
-		<Icon_Name>i_button_lds.tga</Icon_Name>
 
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -159,7 +156,6 @@
 		<Last_State_Visible_Under_FOW>True</Last_State_Visible_Under_FOW>
 		<Initial_State_Visible_Under_FOW>False</Initial_State_Visible_Under_FOW>
 		<Influences_Capture_Point>False</Influences_Capture_Point>
-		<Victory_Relevant>No</Victory_Relevant>
 	</SpaceBuildable>
 
 	<SpaceBuildable Name="UC_Rebel_Defense_Satellite_Laser">
@@ -466,7 +462,6 @@
 		<Last_State_Visible_Under_FOW>True</Last_State_Visible_Under_FOW>
 		<Initial_State_Visible_Under_FOW>False</Initial_State_Visible_Under_FOW>
 		<Influences_Capture_Point>False</Influences_Capture_Point>
-		<Victory_Relevant>No</Victory_Relevant>
 	</SpaceBuildable>
 
 	<SpaceBuildable Name="UC_Rebel_Defense_Satellite_Missile">
@@ -552,8 +547,6 @@
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Death_Explosions>Large_Explosion_Space</Death_Explosions>
 		<SFXEvent_Fire>Unit_Turret_Fire</SFXEvent_Fire>
-		<Victory_Relevant>Yes</Victory_Relevant>
-		<Icon_Name>i_button_lds.tga</Icon_Name>
 
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -989,7 +982,6 @@
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 
 		<SFXEvent_Fire>Unit_Missile_Fire</SFXEvent_Fire>
-		<Victory_Relevant>Yes</Victory_Relevant>
 
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -1109,7 +1101,7 @@
 		<Text_ID>TEXT_STRUCTURE_ORBITAL_CONSTRUCTION_POD</Text_ID>
 		<Space_Model_Name>EB_construction_pod.alo</Space_Model_Name>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
-		<Facing_Adjust>0.0, 0.0, 0.0</Facing_Adjust>
+
 		<Behavior>SELECTABLE, UNIT_AI</Behavior> <!-- pod should be seen thru FoW -->
 		<SpaceBehavior>IDLE, SPACE_OBSTACLE</SpaceBehavior>
 		<Space_FOW_Reveal_Range>100.0</Space_FOW_Reveal_Range>
@@ -1122,7 +1114,6 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Empire</Affiliation>
-		<Base_Level_Available>0</Base_Level_Available>
 		<Armor_Type>Armor_Satellite</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -1155,20 +1146,20 @@
 		<Affiliation>Rebel, Empire, Neutral, Underworld</Affiliation>
 		<Tactical_Buildable_Objects_Multiplayer>
 			Empire,
-			Empire_Pirate_IPV,
-			Empire_Pirate_Frigate,
-			Empire_Pirate_Fighter_Squadron,
-			Z95_Headhunter_Empire_Squadron,
+				Empire_Pirate_IPV,
+				Empire_Pirate_Frigate,
+				Empire_Pirate_Fighter_Squadron,
+				Z95_Headhunter_Empire_Squadron,
 			Rebel,
-			Rebel_Pirate_IPV,
-			Rebel_Pirate_Frigate,
-			Rebel_Pirate_Fighter_Squadron,
-			Z95_Headhunter_Rebel_Squadron,
+				Rebel_Pirate_IPV,
+				Rebel_Pirate_Frigate,
+				Rebel_Pirate_Fighter_Squadron,
+				Z95_Headhunter_Rebel_Squadron,
 			Underworld,
-			Underworld_Pirate_IPV,
-			Jedi_Cruiser_U,
-			Underworld_Pirate_Fighter_Squadron,
-			Z95_Headhunter_Underworld_Squadron,
+				Underworld_Pirate_IPV,
+				Jedi_Cruiser_U,
+				Underworld_Pirate_Fighter_Squadron,
+				Z95_Headhunter_Underworld_Squadron,
 		</Tactical_Buildable_Objects_Multiplayer>
 
 		<Collidable_By_Projectile_Living>No</Collidable_By_Projectile_Living>
@@ -1182,7 +1173,6 @@
 		<Ownership_Sticks>Yes</Ownership_Sticks>
 		<Scale_Factor>1.75</Scale_Factor>
 		<Tactical_Health>10000</Tactical_Health>
-		<Base_Level_Available>1</Base_Level_Available>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Space_FOW_Reveal_Range>850.0</Space_FOW_Reveal_Range>
 		<CategoryMask>Structure</CategoryMask>
@@ -1203,7 +1193,6 @@
 	<!--**************** Mineral Extractors (income sources) ************************-->
 
 	<SpaceBuildable Name="Mineral_Extractor_Pad">
-		<Select_Box_Scale>600</Select_Box_Scale>
 		<GUI_Bounds_Scale>0.25</GUI_Bounds_Scale>
 		<Behavior>SPACE_OBSTACLE, TACTICAL_BUILD_OBJECTS, REVEAL, CAPTURE_POINT, HIDE_WHEN_FOGGED</Behavior>
 
@@ -1224,7 +1213,6 @@
 		<Icon_Name>i_button_asteroidmining.tga</Icon_Name>
 		<GUI_Row>0</GUI_Row>
 		<Is_Dummy>Yes</Is_Dummy>
-		<Select_Box_Scale>330</Select_Box_Scale>
 		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
 		<Affiliation>Neutral, Rebel, Empire, Underworld</Affiliation>
 
@@ -1273,7 +1261,6 @@
 
 	<SpaceBuildable Name="UC_Empire_Mineral_Extractor">
 		<GUI_Bounds_Scale>0.25</GUI_Bounds_Scale>
-		<Select_Box_Scale>600</Select_Box_Scale>
 		<Behavior>SPACE_OBSTACLE, TACTICAL_UNDER_CONSTRUCTION, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED</Behavior>
 		<Tactical_Buildable_Constructed>Empire_Mineral_Extractor</Tactical_Buildable_Constructed>
 		<Tactical_Build_Start_Lower_Z>0.0</Tactical_Build_Start_Lower_Z>
@@ -1423,8 +1410,8 @@
 		<Score_Cost_Credits>5000</Score_Cost_Credits>
 		<Tactical_Buildable_Objects_Multiplayer>
 			Empire,
-			ES_Increased_Supplies_L1_Upgrade,
-			ES_Increased_Supplies_L2_Upgrade,
+				ES_Increased_Supplies_L1_Upgrade,
+				ES_Increased_Supplies_L2_Upgrade
 		</Tactical_Buildable_Objects_Multiplayer>
 
 		<Has_Space_Evaluator>True</Has_Space_Evaluator>
@@ -1453,8 +1440,8 @@
 
 		<Tactical_Buildable_Objects_Multiplayer>
 			Rebel,
-			RS_Increased_Supplies_L1_Upgrade,
-			RS_Increased_Supplies_L2_Upgrade,
+				RS_Increased_Supplies_L1_Upgrade,
+				RS_Increased_Supplies_L2_Upgrade
 		</Tactical_Buildable_Objects_Multiplayer>
 	</SpaceBuildable>
 
@@ -1477,8 +1464,8 @@
 
 		<Tactical_Buildable_Objects_Multiplayer>
 			Underworld,
-			UL_Extort_Cash_L1_Upgrade,
-			UL_Extort_Cash_L2_Upgrade,
+				UL_Extort_Cash_L1_Upgrade,
+				UL_Extort_Cash_L2_Upgrade
 		</Tactical_Buildable_Objects_Multiplayer>
 
 	</SpaceBuildable>

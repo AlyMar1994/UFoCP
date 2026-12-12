@@ -6,6 +6,7 @@
 <Credits_Display_Font_Name>
 <Credits_Display_Font_Size>
 <Death_Leave_Hulk_Behind>
+<GUI_Bias>
 <GUI_Distance>
 <GUI_Model_Name>
 <GUI_Offset>
@@ -14,22 +15,28 @@
 <Is_Interdictor>
 <Japanese_Line_Percent>
 <Lighting_Effect_Name>
-<Moniker>
 <Number_per_Squadron>
 <Radar_Icon_Scale_Land>
 <Radar_Icon_Scale_Space>
 <Required_Timeline>
 <Sensor_Range>
 <Ships_Per_Stack>
+<Sort_Order_Adjust>
 <Spawn_Planet>
 <Star_Wars_Crawl_Start_Fadeout_Frame>
+<Stealth_Capable>
+<Surface_Bombardment_Capable>
 <TacticalBehavior>
 <Tactical_Sell_Credits>
 <Transport_Capacity>
 <xxxSpace_Model_Name>
 <Text_ID>TEXT_NONE</Text_ID>
 <Size_Value>
+<Base_Level_Available>
+<Weapon_Type>
+<Weapon_Quantity>
 
+<Moniker> --> Needs to go in GameConstants' <ShipNameTextFiles>
 <CategoryMask> --> Death clones that inherit a unit need this set to None.  For consistency, I put it on all clones, but usually just land infantry need it.
 <Disabled_Darken> --> <Disable_Darken>
 <Good_Victory_Conditions>/<Evil_Victory_Conditions> --> <Human_Victory_Conditions>/<AI_Victory_Conditions>
@@ -42,3 +49,4 @@
 <SFXEvent_Enemy_Health_Critical_Warning> --> <SFXEvent_Enemy_Damaged_Health_Critical_Warning>
 <FormationPriority> --> <Formation_Priority>
 <Custom_Footprint_Radius> --> <Custom_Soft_Footprint_Radius>
+<GUI_Bracket_Width>/<GUI_Bracket_Height> --> <GUI_Bracket_Size>

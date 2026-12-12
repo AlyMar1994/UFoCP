@@ -44,8 +44,6 @@
 		<Sabotage_Cost_Credits>4000</Sabotage_Cost_Credits>
 		<Tutorial_Sabotage_Cost_Credits>4000</Tutorial_Sabotage_Cost_Credits>
 
-		<Weapon_Type>Ion_Cannon_Planetary</Weapon_Type>
-		<Weapon_Quantity>1</Weapon_Quantity>
 		<SpaceAutoResolveStunRate>3</SpaceAutoResolveStunRate>
 		<Tactical_Health>1500</Tactical_Health>
 		<Projectile_Fire_Recharge_Seconds>30.0</Projectile_Fire_Recharge_Seconds>
@@ -1298,7 +1296,6 @@
 		<Influences_Capture_Point>False</Influences_Capture_Point>
 		<Is_Community_Property>Yes</Is_Community_Property>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
-		<Death_Explosions>Large_Explosion_Land</Death_Explosions>
 		<Ranged_Target_Z_Adjust>30.0</Ranged_Target_Z_Adjust>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Size>0.1 0.1</Radar_Icon_Size>
@@ -1317,7 +1314,6 @@
 		<Obstacle_Y_Offset>-20.0</Obstacle_Y_Offset>
 		<Fine_Tune_Occupied_Passability>False</Fine_Tune_Occupied_Passability>
 
-		<GUI_Bracket_Size>2</GUI_Bracket_Size>
 		<Custom_Hard_XExtent>50.0</Custom_Hard_XExtent>
 		<Custom_Hard_YExtent>50.0</Custom_Hard_YExtent>
 		<Custom_Soft_Footprint_Radius>40.0</Custom_Soft_Footprint_Radius>
@@ -1450,7 +1446,6 @@
 		<Influences_Capture_Point>False</Influences_Capture_Point>
 		<Is_Community_Property>Yes</Is_Community_Property>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
-		<Death_Explosions>Large_Explosion_Land</Death_Explosions>
 		<Ranged_Target_Z_Adjust>30.0</Ranged_Target_Z_Adjust>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Size>0.1 0.1</Radar_Icon_Size>
@@ -1477,7 +1472,6 @@
 		<Fine_Tune_Occupied_Passability>False</Fine_Tune_Occupied_Passability>
 		<Death_Clone_Is_Obstacle>True</Death_Clone_Is_Obstacle>
 
-		<GUI_Bracket_Size>2</GUI_Bracket_Size>
 		<Custom_Hard_XExtent>50.0</Custom_Hard_XExtent>
 		<Custom_Hard_YExtent>50.0</Custom_Hard_YExtent>
 		<Custom_Soft_Footprint_Radius>40.0</Custom_Soft_Footprint_Radius>
@@ -2069,9 +2063,6 @@
 
 		<Behavior>DUMMY_GROUND_STRUCTURE, SELECTABLE</Behavior>
 		<LandBehavior>SPACE_OBSTACLE, ABILITY_COUNTDOWN, LAND_OBSTACLE,TURRET,WEAPON,LOBBING_SUPERWEAPON,POWERED,REVEAL,HIDE_WHEN_FOGGED,DAMAGE_TRACKING,DUMMY_LAND_BASE_LEVEL_COMPONENT,UNIT_AI,EARTHQUAKE_TARGET,ION_STUN_EFFECT, STUNNABLE</LandBehavior>
-
-		<Multisample_FOW_Check>Yes</Multisample_FOW_Check>
-		<Last_State_Visible_Under_FOW>Yes</Last_State_Visible_Under_FOW>
 
 		<Scale_Factor>0.75</Scale_Factor>
 
@@ -4572,7 +4563,7 @@
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
 		<Affiliation>Empire</Affiliation>
-		<Base_Level_Available>1</Base_Level_Available>
+
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -4722,7 +4713,7 @@
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
 		<Affiliation>Rebel</Affiliation>
-		<Base_Level_Available>1</Base_Level_Available>
+
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -4902,7 +4893,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Empire</Affiliation>
-		<Base_Level_Available>1</Base_Level_Available>
+
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -5042,7 +5033,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Rebel</Affiliation>
-		<Base_Level_Available>1</Base_Level_Available>
+
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -5161,14 +5152,11 @@
 		<Land_Damage_SFX>null,SFX_Grenade_Detonation, SFX_Grenade_Detonation,null</Land_Damage_SFX>
 
 		<Affiliation>Empire</Affiliation>
-		<Base_Level_Available>1</Base_Level_Available>
+
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-
-		<GUI_Bracket_Width>40</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
 
 		<GUI_Bracket_Size>2</GUI_Bracket_Size>
 		<Has_Land_Evaluator>True</Has_Land_Evaluator>
@@ -5288,7 +5276,7 @@
 		<Sabotage_Cost_Credits>10000</Sabotage_Cost_Credits>
 
 		<Affiliation>Pirates</Affiliation>
-		<Base_Level_Available>0</Base_Level_Available>
+
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -5412,7 +5400,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Rebel</Affiliation>
-		<Base_Level_Available>1</Base_Level_Available>
+
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -5564,7 +5552,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Empire</Affiliation>
-		<Base_Level_Available>1</Base_Level_Available>
+
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -5684,8 +5672,6 @@
 		<Required_Star_Base_Level>0</Required_Star_Base_Level>
 		<Required_Special_Structures>Power_Generator_R</Required_Special_Structures>
 		<Required_Planets />
-		<Weapon_Type>Ion_Cannon_Planetary</Weapon_Type>
-		<Weapon_Quantity>1</Weapon_Quantity>
 		<SpaceAutoResolveStunRate>3</SpaceAutoResolveStunRate>
 		<Tactical_Health>1500</Tactical_Health>
 		<Projectile_Fire_Recharge_Seconds>15.0</Projectile_Fire_Recharge_Seconds>
@@ -6046,7 +6032,7 @@
 		<Energy_Capacity>999</Energy_Capacity>
 		<Energy_Refresh_Rate>999</Energy_Refresh_Rate>
 		<Affiliation>Rebel, Empire</Affiliation>
-		<Base_Level_Available>1</Base_Level_Available>
+
 
 		<Projectile_Types>Proj_Ship_Concussion_Missile_Satellite</Projectile_Types>
 		<Projectile_Fire_Recharge_Seconds>4.5</Projectile_Fire_Recharge_Seconds>
@@ -6133,7 +6119,7 @@
 		<Energy_Capacity>999</Energy_Capacity>
 		<Energy_Refresh_Rate>999</Energy_Refresh_Rate>
 		<Affiliation>Rebel, Empire</Affiliation>
-		<Base_Level_Available>1</Base_Level_Available>
+
 
 		<Projectile_Types>Proj_Ship_Large_Laser_Cannon_Red</Projectile_Types>
 		<Projectile_Fire_Recharge_Seconds>1</Projectile_Fire_Recharge_Seconds>
@@ -6229,7 +6215,7 @@
 		<Energy_Capacity>999</Energy_Capacity>
 		<Energy_Refresh_Rate>999</Energy_Refresh_Rate>
 		<Affiliation>Pirates</Affiliation>
-		<Base_Level_Available>1</Base_Level_Available>
+
 
 		<Projectile_Types>Proj_Ship_Large_Laser_Cannon_Red</Projectile_Types>
 		<Projectile_Fire_Recharge_Seconds>0.8</Projectile_Fire_Recharge_Seconds>

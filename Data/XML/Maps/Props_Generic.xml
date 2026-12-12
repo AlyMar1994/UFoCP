@@ -657,7 +657,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>.33f</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+
 	</SpaceProp>
 
 	<Props_Generic Name="Prop_Crashed_Shuttle">
@@ -685,7 +685,6 @@
 		<Text_ID>TEXT_GROUND_BUNKER</Text_ID>
 		<Encyclopedia_Text>TEXT_TOOLTIP_GROUND_BUNKER</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
-		<LandBehavior>DUMMY_TOOLTIP</LandBehavior>
 		<Land_Model_Name>W_GoodGround_Bags.alo</Land_Model_Name>
 		<Scale_Factor>.8</Scale_Factor>
 		<Is_Decoration>No</Is_Decoration>
@@ -703,7 +702,7 @@
 
 	<Props_Generic Name="Land_Speeder">
 		<Text_ID>TEXT_INDIG_LAND_SPEEDER</Text_ID>
-		<Encyclopedia_Text>TEXT_ENCYCLOPEDIA_LIGHT_VEHICLE</Encyclopedia_Text>
+		<Encyclopedia_Text>TEXT_ENCYCLOPEDIA_CLASS_LIGHT_VEHICLE</Encyclopedia_Text>
 		<Land_Model_Name>NV_Sandspeeder.alo</Land_Model_Name>
 		<Icon_Name />
 		<Mass>1.0</Mass>
@@ -779,7 +778,6 @@
 
 		<Weather_Category>Hover</Weather_Category>
 
-		<Encyclopedia_Text>TEXT_ENCYCLOPEDIA_CLASS_LIGHT_VEHICLE</Encyclopedia_Text>
 		<Score_Cost_Credits>20</Score_Cost_Credits>
 	</Props_Generic>
 
@@ -860,7 +858,6 @@
 	<Props_Generic Name="Prop_Krayt_Cine_Unit">
 		<Variant_Of_Existing_Type>Shuttle_Tyderium</Variant_Of_Existing_Type>
 
-		<Text_ID />
 		<Land_Model_Name>UV_KRAYTCLASSDESTROYER_CINE.ALO</Land_Model_Name>
 		<Scale_Factor>1.0</Scale_Factor>
 		<!--<Is_Sprite>No</Is_Sprite>-->
@@ -1116,7 +1113,7 @@
 		<Land_Model_Name>w_explosive_crate.alo</Land_Model_Name>
 		<Scale_Factor>.35</Scale_Factor>
 		<Property_Flags>NotOpportunityTarget</Property_Flags>
-		<Facing_Adjust>0.0, 0.0, 0.0</Facing_Adjust>
+
 		<Behavior>SELECTABLE, UNIT_AI, IDLE, LAND_OBSTACLE, REVEAL, HIDE_WHEN_FOGGED</Behavior>
 		<Land_FOW_Reveal_Range>100.0</Land_FOW_Reveal_Range>
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
@@ -1130,7 +1127,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Hostile</Affiliation>
-		<Base_Level_Available>0</Base_Level_Available>
+
 		<Armor_Type>Armor_Satellite</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -1157,7 +1154,7 @@
 		<Land_Model_Name>EB_BaseWall-mid.alo</Land_Model_Name>
 		<Scale_Factor>1.5</Scale_Factor>
 		<Property_Flags>NotOpportunityTarget</Property_Flags>
-		<Facing_Adjust>0.0, 0.0, 0.0</Facing_Adjust>
+
 		<Behavior>SELECTABLE, UNIT_AI, IDLE, LAND_OBSTACLE, REVEAL</Behavior>
 		<Land_FOW_Reveal_Range>100.0</Land_FOW_Reveal_Range>
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
@@ -1169,7 +1166,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Hostile</Affiliation>
-		<Base_Level_Available>0</Base_Level_Available>
+
 		<Armor_Type>Armor_Satellite</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -1303,7 +1300,7 @@
 		<Idle_Anim_00_Rate_Mod>1.0</Idle_Anim_00_Rate_Mod>
 		<Scale_Factor>8</Scale_Factor>
 		<Behavior>IDLE</Behavior>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+
 		<In_Background>Yes</In_Background>
 		<Layer_Z_Adjust>-2500.0</Layer_Z_Adjust>
 		<Radar_Icon_Name>i_radar_planet.tga</Radar_Icon_Name>

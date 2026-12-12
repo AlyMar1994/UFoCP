@@ -12,7 +12,6 @@
 		<Land_Model_Name>rv_ywing.alo</Land_Model_Name>
 		<Icon_Name>i_button_y_wing.tga</Icon_Name>
 		<Mass>0.985</Mass>
-		<Autoresolve_Health>40.0</Autoresolve_Health>
 
 		<Max_Speed>6.0</Max_Speed>
 		<Max_Rate_Of_Turn>2.0</Max_Rate_Of_Turn>
@@ -30,8 +29,6 @@
 		<Type>Fly</Type>
 		<Deploys>No</Deploys>
 		<Affiliation>Rebel</Affiliation>
-		<Size_Value>15</Size_Value>
-
 
 		<Armor_Type>Armor_Speeder</Armor_Type>
 		<Damage>25</Damage>
@@ -111,7 +108,6 @@
 		<Land_Model_Name>rv_bwing.alo</Land_Model_Name>
 		<Icon_Name>i_button_rv_bwing.tga</Icon_Name>
 		<Mass>0.985</Mass>
-		<Autoresolve_Health>40.0</Autoresolve_Health>
 
 		<Max_Speed>6.0</Max_Speed>
 		<Max_Rate_Of_Turn>2.0</Max_Rate_Of_Turn>
@@ -129,7 +125,6 @@
 		<Type>Fly</Type>
 		<Deploys>No</Deploys>
 		<Affiliation>Rebel</Affiliation>
-		<Size_Value>15</Size_Value>
 
 
 		<Armor_Type>Armor_Speeder</Armor_Type>
@@ -210,7 +205,6 @@
 		<Text_ID>TEXT_UNIT_TIE_BOMBER</Text_ID>
 		<Land_Model_Name>EV_TIEBOMBER.ALO</Land_Model_Name>
 		<Mass>0.985</Mass>
-		<Autoresolve_Health>40.0</Autoresolve_Health>
 		<Max_Speed>6.0</Max_Speed>
 		<Max_Rate_Of_Turn>3.0</Max_Rate_Of_Turn>
 		<Max_Thrust>0.2</Max_Thrust>
@@ -227,7 +221,6 @@
 		<Type>Fly</Type>
 		<Deploys>No</Deploys>
 		<Affiliation>Empire</Affiliation>
-		<Size_Value>15</Size_Value>
 
 		<No_Colorization_Color>75, 75, 75, 255</No_Colorization_Color>
 
@@ -313,7 +306,6 @@
 		<Icon_Name>i_button_ev_tie_defender.tga</Icon_Name>
 
 		<Mass>0.985</Mass>
-		<Autoresolve_Health>40.0</Autoresolve_Health>
 		<Max_Speed>6.0</Max_Speed>
 		<Max_Rate_Of_Turn>3.0</Max_Rate_Of_Turn>
 		<Max_Thrust>0.2</Max_Thrust>
@@ -330,7 +322,6 @@
 		<Type>Fly</Type>
 		<Deploys>No</Deploys>
 		<Affiliation>Empire</Affiliation>
-		<Size_Value>15</Size_Value>
 
 		<No_Colorization_Color>75, 75, 75, 255</No_Colorization_Color>
 
@@ -414,7 +405,6 @@
 		<Text_ID>TEXT_UNIT_SKIPRAY</Text_ID>
 		<Land_Model_Name>UV_SKIPRAY.ALO</Land_Model_Name>
 		<Mass>0.985</Mass>
-		<Autoresolve_Health>40.0</Autoresolve_Health>
 		<Max_Speed>6.0</Max_Speed>
 		<Max_Rate_Of_Turn>3.0</Max_Rate_Of_Turn>
 		<Max_Thrust>0.2</Max_Thrust>
@@ -430,7 +420,6 @@
 		<Type>Fly</Type>
 		<Deploys>No</Deploys>
 		<Affiliation>Underworld</Affiliation>
-		<Size_Value>15</Size_Value>
 
 		<No_Colorization_Color>75, 75, 75, 255</No_Colorization_Color>
 
@@ -514,7 +503,6 @@
 		<Icon_Name>i_button_ev_tie_defender.tga</Icon_Name>
 
 		<Mass>0.985</Mass>
-		<Autoresolve_Health>40.0</Autoresolve_Health>
 		<Max_Speed>6.0</Max_Speed>
 		<Max_Rate_Of_Turn>3.0</Max_Rate_Of_Turn>
 		<Max_Thrust>0.2</Max_Thrust>
@@ -531,7 +519,6 @@
 		<Type>Fly</Type>
 		<Deploys>No</Deploys>
 		<Affiliation>Empire</Affiliation>
-		<Size_Value>15</Size_Value>
 
 		<No_Colorization_Color>75, 75, 75, 255</No_Colorization_Color>
 

@@ -7,7 +7,7 @@
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
 		<Behavior>SPACE_OBSTACLE, IDLE</Behavior>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Layer_Z_Adjust>-2500.0</Layer_Z_Adjust>
 		<Is_Visible_On_Radar>No</Is_Visible_On_Radar>
 
@@ -26,7 +26,7 @@
 		<Idle_Anim_00_Rate_Mod>1.0</Idle_Anim_00_Rate_Mod>
 		<Scale_Factor>100.0</Scale_Factor>
 		<Behavior>IDLE</Behavior>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<In_Background>Yes</In_Background>
 		<Layer_Z_Adjust>-300.0</Layer_Z_Adjust>
 		<Radar_Icon_Name>i_radar_planet.tga</Radar_Icon_Name>
@@ -47,7 +47,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -68,7 +68,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -89,7 +89,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -110,7 +110,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -131,7 +131,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -152,7 +152,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -173,7 +173,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -194,7 +194,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -215,7 +215,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -236,7 +236,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -257,7 +257,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -278,7 +278,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -299,7 +299,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -320,7 +320,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -344,7 +344,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -371,7 +371,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -398,7 +398,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -419,7 +419,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -440,7 +440,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -463,7 +463,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -484,7 +484,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -505,7 +505,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -526,7 +526,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -550,7 +550,7 @@
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>0.5</Scale_Factor>
 		<Is_Discardable>No</Is_Discardable>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -572,7 +572,7 @@
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>0.5</Scale_Factor>
 		<Is_Discardable>No</Is_Discardable>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -594,7 +594,7 @@
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>0.5</Scale_Factor>
 		<Is_Discardable>No</Is_Discardable>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -618,7 +618,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -639,7 +639,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -660,7 +660,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -681,7 +681,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -702,7 +702,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -723,7 +723,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -744,7 +744,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -765,7 +765,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -788,7 +788,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -809,7 +809,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -832,7 +832,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -853,7 +853,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -874,7 +874,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -895,7 +895,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -916,7 +916,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -937,7 +937,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -958,7 +958,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -979,7 +979,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -1002,7 +1002,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<LandBehavior>DEBRIS</LandBehavior>
@@ -1023,7 +1023,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<LandBehavior>DEBRIS</LandBehavior>
@@ -1044,7 +1044,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<LandBehavior>DEBRIS</LandBehavior>
@@ -1065,7 +1065,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<LandBehavior>DEBRIS</LandBehavior>
@@ -1086,7 +1086,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<LandBehavior>DEBRIS</LandBehavior>
@@ -1107,7 +1107,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<LandBehavior>DEBRIS</LandBehavior>
@@ -1128,7 +1128,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<LandBehavior>DEBRIS</LandBehavior>
@@ -1149,7 +1149,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<LandBehavior>DEBRIS</LandBehavior>
@@ -1172,7 +1172,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<LandBehavior>DEBRIS</LandBehavior>
@@ -1193,7 +1193,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<LandBehavior>DEBRIS</LandBehavior>
@@ -1217,7 +1217,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -1238,7 +1238,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -1259,7 +1259,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -1280,7 +1280,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>
@@ -1301,7 +1301,7 @@
 		<Is_Decoration>Yes</Is_Decoration>
 		<Is_Discardable>No</Is_Discardable>
 		<Scale_Factor>1.0</Scale_Factor>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
+		
 		<Tactical_Health>100</Tactical_Health>
 
 		<SpaceBehavior>DEBRIS</SpaceBehavior>

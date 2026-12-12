@@ -235,7 +235,6 @@
 		<Energy_Capacity>1500</Energy_Capacity>
 		<Energy_Refresh_Rate>300</Energy_Refresh_Rate>
 		<Ship_Class>corvette</Ship_Class>
-		<FormationPriority>3</FormationPriority>
 		<Is_Escort>Yes</Is_Escort>
 		<Is_Bomber>No</Is_Bomber>
 		<Political_Control>0</Political_Control>
@@ -410,7 +409,6 @@
 		<Energy_Capacity>1500</Energy_Capacity>
 		<Energy_Refresh_Rate>300</Energy_Refresh_Rate>
 		<Ship_Class>corvette</Ship_Class>
-		<FormationPriority>3</FormationPriority>
 		<Is_Escort>Yes</Is_Escort>
 		<Is_Bomber>No</Is_Bomber>
 		<Political_Control>0</Political_Control>
@@ -958,7 +956,6 @@
 		<Energy_Capacity>1500</Energy_Capacity>
 		<Energy_Refresh_Rate>300</Energy_Refresh_Rate>
 		<Ship_Class>corvette</Ship_Class>
-		<FormationPriority>3</FormationPriority>
 		<Is_Escort>Yes</Is_Escort>
 		<Is_Bomber>No</Is_Bomber>
 		<Political_Control>0</Political_Control>
@@ -1148,7 +1145,6 @@
 		<Formation_Priority>3</Formation_Priority>
 		<Is_Escort>Yes</Is_Escort>
 		<Is_Bomber>No</Is_Bomber>
-		<Surface_Bombardment_Capable>No</Surface_Bombardment_Capable>
 		<Political_Control>0</Political_Control>
 		<Squadron_Capacity>0</Squadron_Capacity>
 		<Build_Cost_Credits>1200</Build_Cost_Credits>
@@ -1440,7 +1436,7 @@
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 
 		<Min_Speed_Fraction_For_Turn>0.7</Min_Speed_Fraction_For_Turn>
-		<Custom_Footprint_Radius>15.0</Custom_Footprint_Radius>
+		<Custom_Soft_Footprint_Radius>15.0</Custom_Soft_Footprint_Radius>
 		<MovementClass>Space</MovementClass>
 		<FormationOrder>1</FormationOrder>
 		<Out_Of_Combat_Defense_Adjustment>-1.0</Out_Of_Combat_Defense_Adjustment>

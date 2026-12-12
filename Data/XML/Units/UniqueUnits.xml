@@ -623,8 +623,6 @@
 		<Ranking_In_Category>3</Ranking_In_Category>
 		<Select_Box_Scale>860</Select_Box_Scale>
 		<Select_Box_Z_Adjust>-50</Select_Box_Z_Adjust>
-		<GUI_Bracket_Width>500</GUI_Bracket_Width>
-		<GUI_Bracket_Height>500</GUI_Bracket_Height>
 		<GUI_Bracket_Size>2</GUI_Bracket_Size>
 
 		<Build_Cost_Credits>5000</Build_Cost_Credits>
@@ -660,7 +658,6 @@
 		<Ship_Class>capital</Ship_Class>
 		<Formation_Priority>5</Formation_Priority>
 		<Is_Bomber>No</Is_Bomber>
-		<Surface_Bombardment_Capable>Yes</Surface_Bombardment_Capable>
 		<!--<Political_Control>1</Political_Control>-->
 		<Political_Faction>Rebel</Political_Faction>
 		<Squadron_Capacity>50</Squadron_Capacity>
@@ -971,7 +968,7 @@
 		<MovementClass>Space</MovementClass>
 		<CategoryMask>Fighter | SpaceHero | AntiFighter | AntiBomber | AntiSuper</CategoryMask>
 		<Victory_Relevant>Yes</Victory_Relevant>
-		<Custom_Footprint_Radius>15.0</Custom_Footprint_Radius>
+		<Custom_Soft_Footprint_Radius>15.0</Custom_Soft_Footprint_Radius>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<FormationOrder>2</FormationOrder>
 		<Create_Team>Yes</Create_Team>
@@ -1637,7 +1634,6 @@
 		<Energy_Capacity>9999</Energy_Capacity>
 		<Energy_Refresh_Rate>999</Energy_Refresh_Rate>
 		<Ship_Class>corvette</Ship_Class>
-		<FormationPriority>3</FormationPriority>
 		<Is_Escort>Yes</Is_Escort>
 		<Is_Bomber>No</Is_Bomber>
 		<Political_Control>0</Political_Control>
@@ -2119,7 +2115,7 @@
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 
 		<Min_Speed_Fraction_For_Turn>0.7</Min_Speed_Fraction_For_Turn>
-		<Custom_Footprint_Radius>15.0</Custom_Footprint_Radius>
+		<Custom_Soft_Footprint_Radius>15.0</Custom_Soft_Footprint_Radius>
 		<MovementClass>Space</MovementClass>
 		<FormationOrder>1</FormationOrder>
 		<Out_Of_Combat_Defense_Adjustment>-1.0</Out_Of_Combat_Defense_Adjustment>

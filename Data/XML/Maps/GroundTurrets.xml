@@ -49,7 +49,7 @@
 		<Land_FOW_Reveal_Range>330.00</Land_FOW_Reveal_Range>
 		<Custom_Hard_XExtent>10.00</Custom_Hard_XExtent>
 		<Custom_Hard_YExtent>10.00</Custom_Hard_YExtent>
-		<Base_Level_Available>1</Base_Level_Available>
+
 
 		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
 		<Turret_Elevate_Extent_Degrees>90</Turret_Elevate_Extent_Degrees>
@@ -61,8 +61,8 @@
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Size>0.075, 0.075</Radar_Icon_Size>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Select_Box_Scale>45</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.00f</Select_Box_Z_Adjust>
@@ -159,7 +159,7 @@
 		<Land_FOW_Reveal_Range>330.00</Land_FOW_Reveal_Range>
 		<Custom_Hard_XExtent>10.00</Custom_Hard_XExtent>
 		<Custom_Hard_YExtent>10.00</Custom_Hard_YExtent>
-		<Base_Level_Available>1</Base_Level_Available>
+
 
 		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
 		<Turret_Elevate_Extent_Degrees>90</Turret_Elevate_Extent_Degrees>
@@ -171,8 +171,8 @@
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Size>0.075, 0.075</Radar_Icon_Size>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Select_Box_Scale>45</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.00f</Select_Box_Z_Adjust>
@@ -269,7 +269,7 @@
 		<Land_FOW_Reveal_Range>330.00</Land_FOW_Reveal_Range>
 		<Custom_Hard_XExtent>10.00</Custom_Hard_XExtent>
 		<Custom_Hard_YExtent>10.00</Custom_Hard_YExtent>
-		<Base_Level_Available>1</Base_Level_Available>
+
 
 		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
 		<Turret_Elevate_Extent_Degrees>90</Turret_Elevate_Extent_Degrees>
@@ -281,8 +281,8 @@
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Size>0.075, 0.075</Radar_Icon_Size>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Select_Box_Scale>45</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.00f</Select_Box_Z_Adjust>
@@ -379,7 +379,7 @@
 		<Land_FOW_Reveal_Range>330.00</Land_FOW_Reveal_Range>
 		<Custom_Hard_XExtent>10.00</Custom_Hard_XExtent>
 		<Custom_Hard_YExtent>10.00</Custom_Hard_YExtent>
-		<Base_Level_Available>1</Base_Level_Available>
+
 
 		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
 		<Turret_Elevate_Extent_Degrees>90</Turret_Elevate_Extent_Degrees>
@@ -391,8 +391,8 @@
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Size>0.075, 0.075</Radar_Icon_Size>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Select_Box_Scale>45</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.00f</Select_Box_Z_Adjust>
@@ -492,7 +492,7 @@
 		<Land_FOW_Reveal_Range>220.00</Land_FOW_Reveal_Range>
 		<Custom_Hard_XExtent>10.00</Custom_Hard_XExtent>
 		<Custom_Hard_YExtent>10.00</Custom_Hard_YExtent>
-		<Base_Level_Available>1</Base_Level_Available>
+
 
 		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
 		<Turret_Elevate_Extent_Degrees>50</Turret_Elevate_Extent_Degrees>
@@ -504,8 +504,8 @@
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Size>0.075, 0.075</Radar_Icon_Size>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Select_Box_Scale>45</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.00f</Select_Box_Z_Adjust>
@@ -605,7 +605,7 @@
 		<Land_FOW_Reveal_Range>220.00</Land_FOW_Reveal_Range>
 		<Custom_Hard_XExtent>10.00</Custom_Hard_XExtent>
 		<Custom_Hard_YExtent>10.00</Custom_Hard_YExtent>
-		<Base_Level_Available>1</Base_Level_Available>
+
 
 		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
 		<Turret_Elevate_Extent_Degrees>50</Turret_Elevate_Extent_Degrees>
@@ -617,13 +617,10 @@
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Size>0.075, 0.075</Radar_Icon_Size>
-		<GUI_Bias>5</GUI_Bias>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Select_Box_Scale>45</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.00f</Select_Box_Z_Adjust>
-
 
 		<Armor_Type>Armor_Turret</Armor_Type>
 		<AI_Combat_Power>100</AI_Combat_Power>
@@ -719,7 +716,7 @@
 		<Land_FOW_Reveal_Range>220.00</Land_FOW_Reveal_Range>
 		<Custom_Hard_XExtent>10.00</Custom_Hard_XExtent>
 		<Custom_Hard_YExtent>10.00</Custom_Hard_YExtent>
-		<Base_Level_Available>1</Base_Level_Available>
+
 
 		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
 		<Turret_Elevate_Extent_Degrees>50</Turret_Elevate_Extent_Degrees>
@@ -731,8 +728,8 @@
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Size>0.075, 0.075</Radar_Icon_Size>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Select_Box_Scale>45</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.00f</Select_Box_Z_Adjust>
@@ -834,7 +831,7 @@
 		<Land_FOW_Reveal_Range>300.00</Land_FOW_Reveal_Range>
 		<Custom_Hard_XExtent>10.00</Custom_Hard_XExtent>
 		<Custom_Hard_YExtent>10.00</Custom_Hard_YExtent>
-		<Base_Level_Available>1</Base_Level_Available>
+
 
 		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
 		<Turret_Elevate_Extent_Degrees>30</Turret_Elevate_Extent_Degrees>
@@ -846,8 +843,8 @@
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Size>0.075, 0.075</Radar_Icon_Size>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Select_Box_Scale>45</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.00f</Select_Box_Z_Adjust>
@@ -946,7 +943,7 @@
 		<Land_FOW_Reveal_Range>300.00</Land_FOW_Reveal_Range>
 		<Custom_Hard_XExtent>10.00</Custom_Hard_XExtent>
 		<Custom_Hard_YExtent>10.00</Custom_Hard_YExtent>
-		<Base_Level_Available>1</Base_Level_Available>
+
 
 		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
 		<Turret_Elevate_Extent_Degrees>30</Turret_Elevate_Extent_Degrees>
@@ -958,8 +955,8 @@
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Size>0.075, 0.075</Radar_Icon_Size>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Select_Box_Scale>45</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.00f</Select_Box_Z_Adjust>
@@ -1058,7 +1055,7 @@
 		<Land_FOW_Reveal_Range>300.00</Land_FOW_Reveal_Range>
 		<Custom_Hard_XExtent>10.00</Custom_Hard_XExtent>
 		<Custom_Hard_YExtent>10.00</Custom_Hard_YExtent>
-		<Base_Level_Available>3</Base_Level_Available>
+
 
 		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
 		<Turret_Elevate_Extent_Degrees>30</Turret_Elevate_Extent_Degrees>
@@ -1070,8 +1067,8 @@
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Size>0.075, 0.075</Radar_Icon_Size>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Select_Box_Scale>45</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.00f</Select_Box_Z_Adjust>
@@ -1171,7 +1168,7 @@
 		<Land_FOW_Reveal_Range>330.00</Land_FOW_Reveal_Range>
 		<Custom_Hard_XExtent>10.00</Custom_Hard_XExtent>
 		<Custom_Hard_YExtent>10.00</Custom_Hard_YExtent>
-		<Base_Level_Available>1</Base_Level_Available>
+
 
 		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
 		<Turret_Elevate_Extent_Degrees>90</Turret_Elevate_Extent_Degrees>
@@ -1183,8 +1180,8 @@
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Size>0.075, 0.075</Radar_Icon_Size>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Select_Box_Scale>45</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.00f</Select_Box_Z_Adjust>
@@ -1281,7 +1278,7 @@
 		<Land_FOW_Reveal_Range>360.00</Land_FOW_Reveal_Range>
 		<Custom_Hard_XExtent>10.00</Custom_Hard_XExtent>
 		<Custom_Hard_YExtent>10.00</Custom_Hard_YExtent>
-		<Base_Level_Available>1</Base_Level_Available>
+
 
 		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
 		<Turret_Elevate_Extent_Degrees>90</Turret_Elevate_Extent_Degrees>
@@ -1293,8 +1290,8 @@
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Size>0.075, 0.075</Radar_Icon_Size>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Select_Box_Scale>45</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.00f</Select_Box_Z_Adjust>
@@ -1377,7 +1374,7 @@
 
 		<Scale_Factor>0.75</Scale_Factor>
 		<Shield_Points>0</Shield_Points>
-		<Base_Level_Available>1</Base_Level_Available>
+
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Armor_Type>Armor_Structure</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
@@ -1385,8 +1382,8 @@
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 
 		<Score_Cost_Credits>2500</Score_Cost_Credits>
@@ -1581,7 +1578,7 @@
 
 		<Scale_Factor>1.00</Scale_Factor>
 		<Shield_Points>0</Shield_Points>
-		<Base_Level_Available>1</Base_Level_Available>
+
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Armor_Type>Armor_Structure</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
@@ -1589,8 +1586,8 @@
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Icon_Name>i_button_bacta_tank.tga</Icon_Name>
 		<Score_Cost_Credits>1500</Score_Cost_Credits>
@@ -1751,8 +1748,8 @@
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
 		<Has_Land_Evaluator>True</Has_Land_Evaluator>
 		<Influences_Capture_Point>False</Influences_Capture_Point>
@@ -1803,7 +1800,7 @@
 		<Scale_Factor>1.00</Scale_Factor>
 		<Shield_Points>0</Shield_Points>
 		<Affiliation>Underworld</Affiliation>
-		<Base_Level_Available>1</Base_Level_Available>
+
 		<Required_Ground_Base_Level>1</Required_Ground_Base_Level>
 		<Armor_Type>Armor_Structure</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
@@ -1811,8 +1808,8 @@
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Influences_Capture_Point>False</Influences_Capture_Point>
 
@@ -1890,8 +1887,8 @@
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
 		<Has_Land_Evaluator>True</Has_Land_Evaluator>
 		<Influences_Capture_Point>False</Influences_Capture_Point>
@@ -1927,9 +1924,6 @@
 
 
 	<GroundStructure Name="Underworld_Rocket_Pod">
-		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_TURRET</Encyclopedia_Unit_Class>
-
-		<Scale_Factor>0.75</Scale_Factor>
 		<Mass>1.00</Mass>
 		<Land_Damage_Thresholds>1, 0.66, 0.33</Land_Damage_Thresholds>
 		<Land_Damage_Alternates>0, 1, 2</Land_Damage_Alternates>
@@ -1964,14 +1958,12 @@
 		<Property_Flags>Turret | TacticalStructure</Property_Flags>
 		<Space_Layer>Land</Space_Layer>
 		<UnitCollisionClass>Vehicle</UnitCollisionClass>
-		<Land_FOW_Reveal_Range>330.00</Land_FOW_Reveal_Range>
 		<Custom_Hard_XExtent>10.00</Custom_Hard_XExtent>
 		<Custom_Hard_YExtent>10.00</Custom_Hard_YExtent>
-		<Base_Level_Available>1</Base_Level_Available>
+
 
 		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
 		<Turret_Elevate_Extent_Degrees>90</Turret_Elevate_Extent_Degrees>
-		<Turret_Rotate_Speed>5.00</Turret_Rotate_Speed>
 		<Turret_Bone_Name>B_Turret</Turret_Bone_Name>
 		<Barrel_Bone_Name>B_Barrel</Barrel_Bone_Name>
 		<Apply_Z_Turret_Rotate_To_Axis>2</Apply_Z_Turret_Rotate_To_Axis>
@@ -1979,12 +1971,10 @@
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Size>0.075, 0.075</Radar_Icon_Size>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Select_Box_Scale>45</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.00f</Select_Box_Z_Adjust>
-
 
 		<Armor_Type>Armor_Turret</Armor_Type>
 		<Shield_Points>0</Shield_Points>
@@ -2033,13 +2023,8 @@
 		<Projectile_Fire_Pulse_Delay_Seconds>0.2</Projectile_Fire_Pulse_Delay_Seconds>
 
 		<Turret_Rotate_Speed>10.0</Turret_Rotate_Speed>
-		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
-		<Turret_Elevate_Extent_Degrees>90</Turret_Elevate_Extent_Degrees>
-		<Apply_Z_Turret_Rotate_To_Axis>2</Apply_Z_Turret_Rotate_To_Axis>
-		<Apply_Y_Turret_Rotate_To_Axis>1</Apply_Y_Turret_Rotate_To_Axis>
 
 		<Targeting_Priority_Set>MDURocketTurret</Targeting_Priority_Set>
-		<Targeting_Stickiness_Time_Threshold>30.0</Targeting_Stickiness_Time_Threshold>
 
 		<Targeting_Fire_Inaccuracy>Infantry, 15.0</Targeting_Fire_Inaccuracy>
 		<Targeting_Fire_Inaccuracy>Vehicle, 15.0</Targeting_Fire_Inaccuracy>
@@ -2053,10 +2038,6 @@
 
 		<AI_Combat_Power>125</AI_Combat_Power>
 		<Score_Cost_Credits>1300</Score_Cost_Credits>
-
-		<SFXEvent_Turret_Rotating_Loop>Structure_Turret_Motor</SFXEvent_Turret_Rotating_Loop>	<!-- Event for turret while rotating to fire  -->
-		<SFXEvent_Select>Structure_Turret_Select_SFX</SFXEvent_Select>
-
 	</GroundStructure>
 
 	<GroundBuildable Name="UC_Underworld_Rocket_Pod">
@@ -2129,8 +2110,8 @@
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
 		<Has_Land_Evaluator>True</Has_Land_Evaluator>
 		<Influences_Capture_Point>False</Influences_Capture_Point>
@@ -2167,7 +2148,7 @@
 		<Scale_Factor>0.75</Scale_Factor>
 		<Shield_Points>0</Shield_Points>
 		<Affiliation>Empire</Affiliation>
-		<Base_Level_Available>1</Base_Level_Available>
+
 		<Required_Ground_Base_Level>1</Required_Ground_Base_Level>
 		<Armor_Type>Armor_Structure</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
@@ -2175,8 +2156,8 @@
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Influences_Capture_Point>False</Influences_Capture_Point>
 	</GroundBuildable>
@@ -2213,9 +2194,6 @@
 
 
 	<GroundStructure Name="Empire_Grenade_Mortar">
-		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_TURRET</Encyclopedia_Unit_Class>
-
-		<Scale_Factor>0.75</Scale_Factor>
 		<Mass>1.00</Mass>
 		<Land_Damage_Thresholds>1, 0.66, 0.33</Land_Damage_Thresholds>
 		<Land_Damage_Alternates>0, 1, 2</Land_Damage_Alternates>
@@ -2250,10 +2228,9 @@
 		<Property_Flags>Turret | TacticalStructure</Property_Flags>
 		<Space_Layer>Land</Space_Layer>
 		<UnitCollisionClass>Vehicle</UnitCollisionClass>
-		<Land_FOW_Reveal_Range>330.00</Land_FOW_Reveal_Range>
 		<Custom_Hard_XExtent>10.00</Custom_Hard_XExtent>
 		<Custom_Hard_YExtent>10.00</Custom_Hard_YExtent>
-		<Base_Level_Available>1</Base_Level_Available>
+
 
 		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
 		<Turret_Elevate_Extent_Degrees>90</Turret_Elevate_Extent_Degrees>
@@ -2265,8 +2242,8 @@
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Size>0.075, 0.075</Radar_Icon_Size>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Select_Box_Scale>45</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.00f</Select_Box_Z_Adjust>
@@ -2319,13 +2296,7 @@
 		<Projectile_Fire_Pulse_Count>8</Projectile_Fire_Pulse_Count>
 		<Projectile_Fire_Pulse_Delay_Seconds>0.2</Projectile_Fire_Pulse_Delay_Seconds>
 
-		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
-		<Turret_Elevate_Extent_Degrees>90</Turret_Elevate_Extent_Degrees>
-		<Apply_Z_Turret_Rotate_To_Axis>2</Apply_Z_Turret_Rotate_To_Axis>
-		<Apply_Y_Turret_Rotate_To_Axis>1</Apply_Y_Turret_Rotate_To_Axis>
-
 		<Targeting_Priority_Set>TorpTurret</Targeting_Priority_Set>
-		<Targeting_Stickiness_Time_Threshold>30.0</Targeting_Stickiness_Time_Threshold>
 
 		<Targeting_Fire_Inaccuracy>Infantry, 5.0</Targeting_Fire_Inaccuracy>
 		<Targeting_Fire_Inaccuracy>Vehicle, 2.0</Targeting_Fire_Inaccuracy>
@@ -2338,16 +2309,9 @@
 
 		<AI_Combat_Power>125</AI_Combat_Power>
 		<Score_Cost_Credits>1300</Score_Cost_Credits>
-
-		<SFXEvent_Turret_Rotating_Loop>Structure_Turret_Motor</SFXEvent_Turret_Rotating_Loop>
-		<SFXEvent_Select>Structure_Turret_Select_SFX</SFXEvent_Select>
-
 	</GroundStructure>
 
 	<GroundStructure Name="Hutt_Grenade_Mortar">
-		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_TURRET</Encyclopedia_Unit_Class>
-
-		<Scale_Factor>0.75</Scale_Factor>
 		<Mass>1.00</Mass>
 		<Land_Damage_Thresholds>1, 0.66, 0.33</Land_Damage_Thresholds>
 		<Land_Damage_Alternates>0, 1, 2</Land_Damage_Alternates>
@@ -2382,10 +2346,9 @@
 		<Property_Flags>Turret | TacticalStructure</Property_Flags>
 		<Space_Layer>Land</Space_Layer>
 		<UnitCollisionClass>Vehicle</UnitCollisionClass>
-		<Land_FOW_Reveal_Range>330.00</Land_FOW_Reveal_Range>
 		<Custom_Hard_XExtent>10.00</Custom_Hard_XExtent>
 		<Custom_Hard_YExtent>10.00</Custom_Hard_YExtent>
-		<Base_Level_Available>1</Base_Level_Available>
+
 
 		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
 		<Turret_Elevate_Extent_Degrees>90</Turret_Elevate_Extent_Degrees>
@@ -2397,8 +2360,8 @@
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Size>0.075, 0.075</Radar_Icon_Size>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Select_Box_Scale>45</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.00f</Select_Box_Z_Adjust>
@@ -2448,13 +2411,7 @@
 		<Projectile_Fire_Pulse_Count>4</Projectile_Fire_Pulse_Count>
 		<Projectile_Fire_Pulse_Delay_Seconds>0.3</Projectile_Fire_Pulse_Delay_Seconds>
 
-		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
-		<Turret_Elevate_Extent_Degrees>90</Turret_Elevate_Extent_Degrees>
-		<Apply_Z_Turret_Rotate_To_Axis>2</Apply_Z_Turret_Rotate_To_Axis>
-		<Apply_Y_Turret_Rotate_To_Axis>1</Apply_Y_Turret_Rotate_To_Axis>
-
 		<Targeting_Priority_Set>TorpTurret</Targeting_Priority_Set>
-		<Targeting_Stickiness_Time_Threshold>30.0</Targeting_Stickiness_Time_Threshold>
 
 		<Targeting_Fire_Inaccuracy>Infantry, 10.0</Targeting_Fire_Inaccuracy>
 		<Targeting_Fire_Inaccuracy>Vehicle, 10.0</Targeting_Fire_Inaccuracy>
@@ -2467,10 +2424,6 @@
 
 		<AI_Combat_Power>125</AI_Combat_Power>
 		<Score_Cost_Credits>1300</Score_Cost_Credits>
-
-		<SFXEvent_Turret_Rotating_Loop>Structure_Turret_Motor</SFXEvent_Turret_Rotating_Loop>
-		<SFXEvent_Select>Structure_Turret_Select_SFX</SFXEvent_Select>
-
 	</GroundStructure>
 
 
@@ -2504,7 +2457,6 @@
 	</GroundBuildable>
 
 	<GroundBuildable Name="UC_Hutt_Grenade_Mortar">
-
 		<Variant_Of_Existing_Type>UC_Empire_Buildable_Abstract_Type</Variant_Of_Existing_Type>
 
 		<Text_ID>TEXT_STRUCTURE_GRENADE_MORTAR</Text_ID>
@@ -2524,14 +2476,10 @@
 		<Tactical_Build_Start_Lower_Z>0</Tactical_Build_Start_Lower_Z>
 		<Tactical_Health>175</Tactical_Health>
 
-		<Land_Model_Name>RB_AA-TURRET.ALO</Land_Model_Name>
-		<Scale_Factor>1.25</Scale_Factor>
-
 		<SFXEvent_Build_Started>UHD_Turret_Build</SFXEvent_Build_Started>
 		<SFXEvent_Select>Structure_Turret_Select_SFX</SFXEvent_Select>
 
 		<Armor_Type>Armor_Turret</Armor_Type>
-
 	</GroundBuildable>
 
 
@@ -2555,7 +2503,7 @@
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Death_Explosions>Medium_Explosion_Land</Death_Explosions>
 		<Death_SFXEvent_Start_Die>Unit_Turret_Death_SFX</Death_SFXEvent_Start_Die>
-		<Ranged_Target_Z_Adjust>10.0</Ranged_Target_Z_Adjust>
+
 		<Behavior>SELECTABLE, TACTICAL_SELL</Behavior>
 		<LandBehavior>TARGETING, WEAPON, UNIT_AI, IDLE, REVEAL, HIDE_WHEN_FOGGED, LAND_OBSTACLE</LandBehavior>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
@@ -2587,8 +2535,8 @@
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
 		<Has_Land_Evaluator>True</Has_Land_Evaluator>
 		<Influences_Capture_Point>False</Influences_Capture_Point>
@@ -2707,8 +2655,8 @@
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
 		<Has_Land_Evaluator>True</Has_Land_Evaluator>
 		<Influences_Capture_Point>False</Influences_Capture_Point>
@@ -2745,7 +2693,7 @@
 		<Scale_Factor>1.00</Scale_Factor>
 		<Shield_Points>0</Shield_Points>
 		<Affiliation>Rebel</Affiliation>
-		<Base_Level_Available>1</Base_Level_Available>
+
 		<Required_Ground_Base_Level>1</Required_Ground_Base_Level>
 		<Armor_Type>Armor_Structure</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
@@ -2753,8 +2701,8 @@
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Influences_Capture_Point>False</Influences_Capture_Point>
 
@@ -2792,11 +2740,6 @@
 
 
 	<GroundStructure Name="Rebel_Rapid_Fire_Laser_Turret">
-		<Text_ID>TEXT_STRUCTURE_TURRET_AI</Text_ID>
-		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_TURRET</Encyclopedia_Unit_Class>
-		<Encyclopedia_Text>TEXT_TOOLTIP_AI_TURRET</Encyclopedia_Text>
-
-		<Scale_Factor>1.0</Scale_Factor>
 		<Mass>1.00</Mass>
 		<Land_Damage_Thresholds>1, 0.66, 0.33</Land_Damage_Thresholds>
 		<Land_Damage_Alternates>0, 1, 2</Land_Damage_Alternates>
@@ -2826,11 +2769,10 @@
 		<Targeting_Max_Attack_Distance>220.0</Targeting_Max_Attack_Distance>
 		<Custom_Hard_XExtent>10.00</Custom_Hard_XExtent>
 		<Custom_Hard_YExtent>10.00</Custom_Hard_YExtent>
-		<Base_Level_Available>1</Base_Level_Available>
+
 
 		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
 		<Turret_Elevate_Extent_Degrees>50</Turret_Elevate_Extent_Degrees>
-		<Turret_Rotate_Speed>5.00</Turret_Rotate_Speed>
 		<Turret_Bone_Name>B_Turret</Turret_Bone_Name>
 		<Barrel_Bone_Name>B_Barrel</Barrel_Bone_Name>
 		<Apply_Z_Turret_Rotate_To_Axis>2</Apply_Z_Turret_Rotate_To_Axis>
@@ -2838,8 +2780,8 @@
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Size>0.075, 0.075</Radar_Icon_Size>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Select_Box_Scale>45</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.00f</Select_Box_Z_Adjust>
@@ -2861,7 +2803,7 @@
 		<Attack_Category_Restrictions>Air</Attack_Category_Restrictions>
 
 		<!-- Ground infantry priority 1, ground vehicles priority 2, air vehicles N/A (9999) -->
-		<Targeting_Priority_Set>AntiInfantryTurret</Targeting_Priority_Set>
+		<Targeting_Priority_Set>AntiVehicleTurret</Targeting_Priority_Set>
 		<!--
 			Just in case we hit situations where the target gets so close we can't turn to hit it we should have a minimum range.
 			That way we can break off targeting and shoot something else.  Let's make it as small as possible though
@@ -2895,7 +2837,6 @@
 		<Targeting_Fire_Inaccuracy>Vehicle, 5.0</Targeting_Fire_Inaccuracy>
 		<Targeting_Fire_Inaccuracy>Air, 40.0</Targeting_Fire_Inaccuracy>
 		<Targeting_Fire_Inaccuracy>Structure, 3.0</Targeting_Fire_Inaccuracy>
-		<Targeting_Priority_Set>AntiVehicleTurret</Targeting_Priority_Set>
 
 		<Ranged_Target_Z_Adjust>10.0</Ranged_Target_Z_Adjust>
 
@@ -2909,16 +2850,9 @@
 		<Blob_Shadow_Scale>25.0, 25.0</Blob_Shadow_Scale>
 		<Blob_Shadow_Material_Name>Generic_Shadow</Blob_Shadow_Material_Name>
 		<SFXEvent_Sold_Tactical>RHD_Turret_Sold</SFXEvent_Sold_Tactical>
-		<SFXEvent_Turret_Rotating_Loop>Structure_Turret_Motor</SFXEvent_Turret_Rotating_Loop>
-
 	</GroundStructure>
 
 	<GroundStructure Name="Hutt_Rapid_Fire_Laser_Turret">
-		<Text_ID>TEXT_STRUCTURE_TURRET_AI</Text_ID>
-		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_TURRET</Encyclopedia_Unit_Class>
-		<Encyclopedia_Text>TEXT_TOOLTIP_AI_TURRET</Encyclopedia_Text>
-
-		<Scale_Factor>1.0</Scale_Factor>
 		<Mass>1.00</Mass>
 		<Land_Damage_Thresholds>1, 0.66, 0.33</Land_Damage_Thresholds>
 		<Land_Damage_Alternates>0, 1, 2</Land_Damage_Alternates>
@@ -2948,11 +2882,10 @@
 		<Targeting_Max_Attack_Distance>220.0</Targeting_Max_Attack_Distance>
 		<Custom_Hard_XExtent>10.00</Custom_Hard_XExtent>
 		<Custom_Hard_YExtent>10.00</Custom_Hard_YExtent>
-		<Base_Level_Available>1</Base_Level_Available>
+
 
 		<Turret_Rotate_Extent_Degrees>360</Turret_Rotate_Extent_Degrees>
 		<Turret_Elevate_Extent_Degrees>50</Turret_Elevate_Extent_Degrees>
-		<Turret_Rotate_Speed>5.00</Turret_Rotate_Speed>
 		<Turret_Bone_Name>B_Turret</Turret_Bone_Name>
 		<Barrel_Bone_Name>B_Barrel</Barrel_Bone_Name>
 		<Apply_Z_Turret_Rotate_To_Axis>2</Apply_Z_Turret_Rotate_To_Axis>
@@ -2960,8 +2893,8 @@
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Size>0.075, 0.075</Radar_Icon_Size>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Select_Box_Scale>45</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.00f</Select_Box_Z_Adjust>
@@ -2983,7 +2916,7 @@
 		<Attack_Category_Restrictions>Air</Attack_Category_Restrictions>
 
 		<!-- Ground infantry priority 1, ground vehicles priority 2, air vehicles N/A (9999) -->
-		<Targeting_Priority_Set>AntiInfantryTurret</Targeting_Priority_Set>
+		<Targeting_Priority_Set>AntiVehicleTurret</Targeting_Priority_Set>
 		<!--
 			Just in case we hit situations where the target gets so close we can't turn to hit it we should have a minimum range.
 			That way we can break off targeting and shoot something else.  Let's make it as small as possible though
@@ -3016,7 +2949,6 @@
 		<Targeting_Fire_Inaccuracy>Vehicle, 10.0</Targeting_Fire_Inaccuracy>
 		<Targeting_Fire_Inaccuracy>Air, 40.0</Targeting_Fire_Inaccuracy>
 		<Targeting_Fire_Inaccuracy>Structure, 3.0</Targeting_Fire_Inaccuracy>
-		<Targeting_Priority_Set>AntiVehicleTurret</Targeting_Priority_Set>
 
 		<Ranged_Target_Z_Adjust>10.0</Ranged_Target_Z_Adjust>
 
@@ -3030,8 +2962,6 @@
 		<Blob_Shadow_Scale>25.0, 25.0</Blob_Shadow_Scale>
 		<Blob_Shadow_Material_Name>Generic_Shadow</Blob_Shadow_Material_Name>
 		<SFXEvent_Sold_Tactical>UHD_Turret_Build</SFXEvent_Sold_Tactical>
-		<SFXEvent_Turret_Rotating_Loop>Structure_Turret_Motor</SFXEvent_Turret_Rotating_Loop>
-
 	</GroundStructure>
 
 

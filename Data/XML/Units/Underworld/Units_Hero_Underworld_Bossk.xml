@@ -26,8 +26,6 @@
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<CanCellStack>Yes</CanCellStack>
 		<Mass>1.0</Mass>
-		<GUI_Bracket_Width>5</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 
 		<Mouse_Collide_Override_Sphere_Radius>10.0</Mouse_Collide_Override_Sphere_Radius>
@@ -59,7 +57,6 @@
 
 		<Destroy_When_Used_As_Corruption_Prereq>No</Destroy_When_Used_As_Corruption_Prereq>
 		<Damage>60</Damage>
-		<Stealth_Capable>No</Stealth_Capable>
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<Armor_Type>Armor_Hero</Armor_Type>
 

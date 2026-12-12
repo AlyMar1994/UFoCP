@@ -82,13 +82,13 @@
 		<Show_Completed_Tab>False</Show_Completed_Tab>
 
 		<!-- Win Conditions -->
-		<Good_Victory_Conditions>
+		<Human_Victory_Conditions>
 			Galactic_All_Planets_Controlled
-		</Good_Victory_Conditions>
+		</Human_Victory_Conditions>
 
-		<Evil_Victory_Conditions>
+		<AI_Victory_Conditions>
 			Galactic_All_Planets_Controlled
-		</Evil_Victory_Conditions>
+		</AI_Victory_Conditions>
 
 		<!-- Special Case Planets for Cantinas and Hutt Palaces -->
 
@@ -313,13 +313,13 @@
 
 		<!-- Win Conditions -->
 
-		<Good_Victory_Conditions>
+		<Human_Victory_Conditions>
 			Galactic_All_Planets_Controlled
-		</Good_Victory_Conditions>
+		</Human_Victory_Conditions>
 
-		<Evil_Victory_Conditions>
+		<AI_Victory_Conditions>
 			Galactic_All_Planets_Controlled
-		</Evil_Victory_Conditions>
+		</AI_Victory_Conditions>
 
 		<!-- Special Case Planets for Cantinas and Hutt Palaces -->
 
@@ -503,17 +503,17 @@
 
 		<!-- Win Conditions -->
 
-		<Good_Victory_Conditions>
+		<Human_Victory_Conditions>
 			Galactic_Super_Weapon_Destruction,
 			Galactic_All_Planets_Controlled,
 			Galactic_Opponent_Controls_No_Planets
-		</Good_Victory_Conditions>
+		</Human_Victory_Conditions>
 
-		<Evil_Victory_Conditions>
+		<AI_Victory_Conditions>
 			Galactic_All_Planets_Controlled,
 			Galactic_Opponent_Controls_No_Planets,
 			Galactic_Super_Weapon_Destroys_Last_Enemy_Planet
-		</Evil_Victory_Conditions>
+		</AI_Victory_Conditions>
 
 		<!-- Special Case Planets for Cantinas and Hutt Palaces -->
 
@@ -661,17 +661,17 @@
 
 		<!-- Win Conditions -->
 
-		<Good_Victory_Conditions>
+		<Human_Victory_Conditions>
 			Galactic_Super_Weapon_Destruction,
 			Galactic_All_Planets_Controlled,
 			Galactic_Opponent_Controls_No_Planets
-		</Good_Victory_Conditions>
+		</Human_Victory_Conditions>
 
-		<Evil_Victory_Conditions>
+		<AI_Victory_Conditions>
 			Galactic_All_Planets_Controlled,
 			Galactic_Opponent_Controls_No_Planets,
 			Galactic_Super_Weapon_Destroys_Last_Enemy_Planet
-		</Evil_Victory_Conditions>
+		</AI_Victory_Conditions>
 
 		<!-- Special Case Planets for Cantinas and Hutt Palaces -->
 
@@ -819,17 +819,17 @@
 
 		<!-- Win Conditions -->
 
-		<Good_Victory_Conditions>
+		<Human_Victory_Conditions>
+			Galactic_Super_Weapon_Destroys_Last_Enemy_Planet,
+			Galactic_All_Planets_Controlled,
+			Galactic_Opponent_Controls_No_Planets
+		</Human_Victory_Conditions>
+
+		<AI_Victory_Conditions>
 			Galactic_Super_Weapon_Destruction,
 			Galactic_All_Planets_Controlled,
 			Galactic_Opponent_Controls_No_Planets
-		</Good_Victory_Conditions>
-
-		<Evil_Victory_Conditions>
-			Galactic_All_Planets_Controlled,
-			Galactic_Opponent_Controls_No_Planets,
-			Galactic_Super_Weapon_Destroys_Last_Enemy_Planet
-		</Evil_Victory_Conditions>
+		</AI_Victory_Conditions>
 
 		<!-- Special Case Planets for Cantinas and Hutt Palaces -->
 

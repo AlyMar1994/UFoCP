@@ -104,7 +104,7 @@
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 
 		<Min_Speed_Fraction_For_Turn>0.6</Min_Speed_Fraction_For_Turn>
-		<Custom_Footprint_Radius>15.0</Custom_Footprint_Radius>
+		<Custom_Soft_Footprint_Radius>15.0</Custom_Soft_Footprint_Radius>
 		<MovementClass>Space</MovementClass>
 		<Out_Of_Combat_Defense_Adjustment>-1.0</Out_Of_Combat_Defense_Adjustment>
 		<Minimum_Follow_Distance>50.0</Minimum_Follow_Distance>

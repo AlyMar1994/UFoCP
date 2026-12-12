@@ -1069,7 +1069,6 @@
 	<Marker Name="Captureable_Turret">
 		<Text_ID>TEXT_GROUND_TURBOLASER_TOWER</Text_ID>
 		<Land_Model_Name>EB_TLTower.ALO</Land_Model_Name>
-		<Scale_Factor>1.0</Scale_Factor>
 		<Space_Model_Name />
 		<Behavior>CAPTURE_POINT, REVEAL, SELECTABLE, DUMMY_GROUND_STRUCTURE</Behavior>
 		<LandBehavior>LAND_OBSTACLE,TURRET,TARGETING,WEAPON,POWERED,REVEAL,HIDE_WHEN_FOGGED,DAMAGE_TRACKING,DUMMY_LAND_BASE_LEVEL_COMPONENT,TERRAIN_TEXTURE_MODIFICATION,
@@ -1081,7 +1080,7 @@
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Radar_Icon_Name>mini_map_structure.tga</Radar_Icon_Name>
-		<Radar_Icon_Size>0.08 0.08</Radar_Icon_Size>
+		<Radar_Icon_Size>0.1 0.1</Radar_Icon_Size>
 
 		<Begin_Control_Transition_Radar_Event>DEFAULT_CONTROL_POINT_TRANSITION</Begin_Control_Transition_Radar_Event>
 		<End_Control_Transition_Radar_Event>DEFAULT_CONTROL_POINT_TRANSITION</End_Control_Transition_Radar_Event>
@@ -1111,7 +1110,6 @@
 		<Scale_Factor>0.75</Scale_Factor>
 		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Shield_Points>0</Shield_Points>
-		<Tactical_Health>900</Tactical_Health>
 		<Projectile_Types>Proj_Ground_Turbolaser_Green</Projectile_Types>
 
 		<Land_FOW_Reveal_Range>700.0</Land_FOW_Reveal_Range>
@@ -1159,8 +1157,6 @@
 		<SFXEvent_Build_Complete>EHD_Construction_Complete</SFXEvent_Build_Complete>
 		<SFXEvent_Special_Weapon_Ready>EHD_Turbo_Tower_Available</SFXEvent_Special_Weapon_Ready>
 		<CategoryMask>Structure</CategoryMask>
-		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
-		<Radar_Icon_Size>0.1 0.1</Radar_Icon_Size>
 
 		<Encyclopedia_Text>TEXT_ENCYCLOPEDIA_TURBOLASER_00 TEXT_TOOLTIP_UNIT_CAPTUREABLE_STRUCTURE</Encyclopedia_Text>
 		<Affiliation>Rebel, Empire, Neutral, Pirates, Underworld</Affiliation>

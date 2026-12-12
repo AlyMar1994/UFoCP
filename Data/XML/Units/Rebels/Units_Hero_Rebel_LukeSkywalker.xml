@@ -63,7 +63,6 @@
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
 		<Damage>100</Damage>
-		<Stealth_Capable>No</Stealth_Capable>
 		<Victory_Relevant>Yes</Victory_Relevant>
 
 		<Armor_Type>Armor_Hero</Armor_Type>
@@ -394,7 +393,7 @@
 		<MovementClass>Space</MovementClass>
 		<CategoryMask>Fighter | SpaceHero | AntiFighter | AntiBomber</CategoryMask>
 		<Victory_Relevant>Yes</Victory_Relevant>
-		<Custom_Footprint_Radius>15.0</Custom_Footprint_Radius>
+		<Custom_Soft_Footprint_Radius>15.0</Custom_Soft_Footprint_Radius>
 		<MovementClass>Space</MovementClass>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<FormationOrder>2</FormationOrder>

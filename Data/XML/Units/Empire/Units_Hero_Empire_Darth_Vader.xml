@@ -60,7 +60,6 @@
 		<Armor_Type>Armor_Hero</Armor_Type>
 		<Tactical_Health>500</Tactical_Health>
 		<Damage>100</Damage>
-		<Stealth_Capable>No</Stealth_Capable>
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<Land_FOW_Reveal_Range>200.0</Land_FOW_Reveal_Range>
 		<Dense_FOW_Reveal_Range_Multiplier>1.0</Dense_FOW_Reveal_Range_Multiplier>
@@ -570,7 +569,6 @@
 		<Formation_Priority>1</Formation_Priority>
 		<Is_Escort>Yes</Is_Escort>
 		<Is_Bomber>No</Is_Bomber>
-		<Surface_Bombardment_Capable>No</Surface_Bombardment_Capable>
 
 		<Behavior>TRANSPORT</Behavior>
 		<SpaceBehavior>
@@ -743,14 +741,12 @@
 		<Required_Star_Base_Level>5</Required_Star_Base_Level>
 
 		<Damage>70</Damage>
-		<Autoresolve_Health>18000</Autoresolve_Health>
 		<Shield_Points>7000</Shield_Points>
 		<Tactical_Health>9000</Tactical_Health>
 		<Shield_Refresh_Rate>150</Shield_Refresh_Rate>
 		<Energy_Capacity>99000</Energy_Capacity>
 		<Energy_Refresh_Rate>1000</Energy_Refresh_Rate>
 		<Ship_Class>super</Ship_Class>
-		<Surface_Bombardment_Capable>Yes</Surface_Bombardment_Capable>
 
 		<Political_Faction>Empire</Political_Faction>
 		<Squadron_Capacity>40</Squadron_Capacity>

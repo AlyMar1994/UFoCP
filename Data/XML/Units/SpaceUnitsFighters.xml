@@ -107,7 +107,7 @@
 		<Icon_Name>i_button_a_wing.tga</Icon_Name>
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
-		<Custom_Footprint_Radius>7.0</Custom_Footprint_Radius> <!-- 15 -->
+		<Custom_Soft_Footprint_Radius>7.0</Custom_Soft_Footprint_Radius> <!-- 15 -->
 		<MovementClass>Space</MovementClass>
 		<FormationOrder>1</FormationOrder>
 		<Out_Of_Combat_Defense_Adjustment>-1.0</Out_Of_Combat_Defense_Adjustment>
@@ -284,7 +284,7 @@
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 
-		<Custom_Footprint_Radius>7.0</Custom_Footprint_Radius>
+		<Custom_Soft_Footprint_Radius>7.0</Custom_Soft_Footprint_Radius>
 		<MovementClass>Space</MovementClass>
 		<FormationOrder>2</FormationOrder>
 		<Out_Of_Combat_Defense_Adjustment>-1.0</Out_Of_Combat_Defense_Adjustment>
@@ -423,7 +423,7 @@
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 
 		<Min_Speed_Fraction_For_Turn>0.6</Min_Speed_Fraction_For_Turn>
-		<Custom_Footprint_Radius>15.0</Custom_Footprint_Radius>
+		<Custom_Soft_Footprint_Radius>15.0</Custom_Soft_Footprint_Radius>
 		<MovementClass>Space</MovementClass>
 		<Out_Of_Combat_Defense_Adjustment>-1.0</Out_Of_Combat_Defense_Adjustment>
 		<Minimum_Follow_Distance>50.0</Minimum_Follow_Distance>
@@ -553,7 +553,7 @@
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 
 		<Min_Speed_Fraction_For_Turn>0.6</Min_Speed_Fraction_For_Turn>
-		<Custom_Footprint_Radius>15.0</Custom_Footprint_Radius>
+		<Custom_Soft_Footprint_Radius>15.0</Custom_Soft_Footprint_Radius>
 		<MovementClass>Space</MovementClass>
 		<Out_Of_Combat_Defense_Adjustment>-1.0</Out_Of_Combat_Defense_Adjustment>
 		<Minimum_Follow_Distance>50.0</Minimum_Follow_Distance>
@@ -686,7 +686,7 @@
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 
-		<Custom_Footprint_Radius>15.0</Custom_Footprint_Radius>
+		<Custom_Soft_Footprint_Radius>15.0</Custom_Soft_Footprint_Radius>
 		<MovementClass>Space</MovementClass>
 		<FormationOrder>1</FormationOrder>
 		<Out_Of_Combat_Defense_Adjustment>-1.0</Out_Of_Combat_Defense_Adjustment>
@@ -819,7 +819,7 @@
 		<Air_Vehicle_Turret_Target>Yes</Air_Vehicle_Turret_Target>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 
-		<Custom_Footprint_Radius>15.0</Custom_Footprint_Radius>
+		<Custom_Soft_Footprint_Radius>15.0</Custom_Soft_Footprint_Radius>
 		<MovementClass>Space</MovementClass>
 		<FormationOrder>2</FormationOrder>
 		<Out_Of_Combat_Defense_Adjustment>-1.0</Out_Of_Combat_Defense_Adjustment>
@@ -955,7 +955,7 @@
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 
 		<Min_Speed_Fraction_For_Turn>0.7</Min_Speed_Fraction_For_Turn>
-		<Custom_Footprint_Radius>15.0</Custom_Footprint_Radius>
+		<Custom_Soft_Footprint_Radius>15.0</Custom_Soft_Footprint_Radius>
 		<MovementClass>Space</MovementClass>
 		<FormationOrder>2</FormationOrder>
 		<Out_Of_Combat_Defense_Adjustment>-1.0</Out_Of_Combat_Defense_Adjustment>
@@ -1043,7 +1043,6 @@
 		<Formation_Priority>2</Formation_Priority>
 		<Is_Escort>Yes</Is_Escort>
 		<Is_Bomber>No</Is_Bomber>
-		<Surface_Bombardment_Capable>No</Surface_Bombardment_Capable>
 		<Political_Control>0</Political_Control>
 		<Squadron_Capacity>0</Squadron_Capacity>
 		<Build_Cost_Credits>0</Build_Cost_Credits>
@@ -1092,7 +1091,7 @@
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 
 		<Min_Speed_Fraction_For_Turn>0.7</Min_Speed_Fraction_For_Turn>
-		<Custom_Footprint_Radius>15.0</Custom_Footprint_Radius>
+		<Custom_Soft_Footprint_Radius>15.0</Custom_Soft_Footprint_Radius>
 		<MovementClass>Space</MovementClass>
 		<FormationOrder>1</FormationOrder>
 		<Out_Of_Combat_Defense_Adjustment>-1.0</Out_Of_Combat_Defense_Adjustment>
@@ -1166,7 +1165,6 @@
 		<Formation_Priority>2</Formation_Priority>
 		<Is_Escort>Yes</Is_Escort>
 		<Is_Bomber>No</Is_Bomber>
-		<Surface_Bombardment_Capable>No</Surface_Bombardment_Capable>
 		<Political_Control>0</Political_Control>
 		<Squadron_Capacity>0</Squadron_Capacity>
 		<Build_Cost_Credits>50</Build_Cost_Credits>
@@ -1226,7 +1224,7 @@
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 
 		<Min_Speed_Fraction_For_Turn>0.7</Min_Speed_Fraction_For_Turn>
-		<Custom_Footprint_Radius>15.0</Custom_Footprint_Radius>
+		<Custom_Soft_Footprint_Radius>15.0</Custom_Soft_Footprint_Radius>
 		<MovementClass>Space</MovementClass>
 		<FormationOrder>1</FormationOrder>
 		<Out_Of_Combat_Defense_Adjustment>-1.0</Out_Of_Combat_Defense_Adjustment>
@@ -1375,7 +1373,7 @@
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 
-		<Custom_Footprint_Radius>7.0</Custom_Footprint_Radius>
+		<Custom_Soft_Footprint_Radius>7.0</Custom_Soft_Footprint_Radius>
 		<MovementClass>Space</MovementClass>
 		<FormationOrder>2</FormationOrder>
 		<Out_Of_Combat_Defense_Adjustment>-1.0</Out_Of_Combat_Defense_Adjustment>

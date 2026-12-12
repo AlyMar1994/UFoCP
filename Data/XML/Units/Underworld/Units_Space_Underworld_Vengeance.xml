@@ -18,7 +18,6 @@
 		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
 		<Ranged_Target_Z_Adjust>35.0</Ranged_Target_Z_Adjust>
 
-		<Size_Value>8</Size_Value>
 		<Behavior>DUMMY_STARSHIP, SELECTABLE, POWERED</Behavior>
 		<SpaceBehavior>SELF_DESTRUCT, ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, TARGETING, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA</SpaceBehavior>
 		<Remove_Upon_Death>True</Remove_Upon_Death>
@@ -45,7 +44,6 @@
 		<Build_Time_Seconds>25</Build_Time_Seconds>
 		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
 		<Tech_Level>0</Tech_Level>
-		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>4</Required_Star_Base_Level>
 		<Required_Special_Structures />
@@ -61,13 +59,10 @@
 		<Is_Bomber>No</Is_Bomber>
 		<Political_Control>0</Political_Control>
 		<Squadron_Capacity>10</Squadron_Capacity>
-		<Transport_Capacity>8</Transport_Capacity>
-		<Number_per_Squadron>1</Number_per_Squadron>
 
 		<AI_Combat_Power>2200</AI_Combat_Power>
 		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
 		<Damage>30</Damage>
-		<Autoresolve_Health>4000</Autoresolve_Health>
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>4000</Tactical_Health>
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
@@ -79,7 +74,6 @@
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 
 		<Death_Explosions>Large_Explosion_Space</Death_Explosions>
-		<Death_Leave_Hulk_Behind>No</Death_Leave_Hulk_Behind>
 		<Death_Clone>Damage_Normal, Vengeance_Death_Clone</Death_Clone>
 		<Asteroid_Damage_Hit_Particles>Large_Damage_Space</Asteroid_Damage_Hit_Particles>
 
@@ -132,8 +126,6 @@
 
 		<Space_Full_Stop_Command>Yes</Space_Full_Stop_Command>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
-		<Radar_Icon_Scale_Land>1.0</Radar_Icon_Scale_Land>
-		<Radar_Icon_Scale_Space>1.0</Radar_Icon_Scale_Space>
 
 		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
 		<Idle_Chase_Range>0.0</Idle_Chase_Range>

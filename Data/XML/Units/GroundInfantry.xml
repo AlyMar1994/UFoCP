@@ -54,7 +54,7 @@
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>200</Energy_Capacity>
 		<Energy_Refresh_Rate>999</Energy_Refresh_Rate>
-		<Stealth_Capable>No</Stealth_Capable>
+		
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<SurfaceFX_Name>Hover</SurfaceFX_Name>
 
@@ -221,7 +221,7 @@
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
-		<Stealth_Capable>No</Stealth_Capable>
+		
 
 		<Armor_Type>Armor_Infantry</Armor_Type>
 
@@ -391,7 +391,7 @@
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
-		<Stealth_Capable>No</Stealth_Capable>
+		
 
 		<Armor_Type>Armor_Infantry</Armor_Type>
 
@@ -524,7 +524,7 @@
 		<Text_ID>TEXT_UNIT_PLEX_SOLDIER</Text_ID>
 		<Encyclopedia_Good_Against>M1_Repulsor_Tank Canderous_Assault_Tank AT_AT_Walker</Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To>TIE_Crawler Stormtrooper Underworld_Disruptor_Merc</Encyclopedia_Vulnerable_To>
-		<Stealth_Capable>No</Stealth_Capable>
+		
 		<Land_Model_Name>RI_PLEXSOLDIER.ALO</Land_Model_Name>
 
 		<Land_Terrain_Model_Mapping>
@@ -738,7 +738,7 @@
 		<Text_ID>TEXT_UNIT_REBEL_TROOPER</Text_ID>
 		<Encyclopedia_Good_Against>Stormtrooper Underworld_Merc</Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To>TIE_Crawler Destroyer_Droid UC_Empire_Buildable_Anti_Infantry_Turret</Encyclopedia_Vulnerable_To>
-		<Stealth_Capable>No</Stealth_Capable>
+		
 		<Land_Model_Name>RI_INFANTRY.ALO</Land_Model_Name>
 		<Land_Terrain_Model_Mapping>
 			Temperate, RI_INFANTRY.ALO,
@@ -1134,7 +1134,7 @@
 		<Encyclopedia_Text>TEXT_TOOLTIP_INFILTRATOR TEXT_TOOLTIP_UNIT_CAPTURE_ABILITY</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_COMMANDO</Encyclopedia_Unit_Class>
 
-		<Stealth_Capable>Yes</Stealth_Capable>
+		
 		<Land_Model_Name>RI_Infiltrator.alo</Land_Model_Name>
 		<Behavior>SELECTABLE</Behavior>
 
@@ -1318,7 +1318,7 @@
 		<Text_ID>TEXT_UNIT_PIRATE_SOLDIER</Text_ID>
 		<Encyclopedia_Good_Against>Rebel_Trooper Stormtrooper Underworld_Merc</Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To>TIE_Crawler Destroyer_Droid UC_Empire_Buildable_Anti_Infantry_Turret</Encyclopedia_Vulnerable_To>
-		<Stealth_Capable>No</Stealth_Capable>
+		
 		<Land_Model_Name>NI_PirateSoldier.ALO</Land_Model_Name>
 		<Land_Model_Anim_Override_Name>RI_INFANTRY.ALO</Land_Model_Anim_Override_Name>
 		<Icon_Name>i_button_pirate_soldier.tga</Icon_Name>
@@ -1484,7 +1484,7 @@
 		<Text_ID>TEXT_UNIT_PIRATE_PLEX</Text_ID>
 		<Encyclopedia_Good_Against>M1_Repulsor_Tank T2B_Tank MZ8_Pulse_Cannon_Tank</Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To>TIE_Crawler Destroyer_Droid Rebel_Trooper</Encyclopedia_Vulnerable_To>
-		<Stealth_Capable>No</Stealth_Capable>
+		
 		<Land_Model_Name>NI_PiratePlex.ALO</Land_Model_Name>
 		<Icon_Name>i_button_pirate_plex.tga</Icon_Name>
 		<Behavior>SELECTABLE</Behavior>
@@ -1638,8 +1638,7 @@
 		<Select_Box_Scale>10</Select_Box_Scale>
 		<Select_Box_Z_Adjust>3.0f</Select_Box_Z_Adjust>
 		<Mass>1.0</Mass>
-		<GUI_Bracket_Width>5</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 		<Movement_Animation_Speed>0.8</Movement_Animation_Speed>
 		<Rotation_Animation_Speed>20.0</Rotation_Animation_Speed>
@@ -1811,7 +1810,7 @@
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
-		<Stealth_Capable>No</Stealth_Capable>
+		
 
 		<Armor_Type>Armor_Infantry</Armor_Type>
 

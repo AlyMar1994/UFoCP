@@ -105,7 +105,7 @@
 		<Scale_Factor>1.0</Scale_Factor>
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>10000</Tactical_Health>
-		<Base_Level_Available>1</Base_Level_Available>
+
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Reveal_During_Setup_Phase_Only>True</Reveal_During_Setup_Phase_Only>
@@ -114,8 +114,8 @@
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
 		<Has_Land_Evaluator>True</Has_Land_Evaluator>
 		<Influences_Capture_Point>False</Influences_Capture_Point>
@@ -3326,7 +3326,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Empire</Affiliation>
-		<Base_Level_Available>1</Base_Level_Available>
+
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
@@ -3438,7 +3438,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Rebel</Affiliation>
-		<Base_Level_Available>1</Base_Level_Available>
+
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
@@ -3792,7 +3792,7 @@
 		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>10000</Tactical_Health>
-		<Base_Level_Available>1</Base_Level_Available>
+
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Reveal_During_Setup_Phase_Only>True</Reveal_During_Setup_Phase_Only>
@@ -3801,8 +3801,8 @@
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
 		<Has_Land_Evaluator>True</Has_Land_Evaluator>
 		<Influences_Capture_Point>False</Influences_Capture_Point>
@@ -3858,8 +3858,8 @@
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
 		<Has_Land_Evaluator>True</Has_Land_Evaluator>
 
@@ -3925,8 +3925,8 @@
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
 		<Has_Land_Evaluator>True</Has_Land_Evaluator>
 
@@ -4003,7 +4003,7 @@
 		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Shield_Points>0</Shield_Points>
 		<Affiliation>Empire</Affiliation>
-		<Base_Level_Available>1</Base_Level_Available>
+
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Armor_Type>Armor_Structure</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
@@ -4011,8 +4011,8 @@
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
 		<Icon_Name>i_button_nb_cmc22mining_sml.tga</Icon_Name>
 		<Score_Cost_Credits>1500</Score_Cost_Credits>
@@ -4099,7 +4099,7 @@
 		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Shield_Points>0</Shield_Points>
 		<Affiliation>Rebel</Affiliation>
-		<Base_Level_Available>1</Base_Level_Available>
+
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Armor_Type>Armor_Structure</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
@@ -4107,8 +4107,8 @@
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
 		<Icon_Name>i_button_nb_cmc22mining_sml.tga</Icon_Name>
 		<Score_Cost_Credits>1500</Score_Cost_Credits>
@@ -4692,7 +4692,7 @@
 		<Scale_Factor>0.75</Scale_Factor>
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>10000</Tactical_Health>
-		<Base_Level_Available>1</Base_Level_Available>
+
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Reveal_During_Setup_Phase_Only>True</Reveal_During_Setup_Phase_Only>
@@ -4701,8 +4701,8 @@
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
 		<Has_Land_Evaluator>True</Has_Land_Evaluator>
 		<Influences_Capture_Point>False</Influences_Capture_Point>
@@ -5298,7 +5298,7 @@
 		<Affiliation>Neutral, Rebel, Empire, Pirates, Underworld</Affiliation>
 
 		<Hides_When_Built_On>True</Hides_When_Built_On>
-		<Base_Level_Available>1</Base_Level_Available>
+
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Reveal_During_Setup_Phase>True</Reveal_During_Setup_Phase>
 		<Reveal_During_Setup_Phase_Only>True</Reveal_During_Setup_Phase_Only>
@@ -5307,8 +5307,8 @@
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
-		<GUI_Bracket_Width>20</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
+
 		<GUI_Bracket_Size>2</GUI_Bracket_Size>
 		<Has_Land_Evaluator>True</Has_Land_Evaluator>
 		<Influences_Capture_Point>False</Influences_Capture_Point>

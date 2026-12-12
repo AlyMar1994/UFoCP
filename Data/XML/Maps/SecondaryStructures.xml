@@ -11,7 +11,6 @@
 		<SFXEvent_Ambient_Loop />
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Death_Explosions>Huge_Explosion_Land</Death_Explosions>
-		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
 		<Ranged_Target_Z_Adjust>5.0</Ranged_Target_Z_Adjust>
 		<Behavior>DUMMY_GROUND_STRUCTURE,SELECTABLE</Behavior>
 		<LandBehavior>SPACE_OBSTACLE, LAND_OBSTACLE,REVEAL,SELECTABLE,DAMAGE_TRACKING,UNIT_AI, HIDE_WHEN_FOGGED</LandBehavior>
@@ -66,17 +65,13 @@
 		<Maximum_Destruction_Survivor_Count>8</Maximum_Destruction_Survivor_Count>
 
 		<Affiliation>Empire</Affiliation>
-		<Base_Level_Available>0</Base_Level_Available>
+
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
 
-		<GUI_Bracket_Width>40</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
-
 		<GUI_Bracket_Size>2</GUI_Bracket_Size>
-		<Has_Land_Evaluator>True</Has_Land_Evaluator>
 
 		<Space_Obstacle_Offset>0 0 0</Space_Obstacle_Offset>
 		<Space_Layer>Corvette</Space_Layer>
@@ -102,7 +97,6 @@
 		<Land_Model_Name>RB_Barracks_small.alo</Land_Model_Name>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Death_Explosions>Large_Explosion_Land</Death_Explosions>
-		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
 		<Ranged_Target_Z_Adjust>5.0</Ranged_Target_Z_Adjust>
 		<Behavior>SELECTABLE, UNIT_AI</Behavior>
 		<LandBehavior>IDLE, SPACE_OBSTACLE, LAND_OBSTACLE,REVEAL,SPAWN_SQUADRON, HIDE_WHEN_FOGGED</LandBehavior>
@@ -410,7 +404,6 @@
 		<Land_FOW_Reveal_Range>300.0</Land_FOW_Reveal_Range>
 		<Is_Community_Property>No</Is_Community_Property>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
-		<Death_Explosions>Huge_Explosion_Land</Death_Explosions>
 		<Ranged_Target_Z_Adjust>5.0</Ranged_Target_Z_Adjust>
 
 		<Ownership_Sticks>Yes</Ownership_Sticks>
@@ -436,7 +429,6 @@
 
 		<Affiliation>Neutral, Rebel, Empire, Pirates, Underworld</Affiliation>
 		<Political_Control>0</Political_Control>
-
 
 
 		<Tactical_Health>500</Tactical_Health>
@@ -475,7 +467,6 @@
 		<Icon_Name>i_button_shutter_shield_generator.tga</Icon_Name>
 		<Select_Box_Scale>150</Select_Box_Scale>
 		<Text_ID>TEXT_GROUND_SECONDARY_ABANDONED_SENSOR_ARRAY</Text_ID>
-		<Encyclopedia_Text>TEXT_ENCYCLOPEDIA_SECONDARY_SENSOR TEXT_TOOLTIP_UNIT_CAPTUREABLE_STRUCTURE</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
 		<Secondary_Objective>TEXT_TACTICAL_SECONDARY_SENSOR_CAPTURE</Secondary_Objective>
 		<Land_Model_Name>NB_SHUTTERSHIELDGEN.ALO</Land_Model_Name>
@@ -493,7 +484,7 @@
 		<Multisample_FOW_Check>Yes</Multisample_FOW_Check>
 		<Terrain_Texture_Modifier_Material>62</Terrain_Texture_Modifier_Material>
 		<Terrain_Texture_Modifier_Join_Distance>500.0</Terrain_Texture_Modifier_Join_Distance>
-		<Terrain_Texture_Modifier_Square>True</Terrain_Texture_Modifier_Square>
+		<Terrain_Texture_Modifier_Square>False</Terrain_Texture_Modifier_Square>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
@@ -531,8 +522,6 @@
 		<Encyclopedia_Text>TEXT_ENCYCLOPEDIA_SHUTTER_SHIELD_00</Encyclopedia_Text>
 		<Score_Cost_Credits>3500</Score_Cost_Credits>
 		<Death_Clone_Is_Obstacle>True</Death_Clone_Is_Obstacle>
-
-		<Terrain_Texture_Modifier_Square>False</Terrain_Texture_Modifier_Square>
 	</SecondaryStructure>
 
 
@@ -850,7 +839,6 @@
 		<Required_Star_Base_Level>0</Required_Star_Base_Level>
 		<Required_Special_Structures />
 		<Required_Planets />
-		<Tactical_Health>500</Tactical_Health>
 		<Multisample_FOW_Check>Yes</Multisample_FOW_Check>
 
 		<Is_Community_Property>Yes</Is_Community_Property>
@@ -964,7 +952,6 @@
 
 		<SFXEvent_Ambient_Loop>Unit_Starbase_Engine_Loop</SFXEvent_Ambient_Loop>
 		<SFXEvent_Fire>Unit_Turbo_Fire</SFXEvent_Fire>
-		<SFXEvent_Barrage>Unit_Barrage_Rebel_Space_Station</SFXEvent_Barrage>
 		<Death_SFXEvent_Start_Die>Unit_Space_Station_Death_SFX</Death_SFXEvent_Start_Die>
 
 		<Death_Clone>Damage_Normal, Pirate_Asteroid_Base_Death_Clone</Death_Clone>
@@ -1131,7 +1118,7 @@
 		<Ownership_Sticks>Yes</Ownership_Sticks>
 		<Scale_Factor>1.75</Scale_Factor>
 		<Tactical_Health>600</Tactical_Health>
-		<Base_Level_Available>0</Base_Level_Available>
+
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Space_FOW_Reveal_Range>850.0</Space_FOW_Reveal_Range>
 		<CategoryMask>Structure</CategoryMask>

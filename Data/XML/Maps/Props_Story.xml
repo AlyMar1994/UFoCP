@@ -15,7 +15,6 @@
 		<!--<Is_Sprite>No</Is_Sprite>-->
 		<Tactical_Health>150</Tactical_Health>
 		<Affiliation>Empire</Affiliation>
-		<Base_Level_Available>4</Base_Level_Available>
 		<Armor_Type>Armor_Turret</Armor_Type>
 		<Ranged_Target_Z_Adjust>8.0</Ranged_Target_Z_Adjust>
 
@@ -63,7 +62,7 @@
 		<Space_Model_Name>EV_TIEBOMBER.ALO</Space_Model_Name>
 		<Encyclopedia_Text>TEXT_ENCYCLOPEDIA_STORY_BROKEN_SHIP</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_BOMBER</Encyclopedia_Unit_Class>
-		<Facing_Adjust>0.0, 0.0, 0.0</Facing_Adjust>
+
 		<Behavior>SELECTABLE,UNIT_AI, IDLE, SPACE_OBSTACLE, HIDE_WHEN_FOGGED,REVEAL</Behavior>
 		<Space_FOW_Reveal_Range>0</Space_FOW_Reveal_Range>
 		<Mass>1.0</Mass>
@@ -74,7 +73,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Empire</Affiliation>
-		<Base_Level_Available>0</Base_Level_Available>
+
 		<Armor_Type>Armor_Bomber</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -96,7 +95,7 @@
 		<Space_Model_Name>ev_TieFighter.ALO</Space_Model_Name>
 		<Encyclopedia_Text>TEXT_ENCYCLOPEDIA_STORY_BROKEN_SHIP</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_FIGHTER</Encyclopedia_Unit_Class>
-		<Facing_Adjust>0.0, 0.0, 0.0</Facing_Adjust>
+
 		<Behavior>SELECTABLE, UNIT_AI, IDLE, SPACE_OBSTACLE, HIDE_WHEN_FOGGED,REVEAL</Behavior>
 		<Space_FOW_Reveal_Range>0</Space_FOW_Reveal_Range>
 		<Mass>1.0</Mass>
@@ -107,7 +106,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Empire</Affiliation>
-		<Base_Level_Available>0</Base_Level_Available>
+
 		<Armor_Type>Armor_Fighter</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -127,7 +126,7 @@
 		<GUI_Bounds_Scale>0.1</GUI_Bounds_Scale>
 		<Text_ID>TEXT_UNIT_STAR_DESTROYER</Text_ID>
 		<Space_Model_Name>W_Star_Destroyer_Construction.ALO</Space_Model_Name>
-		<Facing_Adjust>0.0, 0.0, 0.0</Facing_Adjust>
+
 		<Encyclopedia_Text>TEXT_ENCYCLOPEDIA_STORY_UNDER_CONSTRUCTION</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_CAPITAL</Encyclopedia_Unit_Class>
 		<Behavior>SELECTABLE, UNIT_AI, HIDE_WHEN_FOGGED,REVEAL</Behavior>
@@ -141,7 +140,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Empire</Affiliation>
-		<Base_Level_Available>0</Base_Level_Available>
+
 		<Armor_Type>Armor_Fighter</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -203,7 +202,7 @@
 		<Space_Model_Name>EV_LAMBDASHUTTLE_SPACE.ALO</Space_Model_Name>
 		<Encyclopedia_Text>TEXT_ENCYCLOPEDIA_STORY_BROKEN_SHIP</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_TRANSPORT</Encyclopedia_Unit_Class>
-		<Facing_Adjust>0.0, 0.0, 0.0</Facing_Adjust>
+
 		<Behavior>SELECTABLE, UNIT_AI, IDLE, SPACE_OBSTACLE, REVEAL, HIDE_WHEN_FOGGED</Behavior>
 		<Death_Clone>Damage_Normal, Shuttle_Tyderium_Death_Clone</Death_Clone>
 		<Space_FOW_Reveal_Range>0</Space_FOW_Reveal_Range>
@@ -215,7 +214,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Empire</Affiliation>
-		<Base_Level_Available>0</Base_Level_Available>
+
 		<Armor_Type>Armor_Corellian_Corvette</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -239,7 +238,7 @@
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
 		<Space_Model_Name>W_orbital_resource_container.alo</Space_Model_Name>
 		<Property_Flags>NotOpportunityTarget</Property_Flags>
-		<Facing_Adjust>0.0, 0.0, 0.0</Facing_Adjust>
+
 		<Behavior>SELECTABLE, UNIT_AI, IDLE, SPACE_OBSTACLE, REVEAL, HIDE_WHEN_FOGGED</Behavior>
 		<Space_FOW_Reveal_Range>100.0</Space_FOW_Reveal_Range>
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
@@ -251,7 +250,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Empire</Affiliation>
-		<Base_Level_Available>0</Base_Level_Available>
+
 		<Armor_Type>Armor_Satellite</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -290,7 +289,7 @@
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
 		<Encyclopedia_Text>TEXT_STRUCTURE_ORBITAL_DRYDOCK_DESC</Encyclopedia_Text>
 		<Space_Model_Name>eb_dock00.alo</Space_Model_Name>
-		<Facing_Adjust>0.0, 0.0, 0.0</Facing_Adjust>
+
 		<Behavior>SELECTABLE</Behavior>
 		<SpaceBehavior>IDLE, SPACE_OBSTACLE</SpaceBehavior>
 		<Space_FOW_Reveal_Range>100.0</Space_FOW_Reveal_Range>
@@ -303,7 +302,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Empire</Affiliation>
-		<Base_Level_Available>0</Base_Level_Available>
+
 		<Armor_Type>Armor_Fighter</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -356,7 +355,7 @@
 	<SpaceStructure Name="Cargo_Debris_01">
 		<Text_ID>TEXT_OBJECT_CARGO</Text_ID>
 		<Space_Model_Name>W_crates11.alo</Space_Model_Name>
-		<Facing_Adjust>0.0, 0.0, 0.0</Facing_Adjust>
+
 		<Behavior />
 		<LandBehavior>IDLE,SPACE_OBSTACLE</LandBehavior>
 		<Space_FOW_Reveal_Range>100.0</Space_FOW_Reveal_Range>
@@ -368,7 +367,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Pirates</Affiliation>
-		<Base_Level_Available>0</Base_Level_Available>
+
 		<Armor_Type>Armor_Satellite</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -663,7 +662,6 @@
 			<Space_Layer>Land</Space_Layer>
 			<UnitCollisionClass>Infantry</UnitCollisionClass>
 			<FormationSpacing>.5</FormationSpacing>
-			<MovementClass>Infantry</MovementClass>
 			<OccupationStyle>1x1</OccupationStyle>
 			<Is_Squashable>True</Is_Squashable>
 			<MovementPredictionInterval>4.0</MovementPredictionInterval>
@@ -747,7 +745,7 @@
 		<Land_Model_Name>EB_CIN_BaseWall-mid.alo</Land_Model_Name>
 		<Scale_Factor>2</Scale_Factor>
 		<Property_Flags>NotOpportunityTarget</Property_Flags>
-		<Facing_Adjust>0.0, 0.0, 0.0</Facing_Adjust>
+
 		<Behavior>SELECTABLE, UNIT_AI, IDLE, LAND_OBSTACLE, REVEAL</Behavior>
 		<Land_FOW_Reveal_Range>100.0</Land_FOW_Reveal_Range>
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
@@ -760,7 +758,7 @@
 		<Energy_Capacity>10000</Energy_Capacity>
 		<Energy_Refresh_Rate>10000</Energy_Refresh_Rate>
 		<Affiliation>Hostile</Affiliation>
-		<Base_Level_Available>0</Base_Level_Available>
+
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
@@ -813,7 +811,7 @@
 		<Land_Model_Name>EB_CIN_BaseWall-mid.alo</Land_Model_Name>
 		<Scale_Factor>3.5</Scale_Factor>
 		<Property_Flags>NotOpportunityTarget</Property_Flags>
-		<Facing_Adjust>0.0, 0.0, 0.0</Facing_Adjust>
+
 		<Behavior>SELECTABLE, UNIT_AI, IDLE, LAND_OBSTACLE, REVEAL</Behavior>
 		<Land_FOW_Reveal_Range>100.0</Land_FOW_Reveal_Range>
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
@@ -826,7 +824,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Hostile</Affiliation>
-		<Base_Level_Available>0</Base_Level_Available>
+
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
@@ -988,7 +986,6 @@
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Death_Explosions>Large_Explosion_Space</Death_Explosions>
 		<SFXEvent_Fire>Unit_Turret_Fire</SFXEvent_Fire>
-		<Icon_Name>i_button_lds.tga</Icon_Name>
 
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -1029,7 +1026,7 @@
 		<Text_ID />
 		<Space_Model_Name>w_smallbomb.alo</Space_Model_Name>
 		<Property_Flags>NotOpportunityTarget</Property_Flags>
-		<Facing_Adjust>0.0, 0.0, 0.0</Facing_Adjust>
+
 		<Behavior>UNIT_AI, IDLE, REVEAL, HIDE_WHEN_FOGGED</Behavior>
 		<Space_FOW_Reveal_Range>0.0</Space_FOW_Reveal_Range>
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
@@ -1041,7 +1038,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Rebel</Affiliation>
-		<Base_Level_Available>0</Base_Level_Available>
+
 		<Armor_Type>Armor_Satellite</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -1840,7 +1837,7 @@
 		<Land_Model_Name>EB_BaseWall-mid.alo</Land_Model_Name>
 		<Scale_Factor>4.15</Scale_Factor>
 		<Property_Flags>NotOpportunityTarget</Property_Flags>
-		<Facing_Adjust>0.0, 0.0, 0.0</Facing_Adjust>
+
 		<Behavior>SELECTABLE, UNIT_AI, IDLE, LAND_OBSTACLE, REVEAL, DAMAGE_TRACKING</Behavior>
 		<Land_FOW_Reveal_Range>100.0</Land_FOW_Reveal_Range>
 		<GUI_Bracket_Size>1</GUI_Bracket_Size>
@@ -1852,7 +1849,7 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Affiliation>Hostile</Affiliation>
-		<Base_Level_Available>0</Base_Level_Available>
+
 		<Armor_Type>Armor_Satellite</Armor_Type>
 		<Reveal_During_Setup_Phase>False</Reveal_During_Setup_Phase>
 		<Victory_Relevant>No</Victory_Relevant>
@@ -1872,7 +1869,6 @@
 	<Props_Story Name="UM05_ADEPTGENERIC">
 		<Is_Named_Hero>Yes</Is_Named_Hero>
 		<Is_Force_Sensitive>Yes</Is_Force_Sensitive>
-		<Victory_Relevant>Yes</Victory_Relevant>
 		<Text_ID>TEXT_UNIT_DARKSIDE_ADEPT</Text_ID>
 		<Encyclopedia_Text>TEXT_TOOLTIP_DARKSIDE_ADEPT TEXT_TOOLTIP_UNIT_CAPTURE_ABILITY</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_DARKSIDE_ADEPT</Encyclopedia_Unit_Class>
@@ -1957,7 +1953,6 @@
 		<SFXEvent_Health_Low_Warning>Unit_Attack_Bothan</SFXEvent_Health_Low_Warning>
 		<SFXEvent_Health_Critical_Warning>Unit_Attack_Bothan</SFXEvent_Health_Critical_Warning>
 
-		<Stealth_Capable>No</Stealth_Capable>
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<CategoryMask>LandHero</CategoryMask>
 		<Ranking_In_Category>1</Ranking_In_Category>
@@ -2098,7 +2093,6 @@
 		<SFXEvent_Ambient_Loop />
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Death_Explosions>Huge_Explosion_Land</Death_Explosions>
-		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
 		<Ranged_Target_Z_Adjust>5.0</Ranged_Target_Z_Adjust>
 		<Behavior>DUMMY_GROUND_STRUCTURE,SELECTABLE</Behavior>
 		<LandBehavior>SPACE_OBSTACLE, LAND_OBSTACLE,REVEAL,SELECTABLE,DAMAGE_TRACKING,UNIT_AI,EARTHQUAKE_TARGET</LandBehavior>
@@ -2130,14 +2124,11 @@
 		<Land_Damage_SFX>null,SFX_Grenade_Detonation, SFX_Grenade_Detonation,null</Land_Damage_SFX>
 
 		<Affiliation>Empire</Affiliation>
-		<Base_Level_Available>1</Base_Level_Available>
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
 		<CategoryMask>Structure</CategoryMask>
 
-		<GUI_Bracket_Width>40</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
 
 		<GUI_Bracket_Size>2</GUI_Bracket_Size>
 		<Has_Land_Evaluator>True</Has_Land_Evaluator>
@@ -2147,7 +2138,6 @@
 		path speeders through structures -->
 		<Space_Obstacle_Offset>0 0 0</Space_Obstacle_Offset>
 		<Space_Layer>Corvette</Space_Layer>
-		<Has_Land_Evaluator>True</Has_Land_Evaluator>
 
 		<SFXEvent_Build_Started>EHD_Build_Structure</SFXEvent_Build_Started>
 		<SFXEvent_Build_Cancelled>EHD_Building_Canceled</SFXEvent_Build_Cancelled>
@@ -2155,7 +2145,6 @@
 		<Death_SFXEvent_Start_Die>Unit_Generic_Building_Death_SFX</Death_SFXEvent_Start_Die>
 		<SFXEvent_Unit_Under_Attack>EHD_Prison_Under_Attack</SFXEvent_Unit_Under_Attack>
 		<SFXEvent_Unit_Lost>EHD_Prison_Destroyed</SFXEvent_Unit_Lost>
-
 
 		<Score_Cost_Credits>2000</Score_Cost_Credits>
 	</Props_Story>
@@ -2394,7 +2383,7 @@
 	<Props_Story Name="UM05_Museum_Patron_A">
 		<Variant_Of_Existing_Type>Twilek_Female</Variant_Of_Existing_Type>
 		<Land_Model_Name>NI_Twilek_F_nogun.ALO</Land_Model_Name>
-		<Land_Model_Anim_Override_Name>NI_Twilek_F</Land_Model_Anim_Override_Name>
+		<Land_Model_Anim_Override_Name>NI_Twilek_F.alo</Land_Model_Anim_Override_Name>
 		<Affiliation>Neutral</Affiliation>
 		<SFXEvent_Engine_Idle_Loop>Unit_Riot_Infantry_Loop_Low</SFXEvent_Engine_Idle_Loop>
 		<SFXEvent_Engine_Moving_Loop>Unit_Riot_Infantry_Loop</SFXEvent_Engine_Moving_Loop>
@@ -2403,7 +2392,7 @@
 	<Props_Story Name="UM05_Museum_Patron_B">
 		<Variant_Of_Existing_Type>Twilek_Female</Variant_Of_Existing_Type>
 		<Land_Model_Name>NI_Gmale_Urban_C_nogun.ALO</Land_Model_Name>
-		<Land_Model_Anim_Override_Name>NI_GMale_Urban_A</Land_Model_Anim_Override_Name>
+		<Land_Model_Anim_Override_Name>NI_GMale_Urban_A.alo</Land_Model_Anim_Override_Name>
 		<Affiliation>Neutral</Affiliation>
 		<SFXEvent_Engine_Idle_Loop>Unit_Riot_Infantry_Loop_Low</SFXEvent_Engine_Idle_Loop>
 		<SFXEvent_Engine_Moving_Loop>Unit_Riot_Infantry_Loop</SFXEvent_Engine_Moving_Loop>
@@ -2412,7 +2401,7 @@
 	<Props_Story Name="UM05_Museum_Patron_C">
 		<Variant_Of_Existing_Type>Twilek_Female</Variant_Of_Existing_Type>
 		<Land_Model_Name>NI_MonCalCiv_nogun.ALO</Land_Model_Name>
-		<Land_Model_Anim_Override_Name>NI_GMale_Urban_A</Land_Model_Anim_Override_Name>
+		<Land_Model_Anim_Override_Name>NI_GMale_Urban_A.alo</Land_Model_Anim_Override_Name>
 		<Affiliation>Neutral</Affiliation>
 		<SFXEvent_Engine_Idle_Loop>Unit_Riot_Infantry_Loop_Low</SFXEvent_Engine_Idle_Loop>
 		<SFXEvent_Engine_Moving_Loop>Unit_Riot_Infantry_Loop</SFXEvent_Engine_Moving_Loop>
@@ -2421,7 +2410,7 @@
 	<Props_Story Name="UM05_Museum_Patron_D">
 		<Variant_Of_Existing_Type>Twilek_Female</Variant_Of_Existing_Type>
 		<Land_Model_Name>NI_Sullustan_nogun.ALO</Land_Model_Name>
-		<Land_Model_Anim_Override_Name>NI_Sullustan</Land_Model_Anim_Override_Name>
+		<Land_Model_Anim_Override_Name>NI_Sullustan.alo</Land_Model_Anim_Override_Name>
 		<Affiliation>Neutral</Affiliation>
 		<SFXEvent_Engine_Idle_Loop>Unit_Riot_Infantry_Loop_Low</SFXEvent_Engine_Idle_Loop>
 		<SFXEvent_Engine_Moving_Loop>Unit_Riot_Infantry_Loop</SFXEvent_Engine_Moving_Loop>
@@ -2609,7 +2598,6 @@
 		<SFXEvent_Fire>Unit_Turbo_Fire</SFXEvent_Fire>
 		<SFXEvent_Select>Unit_Select_Empire_Space_Station</SFXEvent_Select>
 		<SFXEvent_Attack>Unit_Attack_Empire_Space_Station</SFXEvent_Attack>
-		<SFXEvent_Barrage>Unit_Barrage_Empire_Space_Station</SFXEvent_Barrage>
 		<Death_SFXEvent_Start_Die>Unit_Space_Station_Death_SFX</Death_SFXEvent_Start_Die>
 
 		<SFXEvent_Attack_Hardpoint>HARD_POINT_WEAPON_LASER, Unit_HP_LASER_Empire_Space_Station</SFXEvent_Attack_Hardpoint>
@@ -2704,7 +2692,6 @@
 		<Formation_Priority>3</Formation_Priority>
 		<Is_Escort>Yes</Is_Escort>
 		<Is_Bomber>No</Is_Bomber>
-		<Surface_Bombardment_Capable>No</Surface_Bombardment_Capable>
 		<Political_Control>0</Political_Control>
 		<Squadron_Capacity>0</Squadron_Capacity>
 		<Build_Cost_Credits>1200</Build_Cost_Credits>
@@ -2743,7 +2730,6 @@
 
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 
-		<MovementClass>Space</MovementClass>
 		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
 		<Idle_Chase_Range>400.0</Idle_Chase_Range>
 		<Attack_Move_Response_Range>400.0</Attack_Move_Response_Range>
@@ -2751,14 +2737,10 @@
 		<Targeting_Priority_Set>Corvette</Targeting_Priority_Set>
 		<Autonomous_Move_Extension_Vs_Attacker>500.0</Autonomous_Move_Extension_Vs_Attacker>
 
-
-
 		<Score_Cost_Credits>1200</Score_Cost_Credits>
 		<Population_Value>2</Population_Value>
 
 		<Tactical_Bribe_Cost>500</Tactical_Bribe_Cost>
-
-
 	</Props_Story>
 
 	<Props_Story Name="UMP_CINE_TYBERBED">
@@ -3269,9 +3251,6 @@
 		<Land_Damage_Thresholds>1, 0.66, 0.33, 0</Land_Damage_Thresholds>
 		<Land_Damage_Alternates>0, 1, 2, 3</Land_Damage_Alternates>
 		<Land_Damage_SFX>null,SFX_Grenade_Detonation, SFX_Grenade_Detonation,null</Land_Damage_SFX>
-
-		<GUI_Hide_Health_Bar>False</GUI_Hide_Health_Bar>
-		<GUI_Bracket_Size>2</GUI_Bracket_Size>
 
 		<Space_Obstacle_Offset>0 0 0</Space_Obstacle_Offset>
 		<Space_Layer>Frigate | Corvette</Space_Layer>

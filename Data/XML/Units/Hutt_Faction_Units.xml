@@ -43,7 +43,6 @@
 		<Affiliation>Hutts</Affiliation>
 		<Tech_Level>9</Tech_Level>
 		<Tactical_Health>750</Tactical_Health>
-		<Autoresolve_Health>600</Autoresolve_Health>
 		<Shield_Points>600</Shield_Points>
 		<Shield_Refresh_Rate>15</Shield_Refresh_Rate>
 		<Energy_Capacity>1500</Energy_Capacity>
@@ -110,7 +109,6 @@
 		<Autonomous_Move_Extension_Vs_Attacker>300.0</Autonomous_Move_Extension_Vs_Attacker>
 
 		<Ship_Class>corvette</Ship_Class>
-		<FormationPriority>3</FormationPriority>
 		<Is_Escort>Yes</Is_Escort>
 		<Is_Bomber>No</Is_Bomber>
 		<Political_Control>0</Political_Control>
@@ -188,7 +186,6 @@
 		<Shield_Armor_Type>Shield_Corvette</Shield_Armor_Type>
 
 		<Tactical_Health>600</Tactical_Health>
-		<Autoresolve_Health>600</Autoresolve_Health>
 		<Shield_Points>400</Shield_Points>
 		<Shield_Refresh_Rate>15</Shield_Refresh_Rate>
 		<Energy_Capacity>2000</Energy_Capacity>
@@ -340,7 +337,6 @@
 		<Shield_Armor_Type>Shield_Corvette</Shield_Armor_Type>
 
 		<Tactical_Health>650</Tactical_Health>
-		<Autoresolve_Health>600</Autoresolve_Health>
 		<Shield_Points>300</Shield_Points>
 		<Shield_Refresh_Rate>12</Shield_Refresh_Rate>
 		<Energy_Capacity>9999</Energy_Capacity>
@@ -392,7 +388,6 @@
 		<Death_SFXEvent_Start_Die>Unit_Corvette_Death_SFX</Death_SFXEvent_Start_Die>
 
 		<Ship_Class>corvette</Ship_Class>
-		<FormationPriority>3</FormationPriority>
 		<Is_Escort>Yes</Is_Escort>
 		<Is_Bomber>No</Is_Bomber>
 		<Political_Control>0</Political_Control>
@@ -553,7 +548,7 @@
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 
 		<Min_Speed_Fraction_For_Turn>0.7</Min_Speed_Fraction_For_Turn>
-		<Custom_Footprint_Radius>15.0</Custom_Footprint_Radius>
+		<Custom_Soft_Footprint_Radius>15.0</Custom_Soft_Footprint_Radius>
 		<MovementClass>Space</MovementClass>
 		<FormationOrder>1</FormationOrder>
 		<Out_Of_Combat_Defense_Adjustment>-1.0</Out_Of_Combat_Defense_Adjustment>
@@ -589,7 +584,6 @@
 		<Formation_Priority>1</Formation_Priority>
 		<Is_Escort>Yes</Is_Escort>
 		<Is_Bomber>No</Is_Bomber>
-		<Autoresolve_Health>300</Autoresolve_Health>
 		<Damage>20</Damage>
 		<Affiliation>Hutts</Affiliation>
 
@@ -717,7 +711,6 @@
 
 		<Armor_Type>Armor_Nebulon_B</Armor_Type>
 
-		<Autoresolve_Health>3200</Autoresolve_Health>
 		<Tactical_Health>3200</Tactical_Health>
 		<Shield_Points>650</Shield_Points>
 		<Shield_Refresh_Rate>40</Shield_Refresh_Rate>
@@ -850,7 +843,6 @@
 		<Encyclopedia_Vulnerable_To>TIE_Crawler UC_Rebel_Buildable_Anti_Infantry_Turret UC_Empire_Buildable_Anti_Infantry_Turret</Encyclopedia_Vulnerable_To>
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>80</Damage>
-		<Autoresolve_Health>135</Autoresolve_Health> <!-- updated to reflect actual health-->
 		<Affiliation>Hutts</Affiliation>
 
 		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
@@ -964,7 +956,6 @@
 
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>80</Damage>
-		<Autoresolve_Health>135</Autoresolve_Health>
 		<Affiliation>Hutts</Affiliation>
 
 		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
@@ -1088,7 +1079,6 @@
 		<Armor_Type>Armor_ATST</Armor_Type>
 
 		<Affiliation>Hutts</Affiliation>
-		<Autoresolve_Health>200</Autoresolve_Health>
 		<Tactical_Health>300</Tactical_Health>
 		<Shield_Points>0</Shield_Points>
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
@@ -1191,7 +1181,6 @@
 		<Encyclopedia_Text>TEXT_TOOLTIP_PODWALKER</Encyclopedia_Text>
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>70</Damage>
-		<Autoresolve_Health>600</Autoresolve_Health>
 		<Affiliation>Hutts</Affiliation>
 
 		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
@@ -1220,7 +1209,6 @@
 		<Encyclopedia_Vulnerable_To>Plex_Soldier M1_Repulsor_Tank</Encyclopedia_Vulnerable_To>
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>15</Damage>
-		<Autoresolve_Health>600</Autoresolve_Health>
 
 		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
 		<Formation_Priority>1</Formation_Priority>
@@ -1251,7 +1239,6 @@
 		<Encyclopedia_Vulnerable_To>M1_Repulsor_Tank T2B_Tank Plex_Soldier</Encyclopedia_Vulnerable_To>
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>70</Damage>
-		<Autoresolve_Health>600</Autoresolve_Health>
 		<Affiliation>Hutts</Affiliation>
 
 		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
@@ -1306,8 +1293,6 @@
 
 		<Affiliation>Hutts</Affiliation>
 		<Armor_Type>Armor_Hero</Armor_Type>
-
-		<Autoresolve_Health>30</Autoresolve_Health>
 		<Tactical_Health>30</Tactical_Health>
 		<Shield_Points>0</Shield_Points>
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
@@ -1599,7 +1584,6 @@
 		<GUI_Row>1</GUI_Row>
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>8</Damage>
-		<Autoresolve_Health>100</Autoresolve_Health>
 
 		<Affiliation>Hutts</Affiliation>
 
@@ -1645,7 +1629,6 @@
 
 		<Is_Named_Hero>Yes</Is_Named_Hero>
 
-		<Stealth_Capable>Yes</Stealth_Capable>
 		<CanCellStack>Yes</CanCellStack>
 		<Mass>1.0</Mass>
 		<Mouse_Collide_Override_Sphere_Radius>10.0</Mouse_Collide_Override_Sphere_Radius>
@@ -1669,7 +1652,6 @@
 		<Garrison_Category>Infantry</Garrison_Category>
 		<Armor_Type>Armor_Hero</Armor_Type>
 		<Damage>50</Damage>
-		<Autoresolve_Health>400</Autoresolve_Health>
 		<Tactical_Health>400</Tactical_Health>
 
 		<Land_FOW_Reveal_Range>250.0</Land_FOW_Reveal_Range>
@@ -1948,13 +1930,12 @@
 		<Affiliation>Hutts</Affiliation>
 		<Armor_Type>Armor_Structure</Armor_Type>
 		<Tactical_Health>350</Tactical_Health>
-		<Autoresolve_Health>600</Autoresolve_Health>
 		<Shield_Points>0</Shield_Points>
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 
-		<Base_Level_Available>1</Base_Level_Available>
+		
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>
@@ -2155,12 +2136,11 @@
 		<Scale_Factor>0.75</Scale_Factor>
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>800</Tactical_Health>
-		<Autoresolve_Health>500</Autoresolve_Health>
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>1000</Energy_Capacity>
 		<Energy_Refresh_Rate>50</Energy_Refresh_Rate>
 		<Affiliation>Hutts</Affiliation>
-		<Base_Level_Available>1</Base_Level_Available>
+		
 		<Victory_Relevant>No</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
 		<No_Refraction_Below_Detail_Level>1</No_Refraction_Below_Detail_Level>

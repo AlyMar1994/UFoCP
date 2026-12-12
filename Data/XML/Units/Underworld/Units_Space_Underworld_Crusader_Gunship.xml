@@ -41,7 +41,6 @@
 		<Shield_Points>700</Shield_Points>
 		<Tactical_Health>800</Tactical_Health>
 		<Damage>20</Damage>
-		<Autoresolve_Health>800</Autoresolve_Health>
 		<Shield_Refresh_Rate>12</Shield_Refresh_Rate>
 		<Energy_Capacity>999999</Energy_Capacity>
 		<Energy_Refresh_Rate>300</Energy_Refresh_Rate>
@@ -50,9 +49,6 @@
 		<Is_Escort>Yes</Is_Escort>
 		<Is_Bomber>No</Is_Bomber>
 		<Squadron_Capacity>0</Squadron_Capacity>
-		<Transport_Capacity>0</Transport_Capacity>
-		<Number_per_Squadron>1</Number_per_Squadron>
-		<Size_Value>120</Size_Value>
 
 		<Affiliation>Underworld</Affiliation>
 		<Tech_Level>0</Tech_Level>

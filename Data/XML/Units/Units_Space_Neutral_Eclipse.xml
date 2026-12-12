@@ -66,7 +66,6 @@
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
 		<Ship_Class>capital</Ship_Class>
-		<Surface_Bombardment_Capable>Yes</Surface_Bombardment_Capable>
 
 		<Squadron_Capacity>40</Squadron_Capacity>
 		<Build_Cost_Credits>15000</Build_Cost_Credits>
@@ -196,7 +195,6 @@
 		<Idle_Anim_00_Rate_Mod>1.0</Idle_Anim_00_Rate_Mod>
 		<Scale_Factor>1.5</Scale_Factor>
 		<Behavior>IDLE</Behavior>
-		<Sort_Order_Adjust>-1</Sort_Order_Adjust>
 		<Layer_Z_Adjust>-140.0</Layer_Z_Adjust>
 		<In_Background>Yes</In_Background>
 

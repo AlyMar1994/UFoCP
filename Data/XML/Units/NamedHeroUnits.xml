@@ -22,8 +22,7 @@
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<CanCellStack>Yes</CanCellStack>
 		<Mass>1.0</Mass>
-		<GUI_Bracket_Width>5</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 
 		<Build_Cost_Credits>1000</Build_Cost_Credits>
@@ -55,7 +54,7 @@
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>400</Tactical_Health>
 		<Damage>60</Damage>
-		<Stealth_Capable>No</Stealth_Capable>
+		
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<Armor_Type>Armor_Hero</Armor_Type>
 
@@ -210,8 +209,7 @@
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Loop_Idle_Anim_00>No</Loop_Idle_Anim_00>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
-		<GUI_Bracket_Width>5</GUI_Bracket_Width>
-		<GUI_Bracket_Height>0</GUI_Bracket_Height>
+
 		<GUI_Bracket_Size>0</GUI_Bracket_Size>
 
 		<Mouse_Collide_Override_Sphere_Radius>10.0</Mouse_Collide_Override_Sphere_Radius>
@@ -398,7 +396,7 @@
 		<SFXEvent_Health_Critical_Warning>Unit_Health_Critical_Emperor</SFXEvent_Health_Critical_Warning>
 		<Death_SFXEvent_Start_Die>Unit_Defeat_Emperor</Death_SFXEvent_Start_Die>
 
-		<Stealth_Capable>No</Stealth_Capable>
+		
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<CategoryMask>LandHero</CategoryMask>
 		<Ranking_In_Category>1</Ranking_In_Category>
@@ -856,7 +854,7 @@
 		<SFXEvent_Health_Critical_Warning>Unit_Health_Critical_Mara_Jade</SFXEvent_Health_Critical_Warning>
 		<Death_SFXEvent_Start_Die>Unit_Defeat_Mara_Jade</Death_SFXEvent_Start_Die>
 
-		<Stealth_Capable>No</Stealth_Capable>
+		
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<MovementClass>Infantry</MovementClass>
 		<OccupationStyle>1x1</OccupationStyle>
@@ -1128,7 +1126,7 @@
 		<Affiliation>Rebel</Affiliation>
 
 
-		<Stealth_Capable>No</Stealth_Capable>
+		
 		<Loop_Idle_Anim_00>No</Loop_Idle_Anim_00>
 		<CanCellStack>Yes</CanCellStack>
 		<Mass>1.0</Mass>
@@ -1352,7 +1350,7 @@
 		<Shield_Refresh_Rate>0</Shield_Refresh_Rate>
 		<Energy_Capacity>0</Energy_Capacity>
 		<Energy_Refresh_Rate>0</Energy_Refresh_Rate>
-		<Stealth_Capable>No</Stealth_Capable>
+		
 		<Blob_Shadow_Below_Detail_Level>3</Blob_Shadow_Below_Detail_Level>
 		<Blob_Shadow_Scale>10.0, 10.0</Blob_Shadow_Scale>
 		<Blob_Shadow_Bone_Name>B_Chest</Blob_Shadow_Bone_Name>
@@ -1612,7 +1610,7 @@
 		<Shield_Points>0</Shield_Points>
 		<Tactical_Health>500</Tactical_Health>
 		<Damage>100</Damage>
-		<Stealth_Capable>No</Stealth_Capable>
+		
 		<Victory_Relevant>Yes</Victory_Relevant>
 
 		<Armor_Type>Armor_Hero</Armor_Type>
@@ -1882,7 +1880,7 @@
 		<SFXEvent_Health_Critical_Warning>Unit_Health_Critical_Katarn</SFXEvent_Health_Critical_Warning>
 		<Death_SFXEvent_Start_Die>Unit_Defeat_Katarn</Death_SFXEvent_Start_Die>
 
-		<Stealth_Capable>No</Stealth_Capable>
+		
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<CategoryMask>LandHero</CategoryMask>
 		<Ranking_In_Category>3</Ranking_In_Category>
