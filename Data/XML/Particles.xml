@@ -658,7 +658,8 @@
 
 
 	<Particle Name="Splash_Wake_Lava">
-		<Land_Model_Name>p_splash_wake_lava.alo</Land_Model_Name>
+		<!-- <Land_Model_Name>p_splash_wake_lava.alo</Land_Model_Name> -->
+		<Land_Model_Name>p_lava_bubbles.alo</Land_Model_Name>
 		<Is_Decoration>Yes</Is_Decoration>
 		<Behavior>PARTICLE</Behavior>
 		<Particle_Lifetime_Frames>30</Particle_Lifetime_Frames>
