@@ -452,8 +452,8 @@
 	</Particle>
 
 	<Particle Name="Small_Dud">
-		<Land_Model_Name>p_explosion_small00_dud</Land_Model_Name>
-		<Space_Model_Name>p_explosion_small00_dud</Space_Model_Name>
+		<Land_Model_Name>p_explosion_small00_dud.alo</Land_Model_Name>
+		<Space_Model_Name>p_explosion_small00_dud.alo</Space_Model_Name>
 		<Scale_Factor>1.0</Scale_Factor>
 		<Is_Decoration>Yes</Is_Decoration>
 		<Behavior>PARTICLE</Behavior>
@@ -472,8 +472,8 @@
 	</Particle>
 
 	<Particle Name="Large_Dud">
-		<Land_Model_Name>p_explosion_big00_dud</Land_Model_Name>
-		<Space_Model_Name>p_explosion_big00_dud</Space_Model_Name>
+		<Land_Model_Name>p_explosion_big00_dud.alo</Land_Model_Name>
+		<Space_Model_Name>p_explosion_big00_dud.alo</Space_Model_Name>
 		<Scale_Factor>1.0</Scale_Factor>
 		<Is_Decoration>Yes</Is_Decoration>
 		<Behavior>PARTICLE</Behavior>
@@ -481,8 +481,8 @@
 	</Particle>
 
 	<Particle Name="Huge_Dud">
-		<Land_Model_Name>p_explosion_huge00_dud</Land_Model_Name>
-		<Space_Model_Name>p_explosion_huge00_dud</Space_Model_Name>
+		<Land_Model_Name>p_explosion_huge00_dud.alo</Land_Model_Name>
+		<Space_Model_Name>p_explosion_huge00_dud.alo</Space_Model_Name>
 		<Scale_Factor>1.0</Scale_Factor>
 		<Is_Decoration>Yes</Is_Decoration>
 		<Behavior>PARTICLE</Behavior>

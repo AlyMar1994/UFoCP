@@ -61,6 +61,10 @@ Interface Fixes:
 • Fixed an issue where the MC30c Frigate would not have custom ship monikers when brought into battle.  Someone at Petroglyph tried to assign it on the unit entry itself instead of the main game definitions. (BUG #1028)
 
 
+Model Fixes:
+• Fixed the small, large and huge "dud" projectile hit GFX for lasers (and turbo lasers), missiles and Consortium plasma mega-weapons not spawning when the engine detects an ineffective weapon hit against a target's armor.  The full list of affected projectiles are available on GitHub. (BUG #1029)
+
+
 Unit Fixes:
 • Fixed multiple issues with the Pyn'gani: Consortium Pyn'gani slaves wouldn't homogenize into groups, would randomly walk off outside of player control, accidentally used the Gungan slave unit template, and were considered indigenous units (they are normal slave units instead).  Indigenous Pyn'gani wouldn't properly spawn as homogenized groups, nor had a proper unit structure setup. (BUG #1000)
 
