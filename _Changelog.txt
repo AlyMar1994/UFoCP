@@ -56,6 +56,16 @@ HOUSEKEEPING:
 ======
 
 
+Balance Changes:
+• Rogue Squadron has recieved further adjustments to make them less impossible to kill when controlled by a skilled player.  Their unit templates have been recreated, basing off of Red Squadron instead of trying to improve the default X-wing squadron: (BUG #417)
+•• Wedge now acts like Luke (semi-autonomous, more erratic movement that can reposition faster);
+•• Wedge now redirects all damage to his wingmen until he's the last one left;
+•• Locking S-Foils is now 5% faster than normal X-wings (instead of 10%);
+•• Locking S-Foils increases weapon firing delay by 5.5x (instead of 5.0x);
+•• Health and shields modified to compensate;
+•• Restored Derek Klivian's death sfx.
+
+
 Interface Fixes:
 • Fixed the header text that noted what type of corruption a planet was corrupted with rendering behind the planet's encyclopedia box. (BUG #1025)
 • Fixed the header text that noted the base credit value of a planet rendering behind the planet's encyclopedia box. (BUG #1026)
