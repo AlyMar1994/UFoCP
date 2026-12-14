@@ -9,7 +9,7 @@
 	<!-- Rogue Leader: Wedge Antilles -->
 	<UniqueUnit Name="Wedge_XWing_Rogue">
 		<Text_ID>TEXT_UNIT_WEDGE_01_XWING</Text_ID>
-		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_ELITE_FIGHTER</Encyclopedia_Unit_Class>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_HERO_MAJOR</Encyclopedia_Unit_Class>
 		<Encyclopedia_Text>TEXT_ENCYCLOPEDIA_ROGUE_SQUADRON</Encyclopedia_Text>
 		<Encyclopedia_Good_Against>TIE_Fighter TIE_Bomber Death_Star_II</Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To>Interdictor_Cruiser Tartan_Patrol_Cruiser Crusader_Gunship</Encyclopedia_Vulnerable_To>
@@ -278,22 +278,6 @@
 				<SFXEvent_GUI_Unit_Ability_Deactivated>Unit_Ability_Off_Wedge_Rogue</SFXEvent_GUI_Unit_Ability_Deactivated>
 			</Unit_Ability>
 		</Unit_Abilities_Data>
-
-		<Abilities SubObjectList="Yes">
-			<Combat_Bonus_Ability Name="Wedge_Combat_Bonus">
-				<Activation_Style>Space_Automatic</Activation_Style>
-				<Unit_Strength_Category>Fighter | Bomber</Unit_Strength_Category>
-				<Applicable_Unit_Categories>Fighter | Bomber</Applicable_Unit_Categories>
-				<Applicable_Unit_Types />
-				<Health_Bonus_Percentage>0.25</Health_Bonus_Percentage>
-				<Damage_Bonus_Percentage>0.0</Damage_Bonus_Percentage>
-				<Energy_Pool_Bonus_Percentage>0.0</Energy_Pool_Bonus_Percentage>
-				<Shield_Bonus_Percentage>0.0</Shield_Bonus_Percentage>
-				<Defense_Bonus_Percentage>0.0</Defense_Bonus_Percentage>
-				<Movement_Speed_Bonus_Percentage>0.0</Movement_Speed_Bonus_Percentage>
-				<Stacking_Category>0</Stacking_Category>
-			</Combat_Bonus_Ability>
-		</Abilities>
 	</UniqueUnit>
 
 	<!-- Rogue Four: Derek Klivian -->
