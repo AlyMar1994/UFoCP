@@ -80,6 +80,7 @@ Model Fixes:
 
 Unit Fixes:
 • Fixed multiple issues with the Pyn'gani: Consortium Pyn'gani slaves wouldn't homogenize into groups, would randomly walk off outside of player control, accidentally used the Gungan slave unit template, and were considered indigenous units (they are normal slave units instead).  Indigenous Pyn'gani wouldn't properly spawn as homogenized groups, nor had a proper unit structure setup. (BUG #1000)
+• Fixed Red 5 - Luke Skywalker not hyperspacing into battle, and instead just appearing as if he was already there. (BUG #1031)
 
 
 

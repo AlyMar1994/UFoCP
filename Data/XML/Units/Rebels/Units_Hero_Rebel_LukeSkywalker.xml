@@ -328,6 +328,10 @@
 		<Is_Bomber>No</Is_Bomber>
 		<Squadron_Capacity>0</Squadron_Capacity>
 
+		<Ship_Class>fighter</Ship_Class> <!-- AM1994 (12-13-26): For some god forsaken reason, without this tag, Luke doesn't hyperspace into battles. -->
+		<Property_Flags>SmallShip</Property_Flags>
+		<Targeting_Priority_Set>Fighter</Targeting_Priority_Set>
+
 		<Damage>12</Damage>
 		<Damage_Type>Damage_Fighter</Damage_Type>
 		<Projectile_Damage>10.0</Projectile_Damage>
