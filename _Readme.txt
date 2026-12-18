@@ -36,6 +36,7 @@ Modeling:
 
 • galyana
 	I_Main_Hero_Frame_Empire - Fixed enemy hero interface bar mesh.
+	NV_IPV1 - Fixed IPV-1 texture assignment.
 	NV_PSkiff_Underworld - Fixed Consortium Pirate Skiff mesh.
 	NV_SwampSpeeder_U - Fixed shadow mesh (v2.1.0+).
 	RB_Station_03_HP03_IC - Fixed Rebel lv.3 station ion cannon tower mesh.
