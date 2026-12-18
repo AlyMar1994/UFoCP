@@ -49,6 +49,10 @@ There are changes to the game's master text directory this update!  Check "_Chan
 
 UFCP:
 ======
+UFCP FIXES:
+• Fix the Crusader-class Gunship's normal map texture not being corrected to account for perspective distortion as a part of its new team coloring texture. (BUG #479)
+
+
 HOUSEKEEPING:
 • By default, the indigenous Pyn'gani were set to Hostile instead of being allied to the Rebels (as intended in the game's master text definition), and their spawn house didn't add the proper allied objective for the Rebels.  This is purely a modder's resource change - there are no forward-facing changes unless they are modded into normal Polus. (BUG #1000)
 • Similarly to how it was done in v2.1.0, various unused setting tags have been excised from the game's files to ease editing.  These tags can be viewed on GitHub, in the "_BrokenTags.txt" file.  In addition, various duplicated tags in object entries have been excised. (No forward-facing changes.)
