@@ -50,8 +50,8 @@ There are changes to the game's master text directory this update!  Check "_Chan
 UFCP:
 ======
 UFCP FIXES:
-• Fix the IPV-1 Patrol Craft using its bump map as a glossiness/shininess texture instead of normal mapping. (Thanks, galyana!)
-• Fix the Crusader-class Gunship's normal map texture not being corrected to account for perspective distortion as a part of its new team coloring texture. (BUG #479)
+• Fixed the IPV-1 Patrol Craft using its bump map as a glossiness/shininess texture instead of as normal mapping. (Thanks, galyana!)
+• Fixed the Crusader-class Gunship's normal mapping not being corrected to account for perspective distortion as a part of its new team coloring texture. (BUG #479)
 
 
 ENHANCEMENTS:
@@ -59,26 +59,26 @@ ENHANCEMENTS:
 
 
 HOUSEKEEPING:
-• By default, the indigenous Pyn'gani were set to Hostile instead of being allied to the Rebels (as intended in the game's master text definition), and their spawn house didn't add the proper allied objective for the Rebels.  This is purely a modder's resource change - there are no forward-facing changes unless they are modded into normal Polus. (BUG #1000)
-• Similarly to how it was done in v2.1.0, various unused setting tags have been excised from the game's files to ease editing.  These tags can be viewed on GitHub, in the "_BrokenTags.txt" file.  In addition, various duplicated tags in object entries have been excised. (No forward-facing changes.)
+• Fixed the indigenous Pyn'gani, by default, were set to Hostile instead of being allied to the Rebels as intended in the game's master text definition, and their spawn house didn't add the proper allied objective for the Rebels.  This is purely a modder's resource change - there are no forward-facing changes unless they are modded into Galactic Conquest. (BUG #1000)
+• Similar to v2.1.0, various unused setting tags have been excised from the game's files to ease editing.  These tags can be viewed on GitHub, in the "_BrokenTags.txt" file.  In addition, various duplicated tags in object entries have been excised. (No forward-facing changes.)
 • Various particle effects have had internal definition errors fixed.  It is unknown if these have an effect on in-game visuals, but it's good to have these fixed. (BUG #1030)
 ======
 
 
 Balance Changes:
-• Rogue Squadron has recieved further adjustments to make them less impossible to kill when controlled by a skilled player.  Their unit templates have been recreated, basing off of Red Squadron instead of trying to improve the default X-wing squadron: (BUG #417)
+• Rogue Squadron has recieved further adjustments to make them a little more well-balanced.  Their unit templates have been redone and based of off of Red Squadron (instead of trying to improve the default X-wing squadron): (BUG #417)
 •• Wedge now acts like Luke (semi-autonomous, more erratic movement that can reposition faster);
 •• Wedge now redirects all damage to his wingmen until he's the last one left;
-•• Locking S-Foils is now 5% faster than normal X-wings (instead of 10%);
-•• Locking S-Foils increases weapon firing delay by 5.5x (instead of 5.0x);
+•• Lock S-Foils is now 5% faster than normal X-wings (instead of 10%);
+•• Lock S-Foils increases weapon firing delay by 5.5x (instead of 5.0x);
 •• Health and shields modified to compensate;
-•• Restored Derek Klivian's death sfx.
+•• Also restored Derek Klivian's death sfx.
 
 
 Interface Fixes:
 • Fixed the header text that noted what type of corruption a planet was corrupted with rendering behind the planet's encyclopedia box. (BUG #1025)
 • Fixed the header text that noted the base credit value of a planet rendering behind the planet's encyclopedia box. (BUG #1026)
-• Fixed an issue where the MC30c Frigate would not have custom ship monikers when brought into battle.  Someone at Petroglyph tried to assign it on the unit entry itself instead of the main game definitions. (BUG #1028)
+• Fixed an issue where the MC30c Frigate would not have custom ship monikers when brought into battle.  The monikers were defined on the unit entry rather than in the game's main settings definition. (BUG #1028)
 • Fixed Red, Black, and Rogue Squadron's squadron tooltip indicator notating they were "Elite Fighter" and "Major Hero" instead of "Fighter Squadron" as was introduced in FoC. (BUG #1032)
 
 
