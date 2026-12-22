@@ -45,6 +45,7 @@ Modeling:
 	RV_XWing + PTE_XWing, RV_Rogue_Squad - Fixed X-wing engine particle meshes.
 	UB_Barracks - Fixed Consortium Barracks spawn bone.
 	UB_Droidworks - Fixed Consortium Droidworks spawn bones.
+	UB_XX_Station - Fixed Consortium space station meshes having irregular collision. (v2.5.0+)
 	UV_CanderousAssaultTank - Fixed/added Canderous Assault Tanks animations, collision and mesh (v2.1.0+).
 	UV_CrusaderClassCorvette + PE_CrusaderEngines - Fixed Crusader-class engine particles.
 	UV_KedalbeBattleship + UV_KedalbeBattleship_HP_E_00/01 - Fixed Keldabe-class engine particles.
@@ -59,7 +60,7 @@ Modeling:
 • theshyshallot
 	NV_SwampSpeeder_U - Fixed Consortium swamp speeder meshes (pre v2.1.0).
 	RB/UB_TLTower - Fixed red muzzle flashes for Consortium & Rebel turbolaser tower models.
-	UB_XX_Station - Fixed Consortium space station meshes having irregular collision.
+	UB_XX_Station - Fixed Consortium space station meshes having irregular collision (pre v2.5.0).
 	UV_CanderousAssaultTank - Fixed Canderous Assault Tank shadow mesh/collision box (pre v2.1.0).
 
 

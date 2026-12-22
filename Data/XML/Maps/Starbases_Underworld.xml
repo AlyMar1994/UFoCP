@@ -108,7 +108,7 @@
 		<Custom_Soft_Footprint_Radius>300</Custom_Soft_Footprint_Radius>
 		<Space_Obstacle_Offset>0 0 0</Space_Obstacle_Offset>
 		<Space_Layer>StaticObject</Space_Layer>
-		<Layer_Z_Adjust>-650.0</Layer_Z_Adjust>
+		<Layer_Z_Adjust>-400.0</Layer_Z_Adjust>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Visible_On_Radar_When_Fogged>True</Visible_On_Radar_When_Fogged>
 		<Radar_Icon_Size>0.12 0.12</Radar_Icon_Size>
@@ -126,7 +126,7 @@
 		<Text_ID>TEXT_REBEL_STAR_BASE_1</Text_ID>
 		<Space_Model_Name>UB_01_STATION_D.ALO</Space_Model_Name>
 		<Death_SFXEvent_Start_Die>Unit_Star_Destroyer_Death_SFX</Death_SFXEvent_Start_Die>
-		<Layer_Z_Adjust>-330.0</Layer_Z_Adjust>
+		<Layer_Z_Adjust>-400.0</Layer_Z_Adjust>
 		<CategoryMask>None</CategoryMask>
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 		<Death_Persistence_Duration>0</Death_Persistence_Duration>
@@ -246,7 +246,7 @@
 		<Custom_Soft_Footprint_Radius>450</Custom_Soft_Footprint_Radius>
 		<Space_Obstacle_Offset>0 0 0</Space_Obstacle_Offset>
 		<Space_Layer>StaticObject</Space_Layer>
-		<Layer_Z_Adjust>-330.0</Layer_Z_Adjust>
+		<Layer_Z_Adjust>-400.0</Layer_Z_Adjust>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Visible_On_Radar_When_Fogged>True</Visible_On_Radar_When_Fogged>
 		<Radar_Icon_Name>i_radar_station1_u.tga</Radar_Icon_Name>
@@ -262,7 +262,7 @@
 		<Text_ID>TEXT_REBEL_STAR_BASE_2</Text_ID>
 		<Space_Model_Name>UB_02_STATION_D.ALO</Space_Model_Name>
 		<Death_SFXEvent_Start_Die>Unit_Star_Destroyer_Death_SFX</Death_SFXEvent_Start_Die>
-		<Layer_Z_Adjust>-330.0</Layer_Z_Adjust>
+		<Layer_Z_Adjust>-400.0</Layer_Z_Adjust>
 		<CategoryMask>None</CategoryMask>
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 		<Death_Persistence_Duration>0</Death_Persistence_Duration>
@@ -392,7 +392,7 @@
 		<Custom_Soft_Footprint_Radius>450</Custom_Soft_Footprint_Radius>
 		<Space_Obstacle_Offset>0 0 0</Space_Obstacle_Offset>
 		<Space_Layer>StaticObject</Space_Layer>
-		<Layer_Z_Adjust>-330.0</Layer_Z_Adjust>
+		<Layer_Z_Adjust>-400.0</Layer_Z_Adjust>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Visible_On_Radar_When_Fogged>True</Visible_On_Radar_When_Fogged>
 		<Radar_Icon_Name>i_radar_station1_u.tga</Radar_Icon_Name>
@@ -409,7 +409,7 @@
 		<Text_ID>TEXT_REBEL_STAR_BASE_3</Text_ID>
 		<Space_Model_Name>UB_03_STATION_D.ALO</Space_Model_Name>
 		<Death_SFXEvent_Start_Die>Unit_Star_Destroyer_Death_SFX</Death_SFXEvent_Start_Die>
-		<Layer_Z_Adjust>-330.0</Layer_Z_Adjust>
+		<Layer_Z_Adjust>-400.0</Layer_Z_Adjust>
 		<CategoryMask>None</CategoryMask>
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 		<Death_Persistence_Duration>0</Death_Persistence_Duration>
@@ -557,7 +557,7 @@
 		<Radar_Icon_Name>i_radar_station4_u.tga</Radar_Icon_Name>
 		<Radar_Icon_Size>0.12 0.12</Radar_Icon_Size>
 		<Space_Layer>StaticObject</Space_Layer>
-		<Layer_Z_Adjust>-330.0</Layer_Z_Adjust>
+		<Layer_Z_Adjust>-400.0</Layer_Z_Adjust>
 		<Score_Cost_Credits>12000</Score_Cost_Credits>
 
 		<Retreat_Self_Destruct_Explosion>Self_Destruct_Star_Base_Level_4_Rebel</Retreat_Self_Destruct_Explosion>
@@ -570,7 +570,7 @@
 		<Text_ID>TEXT_REBEL_STAR_BASE_4</Text_ID>
 		<Space_Model_Name>UB_04_STATION_D.ALO</Space_Model_Name>
 		<Death_SFXEvent_Start_Die>Unit_Star_Destroyer_Death_SFX</Death_SFXEvent_Start_Die>
-		<Layer_Z_Adjust>-330.0</Layer_Z_Adjust>
+		<Layer_Z_Adjust>-400.0</Layer_Z_Adjust>
 		<CategoryMask>None</CategoryMask>
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 		<Death_Persistence_Duration>0</Death_Persistence_Duration>
@@ -718,7 +718,7 @@
 		<Custom_Soft_Footprint_Radius>550</Custom_Soft_Footprint_Radius>
 		<Space_Obstacle_Offset>0 0 0</Space_Obstacle_Offset>
 		<Space_Layer>StaticObject</Space_Layer>
-		<Layer_Z_Adjust>-330.0</Layer_Z_Adjust>
+		<Layer_Z_Adjust>-400.0</Layer_Z_Adjust>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 		<Visible_On_Radar_When_Fogged>True</Visible_On_Radar_When_Fogged>
 		<Radar_Icon_Name>i_radar_station5_u.tga</Radar_Icon_Name>
@@ -735,7 +735,7 @@
 		<Text_ID>TEXT_REBEL_STAR_BASE_5</Text_ID>
 		<Space_Model_Name>UB_05_STATION_D.ALO</Space_Model_Name>
 		<Death_SFXEvent_Start_Die>Unit_Star_Destroyer_Death_SFX</Death_SFXEvent_Start_Die>
-		<Layer_Z_Adjust>-330.0</Layer_Z_Adjust>
+		<Layer_Z_Adjust>-400.0</Layer_Z_Adjust>
 		<CategoryMask>None</CategoryMask>
 		<Remove_Upon_Death>True</Remove_Upon_Death>
 		<Death_Persistence_Duration>0</Death_Persistence_Duration>
