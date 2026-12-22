@@ -52,7 +52,7 @@ UFCP:
 UFCP FIXES:
 • Fixed the IPV-1 Patrol Craft using its bump map as a glossiness/shininess texture instead of as normal mapping. (Thanks, galyana!)
 • Fixed the Crusader-class Gunship's normal mapping not being corrected to account for perspective distortion as a part of its new team coloring texture. (BUG #479)
-• Fixed various collision boundry issues with the Consortium space station's new meshes. (Thanks, galyana!) (BUG #16)
+• Fixed various collision boundry issues with the Consortium space station's new meshes.  In addition, a handful of issues where the Lv. 2 - 5 stations were 300 units higher than the Lv. 1 station. (Thanks, galyana!) (BUG #16)
 
 
 ENHANCEMENTS:
