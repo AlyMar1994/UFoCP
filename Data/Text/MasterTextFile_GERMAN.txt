@@ -725,8 +725,8 @@ TEXT_CAMPAIGN_SINGLE_CORRUPTION_TEST_EMPIRE,Taktischer Korruptionstest (Imperium
 TEXT_CAMPAIGN_SINGLE_CORRUPTION_TEST_REBEL,Taktischer Korruptionstest (Rebellen)
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_10A,Bedingungen:\n\nPlaneten: 10\nTechnologiestufe: 1\nCredits: 5.000\n\nBei dieser Kampagne gibt es zufällige Missionen, für deren Abschluss Belohnungen vergeben werden.
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_10A_FOC,Bedingungen:\n\nPlaneten: 10\nTechnologiestufe: 1\nCredits: 5.000
-TEXT_CAMPAIGN_SINGLE_DESCRIPTION_10B,Bedingungen:\n\nPlaneten: 10\nTechnologiestufe: 5\nCredits: 8.000\n\nBei dieser Kampagne gibt es zufällige Missionen, für deren Abschluss Belohnungen vergeben werden.
-TEXT_CAMPAIGN_SINGLE_DESCRIPTION_10B_FOC,Bedingungen:\n\nPlaneten: 10\nTechnologiestufe: 5\nCredits: 8.000
+TEXT_CAMPAIGN_SINGLE_DESCRIPTION_10B,Bedingungen:\n\nPlaneten: 10\nTechnologiestufe: 5\nCredits Rebellen: 8.000\nCredits Imperium: 30.000\n\nBei dieser Kampagne gibt es zufällige Missionen, für deren Abschluss Belohnungen vergeben werden.
+TEXT_CAMPAIGN_SINGLE_DESCRIPTION_10B_FOC,Bedingungen:\n\nPlaneten: 10\nTechnologiestufe: 5\nCredits Rebellen: 8.000\nCredits Imperium: 30.000
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_12,Bedingungen:\n\nPlaneten: 12\nTechnologiestufe: 4\nCredits: 12.000
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_12_EAW,Bedingungen:\n\nPlaneten: 12\nTechnologiestufe: 4\nCredits: 12.000\n\nBei dieser Kampagne gibt es zufällige Missionen, für deren Abschluss Belohnungen vergeben werden.
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_15,Bedingungen:\n\nPlaneten: 15\nTechnologiestufe: 3\nCredits Rebellen: 8.000\nCredits Imperium: 15.000\n\nBei dieser Kampagne gibt es zufällige Missionen, für deren Abschluss Belohnungen vergeben werden.
@@ -750,8 +750,8 @@ TEXT_CAMPAIGN_SINGLE_DESCRIPTION_44,Bedingungen:\n\nPlaneten: 43\nTechnologiestu
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_44_FOC,Bedingungen:\n\nPlaneten: 43\nTechnologiestufe: 3\nCredits: 10.000
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_50,Bedingungen:\n\nPlaneten: 21\nTechnologiestufe: 1\nCredits: 8.000\n\nBei dieser Kampagne gibt es zufällige Missionen, für deren Abschluss Belohnungen vergeben werden.
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_50_FOC,Bedingungen:\n\nPlaneten: 21\nTechnologiestufe: 1\nCredits: 8.000
-TEXT_CAMPAIGN_SINGLE_DESCRIPTION_56,Bedingungen:\n\nPlaneten: 55\nTechnologiestufe: 2\nCredits: 8.000
-TEXT_CAMPAIGN_SINGLE_DESCRIPTION_56_EAW,Bedingungen:\n\nPlaneten: 55\nTechnologiestufe: 2\nCredits: 8.000\n\nBei dieser Kampagne gibt es zufällige Missionen, für deren Abschluss Belohnungen vergeben werden.
+TEXT_CAMPAIGN_SINGLE_DESCRIPTION_56,Bedingungen:\n\nPlaneten: 55\nTechnologiestufe: 2\nCredits: 8.000\nCredits Imperium: 30.000
+TEXT_CAMPAIGN_SINGLE_DESCRIPTION_56_EAW,Bedingungen:\n\nPlaneten: 55\nTechnologiestufe: 2\nCredits: 8.000\nCredits Imperium: 30.000\n\nBei dieser Kampagne gibt es zufällige Missionen, für deren Abschluss Belohnungen vergeben werden.
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_60,Bedingungen:\n\nPlaneten: 8\nTechnologiestufe: 3\nCredits: 20.000\n\nBei dieser Kampagne gibt es zufällige Missionen, für deren Abschluss Belohnungen vergeben werden.
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_60_FOC,Bedingungen:\n\nPlaneten: 8\nTechnologiestufe: 3\nCredits: 20.000
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_CORRUPTION_TEST,Enthält alle Planeten mit taktischen Korruptionseinsätzen.

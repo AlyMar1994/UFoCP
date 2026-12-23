@@ -54,6 +54,7 @@ UFCP FIXES:
 • Fixed the Crusader-class Gunship's normal mapping not being corrected to account for perspective distortion as a part of its new team coloring texture. (BUG #479)
 • Fixed various collision boundry issues with the Consortium space station's new meshes.  In addition, a handful of issues where the Lv. 2 - 5 stations were 300 units higher than the Lv. 1 station have been fixed, along with oddities regarding where the hardpoints could fire at. (Thanks, galyana!) (BUG #16)
 • Fixed missing mesh smoothing on the improved Crusader Gunship model. (Thanks, galyana!) (BUG #1036)
+• Fixed various issues where some of the Galactic Conquests wouldn't start certain factions with the correct settings or credits.  Also correct the descriptions of "Equal Footing" and "Alderaan's Demise" to notate that the Empire DOES start with 30k credits, unlike the Rebels. (BUG #1036)
 
 
 ENHANCEMENTS:

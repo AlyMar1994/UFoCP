@@ -725,8 +725,8 @@ TEXT_CAMPAIGN_SINGLE_CORRUPTION_TEST_EMPIRE,Test Corruption tactique (Empire)
 TEXT_CAMPAIGN_SINGLE_CORRUPTION_TEST_REBEL,Test Corruption tactique Rebelles)
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_10A,Conditions :\n\nPlanètes : 10\nNiveau tech. : 1\nCrédits : 5000\nCette campagne propose des missions aléatoires qui rapportent des récompenses une fois accomplies.
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_10A_FOC,Conditions :\n\nPlanètes : 10\nNiveau tech. : 1\nCrédits : 5000
-TEXT_CAMPAIGN_SINGLE_DESCRIPTION_10B,Conditions :\n\nPlanètes : 10\nNiveau tech. : 5\nCrédits : 8000\nCette campagne propose des missions aléatoires qui rapportent des récompenses une fois accomplies.
-TEXT_CAMPAIGN_SINGLE_DESCRIPTION_10B_FOC,Conditions :\n\nPlanètes : 10\nNiveau tech. : 5\nCrédits : 8000
+TEXT_CAMPAIGN_SINGLE_DESCRIPTION_10B,Conditions :\n\nPlanètes : 10\nNiveau tech. : 5\nCrédits Rebelles : 8000\nCrédits Empire : 30000\nCette campagne propose des missions aléatoires qui rapportent des récompenses une fois accomplies.
+TEXT_CAMPAIGN_SINGLE_DESCRIPTION_10B_FOC,Conditions :\n\nPlanètes : 10\nNiveau tech. : 5\nCrédits Rebelles : 8000\nCrédits Empire : 30000
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_12,Conditions :\n\nPlanètes : 12\nNiveau tech. : 3\nCrédits : 12000
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_12_EAW,Conditions :\n\nPlanètes : 12\nNiveau tech. : 3\nCrédits : 12000\nCette campagne propose des missions aléatoires qui rapportent des récompenses une fois accomplies.
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_15,Conditions :\n\nPlanètes : 15\nNiveau tech. : 3\nCrédits Rebelles : 8000\nCrédits Empire : 15000\nCette campagne propose des missions aléatoires qui rapportent des récompenses une fois accomplies.
@@ -750,8 +750,8 @@ TEXT_CAMPAIGN_SINGLE_DESCRIPTION_44,Conditions :\n\nPlanètes : 43\nNiveau tech.
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_44_FOC,Conditions :\n\nPlanètes : 43\nNiveau tech. : 3\nCrédits : 10000
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_50,Conditions :\n\nPlanètes : 21\nNiveau tech. : 1\nCrédits : 8000\nCette campagne propose des missions aléatoires qui rapportent des récompenses une fois accomplies.
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_50_FOC,Conditions :\n\nPlanètes : 21\nNiveau tech. : 1\nCrédits : 8000
-TEXT_CAMPAIGN_SINGLE_DESCRIPTION_56,Conditions :\n\nPlanètes : 55\nNiveau tech. : 2\nCrédits : 8000
-TEXT_CAMPAIGN_SINGLE_DESCRIPTION_56_EAW,Conditions :\n\nPlanètes : 55\nNiveau tech. : 2\nCrédits : 8000\nCette campagne propose des missions aléatoires qui rapportent des récompenses une fois accomplies.
+TEXT_CAMPAIGN_SINGLE_DESCRIPTION_56,Conditions :\n\nPlanètes : 55\nNiveau tech. : 2\nCrédits : 8000\nCrédits Empire : 30000
+TEXT_CAMPAIGN_SINGLE_DESCRIPTION_56_EAW,Conditions :\n\nPlanètes : 55\nNiveau tech. : 2\nCrédits : 8000\nCrédits Empire : 30000\nCette campagne propose des missions aléatoires qui rapportent des récompenses une fois accomplies.
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_60,Conditions :\n\nPlanètes : 8\nNiveau tech. : 3\nCrédits : 20000\nCette campagne propose des missions aléatoires qui rapportent des récompenses une fois accomplies.
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_60_FOC,Conditions :\n\nPlanètes : 8\nNiveau tech. : 3\nCrédits : 20000
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_CORRUPTION_TEST,Contient toutes les planètes avec les missions de corruption tactique.

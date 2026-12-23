@@ -56,6 +56,46 @@ Renames:
 • TEXT_BESPIN_PIRACY_OBJECTIVE_01: (BUG #1009)
 	-- ENG: Activate the Interdictor at the Designated Location. --> Activate the Interdictor at the designated location.
 
+• TEXT_CAMPAIGN_SINGLE_DESCRIPTION_10B: (BUG #1038)
+	-- ENG: Conditions:\n\nPlanets: 10\nTech Level: 5\nCredits: 8,000\n\nThis campaign uses random Story Events that distribute rewards upon completion. --> Conditions:\n\nPlanets: 10\nTech Level: 5\nRebel Credits: 8,000\nEmpire Credits: 30,000\n\nThis campaign uses random Story Events that distribute rewards upon completion.
+	-- FRA: Conditions :\n\nPlanètes : 10\nNiveau tech. : 5\nCrédits : 8000\nCette campagne propose des missions aléatoires qui rapportent des récompenses une fois accomplies. --> Conditions :\n\nPlanètes : 10\nNiveau tech. : 5\nCrédits Rebelles : 8000\nCrédits Empire : 30000\nCette campagne propose des missions aléatoires qui rapportent des récompenses une fois accomplies.
+	-- GER: Bedingungen:\n\nPlaneten: 10\nTechnologiestufe: 5\nCredits: 8.000\n\nBei dieser Kampagne gibt es zufällige Missionen, für deren Abschluss Belohnungen vergeben werden. --> Bedingungen:\n\nPlaneten: 10\nTechnologiestufe: 5\nCredits Rebellen: 8.000\nCredits Imperium: 30.000\n\nBei dieser Kampagne gibt es zufällige Missionen, für deren Abschluss Belohnungen vergeben werden.
+	-- ITA: Condizioni:\n\nPianeti: 10\nLivello tecnologico: 5\nCrediti: 8.000\nQuesta campagna prevede missioni casuali che assegnano ricompense una volta completate. --> Condizioni:\n\nPianeti: 10\nLivello tecnologico: 5\nCrediti Ribelli: 8.000\nCrediti Impero: 30.000\nQuesta campagna prevede missioni casuali che assegnano ricompense una volta completate.
+	-- JAP: コンディション: \n\n惑星: 10\n技術レベル: 5\nクレジット: 8,000\n\nこのキャンペーンでは、 クリアすると報酬がもらえるランダムミッションを採用しています。 --> コンディション: \n\n惑星: 10\n技術レベル: 5\n反乱軍のクレジット: 8,000\n帝国のクレジット: 30,000\n\nこのキャンペーンでは、 クリアすると報酬がもらえるランダムミッションを採用しています。
+	-- POL: Warunki:\n\nPlanety: 10\nPoz. technologiczny: 5\nKredyty: 8,000\n\nW tej kampanii wykorzystuje się losowe misje, za których ukończenie przyznawane są nagrody. --> Warunki:\n\nPlanety: 10\nPoz. technologiczny: 5\nKredyty Sojuszu: 8,000\nKredyty Imperium: 30,000\n\nW tej kampanii wykorzystuje się losowe misje, za których ukończenie przyznawane są nagrody.
+	-- RUS: Условия:\n\nПланет: 10\nТехнический уровень: 5\nДеньги: 8 000\n\nВ этой кампании используются случайные задания, за выполнение которых выдаются награды. --> Условия:\n\nПланет: 10\nТехнический уровень: 5\nДеньги повстанцев: 8 000\nДеньги Империи: 30 000\n\nВ этой кампании используются случайные задания, за выполнение которых выдаются награды.
+	-- SPA: Condiciones:\n\nPlanetas: 10\nNivel tecnológico: 5\nCréditos: 8.000\n\nEsta campaña utiliza misiones aleatorias que otorgan recompensas al completarlas. --> Condiciones:\n\nPlanetas: 10\nNivel tecnológico: 5\nCréditos rebeldes: 8.000\nCréditos imperiales: 30.000\n\nEsta campaña utiliza misiones aleatorias que otorgan recompensas al completarlas.
+
+• TEXT_CAMPAIGN_SINGLE_DESCRIPTION_10B_FOC: (BUG #1038)
+	-- ENG: Conditions:\n\nPlanets: 10\nTech Level: 5\nCredits: 8,000 --> Conditions:\n\nPlanets: 10\nTech Level: 5\nRebel Credits: 8,000\nEmpire Credits: 30,000
+	-- FRA: Conditions :\n\nPlanètes : 10\nNiveau tech. : 5\nCrédits : 8000 --> Conditions :\n\nPlanètes : 10\nNiveau tech. : 5\nCrédits Rebelles : 8000\nCrédits Empire : 30000
+	-- GER: Bedingungen:\n\nPlaneten: 10\nTechnologiestufe: 5\nCredits: 8.000 --> Bedingungen:\n\nPlaneten: 10\nTechnologiestufe: 5\nCredits Rebellen: 8.000\nCredits Imperium: 30.000
+	-- ITA: Condizioni:\n\nPianeti: 10\nLivello tecnologico: 5\nCrediti: 8.000 --> Condizioni:\n\nPianeti: 10\nLivello tecnologico: 5\nCrediti Ribelli: 8.000\nCrediti Impero: 30.000
+	-- JAP: コンディション: \n\n惑星: 10\n技術レベル: 5\nクレジット: 8,000 --> コンディション: \n\n惑星: 10\n技術レベル: 5\n反乱軍のクレジット: 8,000\n帝国のクレジット: 30,000
+	-- POL: Warunki:\n\nPlanety: 10\nPoz. technologiczny: 5\nKredyty: 8,000 --> Warunki:\n\nPlanety: 10\nPoz. technologiczny: 5\nKredyty Sojuszu: 8,000\nKredyty Imperium: 30,000
+	-- RUS: Условия:\n\nПланет: 10\nТехнический уровень: 5\nДеньги: 8 000 --> Условия:\n\nПланет: 10\nТехнический уровень: 5\nДеньги повстанцев: 8 000\nДеньги Империи: 30 000
+	-- SPA: Condiciones:\n\nPlanetas: 10\nNivel tecnológico: 5\nCréditos: 8.000 --> Condiciones:\n\nPlanetas: 10\nNivel tecnológico: 5\nCréditos rebeldes: 8.000\nCréditos imperiales: 30.000
+
+• TEXT_CAMPAIGN_SINGLE_DESCRIPTION_56: (BUG #1038)
+	-- ENG: Conditions:\n\nPlanets: 55\nTech Level: 2\nCredits: 8,000 --> Conditions:\n\nPlanets: 55\nTech Level: 2\nCredits: 8,000\nEmpire Credits: 30,000
+	-- FRA: Conditions :\n\nPlanètes : 55\nNiveau tech. : 2\nCrédits : 8000 --> Conditions :\n\nPlanètes : 55\nNiveau tech. : 2\nCrédits : 8000\nCrédits Empire : 30000
+	-- GER: Bedingungen:\n\nPlaneten: 55\nTechnologiestufe: 2\nCredits: 8.000 --> Bedingungen:\n\nPlaneten: 55\nTechnologiestufe: 2\nCredits: 8.000\nCredits Imperium: 30.000
+	-- ITA: Condizioni:\n\nPianeti: 55\nLivello tecnologico: 2\nCrediti: 8.000 --> Condizioni:\n\nPianeti: 55\nLivello tecnologico: 2\nCrediti: 8.000\nCrediti Impero: 30.000
+	-- JAP: コンディション: \n\n惑星: 55\n技術レベル: 2\nクレジット: 8,000 --> コンディション: \n\n惑星: 55\n技術レベル: 2\nクレジット: 8,000\n帝国のクレジット: 30,000
+	-- POL: Warunki:\n\nPlanety: 55\nPoz. technologiczny: 2\nKredyty: 8,000 --> Warunki:\n\nPlanety: 55\nPoz. technologiczny: 2\nKredyty: 8,000\nKredyty Imperium: 30,000
+	-- RUS: Условия:\n\nПланет: 55\nТехнический уровень: 2\nДеньги: 8 000 --> Условия:\n\nПланет: 55\nТехнический уровень: 2\nДеньги: 8 000\nДеньги Империи: 30 000
+	-- SPA: Condiciones:\n\nPlanetas: 55\nNivel tecnológico: 2\nCréditos: 8.000 --> Condiciones:\n\nPlanetas: 55\nNivel tecnológico: 2\nCréditos: 8.000\nCréditos imperiales: 30.000
+
+• TEXT_CAMPAIGN_SINGLE_DESCRIPTION_56_EAW: (BUG #1038)
+	-- ENG: Conditions:\n\nPlanets: 55\nTech Level: 2\nCredits: 8,000\n\nThis campaign uses random Story Events that distribute rewards upon completion. --> Conditions:\n\nPlanets: 55\nTech Level: 2\nCredits: 8,000\nEmpire Credits: 30,000\n\nThis campaign uses random Story Events that distribute rewards upon completion.
+	-- FRA: Conditions :\n\nPlanètes : 55\nNiveau tech. : 2\nCrédits : 8000\nCette campagne propose des missions aléatoires qui rapportent des récompenses une fois accomplies. --> Conditions :\n\nPlanètes : 55\nNiveau tech. : 2\nCrédits : 8000\nCrédits Empire : 30000\nCette campagne propose des missions aléatoires qui rapportent des récompenses une fois accomplies.
+	-- GER: Bedingungen:\n\nPlaneten: 55\nTechnologiestufe: 2\nCredits: 8.000\n\nBei dieser Kampagne gibt es zufällige Missionen, für deren Abschluss Belohnungen vergeben werden. --> Bedingungen:\n\nPlaneten: 55\nTechnologiestufe: 2\nCredits: 8.000\nCredits Imperium: 30.000\n\nBei dieser Kampagne gibt es zufällige Missionen, für deren Abschluss Belohnungen vergeben werden.
+	-- ITA: Condizioni:\n\nPianeti: 55\nLivello tecnologico: 2\nCrediti: 8.000\nQuesta campagna prevede missioni casuali che assegnano ricompense una volta completate. --> Condizioni:\n\nPianeti: 55\nLivello tecnologico: 2\nCrediti: 8.000\nCrediti Impero: 30.000\nQuesta campagna prevede missioni casuali che assegnano ricompense una volta completate.
+	-- JAP: コンディション: \n\n惑星: 55\n技術レベル: 2\nクレジット: 8,000\n\nこのキャンペーンでは、 クリアすると報酬がもらえるランダムミッションを採用しています。 --> コンディション: \n\n惑星: 55\n技術レベル: 2\nクレジット: 8,000\n帝国のクレジット: 30,000\n\nこのキャンペーンでは、 クリアすると報酬がもらえるランダムミッションを採用しています。
+	-- POL: Warunki:\n\nPlanety: 55\nPoz. technologiczny: 2\nKredyty: 8,000\n\nW tej kampanii wykorzystuje się losowe misje, za których ukończenie przyznawane są nagrody. --> Warunki:\n\nPlanety: 55\nPoz. technologiczny: 2\nKredyty: 8,000\nKredyty Imperium: 30,000\n\nW tej kampanii wykorzystuje się losowe misje, za których ukończenie przyznawane są nagrody.
+	-- RUS: Условия:\n\nПланет: 55\nТехнический уровень: 2\nДеньги: 8 000\n\nВ этой кампании используются случайные задания, за выполнение которых выдаются награды. --> Условия:\n\nПланет: 55\nТехнический уровень: 2\nДеньги: 8 000\nДеньги Империи: 30 000\n\nВ этой кампании используются случайные задания, за выполнение которых выдаются награды.
+	-- SPA: Condiciones:\n\nPlanetas: 55\nNivel tecnológico: 2\nCréditos: 8.000\n\nEsta campaña utiliza misiones aleatorias que otorgan recompensas al completarlas. --> Condiciones:\n\nPlanetas: 55\nNivel tecnológico: 2\nCréditos: 8.000\nCréditos imperiales: 30.000\n\nEsta campaña utiliza misiones aleatorias que otorgan recompensas al completarlas.
+
 • TEXT_HONOGHR_INTIMIDATION_OBJECTIVE_00_STORY: (BUG #1010)
 	-- ENG: Destroy Imperial Fleet Commander Malinth. --> Eliminate Imperial Fleet Commander Malinth.
 

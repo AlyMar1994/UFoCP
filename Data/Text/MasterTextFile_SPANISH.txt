@@ -725,8 +725,8 @@ TEXT_CAMPAIGN_SINGLE_CORRUPTION_TEST_EMPIRE,Prueba de corrupción táctica (Impe
 TEXT_CAMPAIGN_SINGLE_CORRUPTION_TEST_REBEL,Prueba de corrupción táctica (Rebelión)
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_10A,Condiciones:\n\nPlanetas: 10\nNivel tecnológico: 1\nCréditos: 5.000\n\nEsta campaña utiliza misiones aleatorias que otorgan recompensas al completarlas.
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_10A_FOC,Condiciones:\n\nPlanetas: 10\nNivel tecnológico: 1\nCréditos: 5.000
-TEXT_CAMPAIGN_SINGLE_DESCRIPTION_10B,Condiciones:\n\nPlanetas: 10\nNivel tecnológico: 5\nCréditos: 8.000\n\nEsta campaña utiliza misiones aleatorias que otorgan recompensas al completarlas.
-TEXT_CAMPAIGN_SINGLE_DESCRIPTION_10B_FOC,Condiciones:\n\nPlanetas: 10\nNivel tecnológico: 5\nCréditos: 8.000
+TEXT_CAMPAIGN_SINGLE_DESCRIPTION_10B,Condiciones:\n\nPlanetas: 10\nNivel tecnológico: 5\nCréditos rebeldes: 8.000\nCréditos imperiales: 30.000\n\nEsta campaña utiliza misiones aleatorias que otorgan recompensas al completarlas.
+TEXT_CAMPAIGN_SINGLE_DESCRIPTION_10B_FOC,Condiciones:\n\nPlanetas: 10\nNivel tecnológico: 5\nCréditos rebeldes: 8.000\nCréditos imperiales: 30.000
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_12,Condiciones:\n\nPlanetas: 12\nNivel tecnológico: 3\nCréditos: 10.000
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_12_EAW,Condiciones:\n\nPlanetas: 12\nNivel tecnológico: 3\nCréditos: 10.000\n\nEsta campaña utiliza misiones aleatorias que otorgan recompensas al completarlas.
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_15,Condiciones:\n\nPlanetas: 15\nNivel tecnológico: 3\nCréditos rebeldes: 8.000\nCréditos imperiales: 15.000\n\nEsta campaña utiliza misiones aleatorias que otorgan recompensas al completarlas.
@@ -750,8 +750,8 @@ TEXT_CAMPAIGN_SINGLE_DESCRIPTION_44,Condiciones:\n\nPlanetas: 43\nNivel tecnoló
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_44_FOC,Condiciones:\n\nPlanetas: 43\nNivel tecnológico: 3\nCréditos: 10.000
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_50,Condiciones:\n\nPlanetas: 21\nNivel tecnológico: 1\nCréditos: 8.000\n\nEsta campaña utiliza misiones aleatorias que otorgan recompensas al completarlas.
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_50_FOC,Condiciones:\n\nPlanetas: 21\nNivel tecnológico: 1\nCréditos: 8.000
-TEXT_CAMPAIGN_SINGLE_DESCRIPTION_56,Condiciones:\n\nPlanetas: 55\nNivel tecnológico: 2\nCréditos: 8.000
-TEXT_CAMPAIGN_SINGLE_DESCRIPTION_56_EAW,Condiciones:\n\nPlanetas: 55\nNivel tecnológico: 2\nCréditos: 8.000\n\nEsta campaña utiliza misiones aleatorias que otorgan recompensas al completarlas.
+TEXT_CAMPAIGN_SINGLE_DESCRIPTION_56,Condiciones:\n\nPlanetas: 55\nNivel tecnológico: 2\nCréditos: 8.000\nCréditos imperiales: 30.000
+TEXT_CAMPAIGN_SINGLE_DESCRIPTION_56_EAW,Condiciones:\n\nPlanetas: 55\nNivel tecnológico: 2\nCréditos: 8.000\nCréditos imperiales: 30.000\n\nEsta campaña utiliza misiones aleatorias que otorgan recompensas al completarlas.
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_60,Condiciones:\n\nPlanetas: 8\nNivel tecnológico: 3\nCréditos: 20.000\n\nEsta campaña utiliza misiones aleatorias que otorgan recompensas al completarlas.
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_60_FOC,Condiciones:\n\nPlanetas: 8\nNivel tecnológico: 3\nCréditos: 20.000
 TEXT_CAMPAIGN_SINGLE_DESCRIPTION_CORRUPTION_TEST,Contiene todos los planetas que poseen misiones de corrupción táctica.
