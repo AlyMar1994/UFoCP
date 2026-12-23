@@ -89,6 +89,7 @@ Model Fixes:
 • Fixed an issue where StarViper Fighters didn't have muzzle flashes in combat. (BUG #760)
 • Fixed an issue where Darth Vader's TIE advanced x1 didn't have muzzle flashes in combat. (BUG #761)
 • Fixed an issue where TIE scouts didn't have muzzle flashes in combat. (BUG #763)
+• Fixed an issue/regression from EaW where the StarViper Fighter's model had warped/corrupted mesh faces and texture warping.  The model has been reverted to its EaW counterpart, with an adjusted skeleton to match FoC's old model. (BUG #1037)
 
 
 Unit Fixes:
