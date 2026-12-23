@@ -86,6 +86,7 @@ Interface Fixes:
 Model Fixes:
 • Fixed the small, large and huge "dud" projectile hit GFX for lasers (and turbo lasers), missiles and Consortium plasma mega-weapons not spawning when the engine detects an ineffective weapon hit against a target's armor.  The full list of affected projectiles are available on GitHub. (BUG #1029)
 • Temporarily fixed the particle GFX for vehicles hovering over lava by using temporary GFX.  Currently, the rarely-seen "lava bubbles" particles will play when hovering vehicles over lava (originally was nothing). (BUG #737)
+• Fixed an issue where StarViper Fighters didn't have muzzle flashes in combat. (BUG #760)
 • Fixed an issue where Darth Vader's TIE advanced x1 didn't have muzzle flashes in combat. (BUG #761)
 • Fixed an issue where TIE scouts didn't have muzzle flashes in combat. (BUG #763)
 
