@@ -31,25 +31,20 @@
 
 	<!--
 	Bring this into line with ground base component building (since they share the infrastructure category)
-	AND
+
 	Do we already have an initial base (handled by another goal)
-	AND
-	Zero out desire when defending the home planet (template change isn't enough)
 	AND
 	Are we not already maxed out
 	AND
-	Scale by relative economic worth
-	AND EITHER
-		lift a tech upgrade purchase dependency OR offensive space production dependency
-		if this is a location with a ground research facility
-		OR
-		If we're badly blocked on space production
-		OR
-		If we don't need a tech upgrade dependency lifted, scale desire by:
-			if this is a chokepoint planet
-			by likely purchase needs (high tech can only be bought at high level bases)
-			by how far we are from maxing out base upgrades
-
+	Is the planet's ground base level > the starbase level,
+		or the maximum possible starbase level is greater >= the maximum possible ground base level
+	AND
+		lift a offensive space production dependency OR tech upgrade purchase dependency if this
+			is a location with a ground research facility
+		AND
+			Scale desire by if this is a chokepoint planet OR we're connected to an enemy
+			OR
+			If we need to better assist production with a higher starbase
 
 	UNUSED:
 			Require the starbase upgrade boost for unblocking tech to be on the highest level system.
@@ -65,9 +60,7 @@
 		((Variable_Target.GroundbaseLevel > Variable_Target.StarbaseLevel) + (Variable_Target.MaxStarbaseLevel >= Variable_Target.MaxGroundbaseLevel))
 		*
 		(
-			13.0 * (1 - Function_Can_Build_Offensive_Space.Evaluate)
-			+
-			(1.0 - Function_Need_Tech_Upgrade_Unblocked.Evaluate)
+			13.0 * (1 - Function_Can_Build_Offensive_Space.Evaluate) + (1 - Function_Need_Tech_Upgrade_Unblocked.Evaluate)
 			*
 			(
 				4.0 * (Variable_Target.Hints.Chokepoint + Function_Is_Connected_To_Enemy.Evaluate)
@@ -119,9 +112,11 @@
 	offensive space unit.
 	-->
 	<Can_Build_Offensive_Space>
-		(Variable_Self.IsFaction {Parameter_Faction = "Rebel"})
+		(Function_Is_Rebel.Evaluate)
 		+
-		(Variable_Self.IsFaction {Parameter_Faction = "Empire"})
+		(Function_Is_Underworld.Evaluate)
+		+
+		(Function_Is_Empire.Evaluate)
 		*
 		(
 			(Variable_Self.HasStarbaseOfLevel {Parameter_Level = 3, Parameter_Count = 1}
@@ -581,8 +576,7 @@
 			(
 				(1.0 - Variable_Self.HasUnit{Parameter_Type = "Darth_Team_Executor", Parameter_Count = 1, Parameter_Only_Consider_Complete = 1.0})
 				+
-				(
-					1.0 - (
+				(1.0 - (
 							(Variable_Self.HasUnit{Parameter_Type = "Death_Star", Parameter_Count = 1, Parameter_Only_Consider_Complete = 1.0})
 							+
 							(Variable_Self.HasUnit{Parameter_Type = "Death_Star_II", Parameter_Count = 1, Parameter_Only_Consider_Complete = 1.0})
@@ -713,14 +707,19 @@
 		)
 	</Empire_Tech_Untrigger>
 
+	<!--
+		AM1994 (12-22-26): Reclaim the MajorItem budget at once if:
+			We're the Empire
+			AND
+			We currently have an active MajorItem in production.
+
+		This is a defensive (technically still offensive category) version of Need_To_Flush_MajorItem_Budget.
+		It does the same thing in the end but double-checks we're not hoarding usable money while we're building a MajorItem.
+	-->
 	<Can_Reclaim_Excess_MajorItem_Budget>
 		Function_Is_Empire.Evaluate
 		*
-		(
-			(Variable_Self.CreditsUnnormalized > 40000) <!-- DS2 Cost x2 -->
-			+
-			(Variable_Self.ActiveGoals {Parameter_Category = AIGoalCategoryType[MajorItem]} > 0)
-		)
+		(Variable_Self.ActiveGoals{Parameter_Category = AIGoalCategoryType[MajorItem]} > 0)
 	</Can_Reclaim_Excess_MajorItem_Budget>
 
 	<Can_Afford_Steal_Tech>

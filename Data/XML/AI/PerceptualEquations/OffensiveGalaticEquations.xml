@@ -208,22 +208,36 @@
 		(Variable_Enemy.SpaceTotalUnnormalized > (Variable_Self.SpaceTotalUnnormalized * 1.0))
 	</Needs_More_Space_Force_Globally>
 
-	<!-- Don't trickle to Major Item fund if:
-	we Need better Space Offense forces
-	OR
-	we've already bought the death star
+	<!--
+		AM1994 (12-22-26): Flush the MajorItem budget at once if:
+			We're the Empire
+			AND
+				We have >= 30k credits (arbitrary, but we've saved so much we can't keep holding on to this)
+				OR
+				Our enemy has eclisped our amount of space forces.
+				OR
+				We've achieved our MajorItem goals, we shouldn't keep hoping we're trickling.
+
+		This is an offensive (category) version of Can_Reclaim_Excess_MajorItem_Budget that's
+		caused by changes in our strategic capabilities.
+
+		Darth_Team_Executor is not available in the EaW alt. history GCs, theoretically
+		the first two checks should be enough to flush regularly but it may be something to
+		look out for.
 	-->
 	<Need_To_Flush_MajorItem_Budget>
 		Function_Is_Empire.Evaluate
 		*
 		(
-			(Variable_Self.CreditsUnnormalized > 30000) <!-- DS2 cost x1.5 -->
+			(Variable_Self.CreditsUnnormalized >= 40000) <!-- DS2 cost x2.0 -->
 			+
 			Function_Needs_More_Space_Force_Globally.Evaluate
-			*
-			Variable_Self.HasUnit{Parameter_Type = "Darth_Team_Executor", Parameter_Count = 1}
-			*
-			(Variable_Self.HasUnit{Parameter_Type = "Death_Star", Parameter_Count = 1} + Variable_Self.HasUnit{Parameter_Type = "Death_Star_II", Parameter_Count = 1})
+			+
+			(
+				Variable_Self.HasUnit{Parameter_Type = "Darth_Team_Executor", Parameter_Count = 1}
+				*
+				(Variable_Self.HasUnit{Parameter_Type = "Death_Star", Parameter_Count = 1} + Variable_Self.HasUnit{Parameter_Type = "Death_Star_II", Parameter_Count = 1})
+			)
 		)
 	</Need_To_Flush_MajorItem_Budget>
 
@@ -418,35 +432,30 @@
 		*
 		Variable_Target.IsSurfaceAccessible
 		*
-		(Variable_Target.IsFaction {Parameter_Faction = "Pirates", Parameter_Faction = "Hutts"} == 0)
+		(Variable_Target.IsFaction {Parameter_Faction = "PIRATES", Parameter_Faction = "HUTTS"} == 0)
 		*
 		Function_First_Attack_Allowed.Evaluate
 	</Is_Good_Raid_Target>
 
 	<Opens_New_Front>
-		Variable_Target.IsFaction {Parameter_Faction = "Pirates", Parameter_Faction = "Hutts"}
+		Variable_Target.IsFaction{Parameter_Faction = "PIRATES", Parameter_Faction = "HUTTS"}
 		*
 		Function_Is_Connected_To_Enemy.Evaluate
 	</Opens_New_Front>
 
 	<Should_Conquer_Pirate_Planet>
-		Variable_Target.IsFaction {Parameter_Faction = "Neutral", Parameter_Faction = "Pirates", Parameter_Faction = "Hutts"}
+		Variable_Target.IsFaction{Parameter_Faction = "NEUTRAL", Parameter_Faction = "PIRATES", Parameter_Faction = "HUTTS"}
 		*
 		Function_Is_Good_Invasion_Target.Evaluate
 	</Should_Conquer_Pirate_Planet>
 
-	<!--
-		AM1994 12/22/2024 - Swap out the DS check to work with FoC properly.
-		FIXME HIGH: This should be corrected to consider both the DS1 and
-		DS2 when the EaW GCs are reenabled.
-	-->
 	<Should_Conquer_Opponent_Planet>
 		(
 			1.25
 			*
 			Function_Is_Good_Invasion_Target.Evaluate
 			*
-			(1.0 - Variable_Target.IsFaction { Parameter_Faction = "NEUTRAL", Parameter_Faction = "PIRATES", Parameter_Faction = "HUTTS" })
+			(1.0 - Variable_Target.IsFaction{ Parameter_Faction = "NEUTRAL", Parameter_Faction = "PIRATES", Parameter_Faction = "HUTTS" })
 			*
 			(
 				((Variable_Self.HasUnit{Parameter_Type = "Death_Star"} + Variable_Self.HasUnit{Parameter_Type = "Death_Star_II"}) == 0.0)
@@ -465,11 +474,13 @@
 		Function_Is_Empire.Evaluate
 		*
 		(
-			50.0 * Function_First_Attack_Allowed.Evaluate
+			50.0
+			*
+			Function_First_Attack_Allowed.Evaluate
 			*
 			(Variable_Target.EnemyForce.GroundTotalUnnormalized > 2000)
 			*
-			(Variable_Target.IsFaction {Parameter_Faction = "Rebel", Parameter_Faction = "Underworld"} == 1.0)
+			(Variable_Target.IsFaction{Parameter_Faction = "Rebel", Parameter_Faction = "Underworld"} == 1.0)
 		)
 	</Want_To_Fire_DS>
 
