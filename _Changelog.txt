@@ -21,7 +21,7 @@
 
 
 Unofficial fixes are marked with a bullet (•).  Bugfixes by Petroglyph will
-appear in the next update's or hotfix's changelog.  Changes from the Unofficial
+appear in the next update or hotfix changelog.  Changes from the Unofficial
 Patch will be removed accordingly and noted retroactively in the changelog with
 a reference to the fixing patch.
 
@@ -36,7 +36,15 @@ number on GitHub.  Insert the report number into the URL below to see the
 original report.
 (e.g., "• Fixed [bug]. (BUG #123456)" = https://github.com/AlyMar1994/UFoCP/issues/123456)
 
+If an entry contains a postfix tag number that indicates a commit, these are
+usually rogue edits that are done in emergencies, barely have any forward-
+facing changes, or conceptually don't have an exact report because the entry
+covers too many things.  Insert the commit number into the URL below to see the
+specifically edited files.  (This is very rarely done.)
+(e.g., "• Fixed [bug]. (COMMIT a1b2c345)" = https://github.com/AlyMar1994/UFoCP/commit/a1b2c345)
+
 https://github.com/AlyMar1994/UFoCP/issues/
+https://github.com/AlyMar1994/UFoCP/commit/
 
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -50,38 +58,41 @@ There are changes to the game's master text directory this update!  Check "_Chan
 UFCP:
 ======
 UFCP FIXES:
-• Fixed the IPV-1 Patrol Craft using its bump map as a glossiness/shininess texture instead of as normal mapping. (Thanks, galyana!)
-• Fixed the Crusader-class Gunship's normal mapping not being corrected to account for perspective distortion as a part of its new team coloring texture. (BUG #479)
-• Fixed various collision boundry issues with the Consortium space station's new meshes.  In addition, a handful of issues where the Lv. 2 - 5 stations were 300 units higher than the Lv. 1 station have been fixed, along with oddities regarding where the hardpoints could fire at. (Thanks, galyana!) (BUG #16)
-• Fixed missing mesh smoothing on the improved Crusader Gunship model. (Thanks, galyana!) (BUG #1036)
-• Fixed various issues where some of the Galactic Conquests wouldn't start certain factions with the correct settings or credits.  Also correct the descriptions of "Equal Footing" and "Alderaan's Demise" to notate that the Empire DOES start with 30k credits, unlike the Rebels. (BUG #1036)
+• Fixed the IPV-1 Patrol Craft using its normal map as a glossiness/shininess texture instead of as normal mapping. (Thanks, galyana!) (COMMIT a1e22ad)
+• Fixed the Crusader Gunship's normal mapping not accounting for vertical perspective distortion when its new team coloring texture was introduced. (BUG #479)
+• Fixed missing mesh smoothing on the new Crusader Gunship model's turrets and engine/coolant piping. (Thanks, galyana!) (BUG #1036)
+• Fixed various collision boundry issues with the Consortium space station's new models.  In addition, a handful of issues where the Lv. 2 - 5 stations were 300 units higher up than the Lv. 1 station have been fixed, along with oddities regarding where the hardpoints could fire at. (Thanks, galyana!) (BUG #16)
+• Fixed various issues where some of the Galactic Conquests wouldn't start certain factions with the correct settings or credits.  Also, correct the descriptions of "Equal Footing" and "Alderaan's Demise" to notate that the Empire starts with 30k credits, unlike the Rebels. (BUG #1036)
+• Fixed an issue where the Empire wouldn't properly flush their budget for tech or Death Star purchases if they were in a unit emergency, or had simply stockpiled way too much money. (BUG #174)
 
 
 ENHANCEMENTS:
-• (In what will probably be a never-ending process,) the new GFX introduced into UFCP 1.0 and 2.0 (main menu screens, new team color textures, icons, etc.) have been touched up to improve misc. problems.
+• (In what will probably be a never-ending process,) the new GFX introduced into UFCP 1.0 and 2.0 (main menu screens, new team color textures, icons, etc.) have been touched up to improve misc. problems. (COMMIT dd8508f, 209a0af)
 
 
 HOUSEKEEPING:
-• Fixed the indigenous Pyn'gani, by default, were set to Hostile instead of being allied to the Rebels as intended in the game's master text definition, and their spawn house didn't add the proper allied objective for the Rebels.  This is purely a modder's resource change - there are no forward-facing changes unless they are modded into Galactic Conquest. (BUG #1000)
+• Fixed various issues with the indigenous Pyn'gani.  By default, they were set to Hostile instead of being allied to the Rebels as intended in the game's master text definition; their spawn house also didn't add the proper allied objective for the Rebels.  This is purely a modder's resource change.  There are no forward-facing changes unless they are modded into Galactic Conquest. (BUG #1000)
 • Similar to v2.1.0, various unused setting tags have been excised from the game's files to ease editing.  These tags can be viewed on GitHub, in the "_BrokenTags.txt" file.  In addition, various duplicated tags in object entries have been excised. (No forward-facing changes.)
-• Various particle effects have had internal definition errors fixed.  It is unknown if these have an effect on in-game visuals, but it's good to have these fixed. (BUG #1030)
+• Fixed various particle effects with internal definition errors.  It is unknown if these have an effect in-game, as FoC is interestingly very error resistant, but it's good to have these fixed. (BUG #1030)
 ======
 
 
 Balance Changes:
-• Rogue Squadron has recieved further adjustments to make them a little more well-balanced.  Their unit templates have been redone and based of off of Red Squadron (instead of trying to improve the default X-wing squadron): (BUG #417)
-•• Wedge now acts like Luke (semi-autonomous, more erratic movement that can reposition faster);
+• Rogue Squadron has recieved further balance adjustments.  Their unit templates have been remade based off of Red Squadron (instead of trying to improve the default X-wing squadron, as Petro originally did): (BUG #417)
+•• All Rogue X-wings are now 10% bigger (scale factor 0.90, like Black and Red Squadron);
+•• Wedge now acts like Luke/Vader (semi-autonomous, more erratic movement and can reposition faster);
 •• Wedge now redirects all damage to his wingmen until he's the last one left;
+•• Wedge has had slight energy buffs and health/shield debuffs;
 •• Lock S-Foils is now 5% faster than normal X-wings (instead of 10%);
 •• Lock S-Foils increases weapon firing delay by 5.5x (instead of 5.0x);
-•• Health and shields modified to compensate;
+•• The rest of Rogue has had slight health buffs, but shield/energy debuffs;
 •• Also restored Derek Klivian's death sfx.
 
 
 Interface Fixes:
 • Fixed the header text that noted what type of corruption a planet was corrupted with rendering behind the planet's encyclopedia box. (BUG #1025)
 • Fixed the header text that noted the base credit value of a planet rendering behind the planet's encyclopedia box. (BUG #1026)
-• Fixed an issue where the MC30c Frigate would not have custom ship monikers when brought into battle.  The monikers were defined on the unit entry rather than in the game's main settings definition. (BUG #1028)
+• Fixed an issue where the MC30c Frigate would not have custom ship monikers when brought into battle.  The monikers were defined on the unit entry rather than in GameConstants (the game's main settings definition). (BUG #1028)
 • Fixed Red, Black, and Rogue Squadron's squadron tooltip indicator notating they were "Elite Fighter" and "Major Hero" instead of "Fighter Squadron" as was introduced in FoC. (BUG #1032)
 
 
